@@ -1,0 +1,41 @@
+Etape 1
+- télécharger le .zip de l'installateur: https://github.com/epfl-mobots/Create_VSCode_e-puck2/archive/refs/heads/main.zip
+- extraire le .zip (clic droit - extraire)
+- éxécuter le script d'installation Create_VSCode_e-puck2-main/Windows/install.bat
+- cette fenêtre s'affiche car le script d'installation n'est pas signé
+<p float="left">
+    <img src="https://github.com/epfl-mobots/MICRO-315-TPs-Student/blob/main/pictures/click_more_info.PNG" alt="drawing" width="500"/>
+    <img src="https://github.com/epfl-mobots/MICRO-315-TPs-Student/blob/main/pictures/run_anyway.PNG" alt="drawing" width="500"/>
+</p>
+
+Etape 2
+- installer l'IDE VSCode_EPuck2 en tapant **y** puis *enter*
+- installer git avec son outil git-credential-manager en tapant **y** puis *enter*
+- il est fortement recommandé de taper **y** si Git Credential Manager n'est pas déjà installé
+- cliquer sur **Yes** pour autoriser Git à apporter des modifications à l'ordinateur
+- dans l'installateur de git, appuyer toujours sur **next** puis **finish**, veiller à ce que Git Credential Manager soit coché
+<p float="left">
+    <img src="https://github.com/epfl-mobots/MICRO-315-TPs-Student/blob/main/pictures/git_prompt.PNG" alt="drawing" width="640"/>
+    <img src="https://github.com/epfl-mobots/MICRO-315-TPs-Student/blob/main/pictures/gcm.PNG" alt="drawing" width="360"/>
+</p>
+
+Etape 3
+- l'IDE est par défaut installé sous *C:/Users/NomUtilisateur/AppData/Roaming*, il est possible de changer le chemin d'installation si souhaité
+<p float="left">
+    <img src="https://github.com/epfl-mobots/MICRO-315-TPs-Student/blob/main/pictures/install_path.PNG" alt="drawing" width="600"/>
+</p>
+- Voici ce que devrait afficher le script d'installation si tous se déroule bien
+<p>
+    <img src="https://github.com/epfl-mobots/MICRO-315-TPs-Student/blob/main/pictures/install1.PNG" alt="drawing" width="500"/>
+    <img src="https://github.com/epfl-mobots/MICRO-315-TPs-Student/blob/main/pictures/install2.PNG" alt="drawing" width="1100"/>
+</p>
+
+Etape 4
+- le dossier de travail **Workplace_EPuck2** est par défaut placé sous *C:/Users/NomUtilisateur/Documents/Workplace_EPuck2*, il est possible de changer le chemin d'installation si souhaité
+- taper **y** puis *enter* pour créer des raccourcis sur le bureaux et/ou dans le menus de démarrage.
+- Voici ce que devrait afficher le script d'installation si tous s'est bien déroulé
+<p float="left">
+    <img src="https://github.com/epfl-mobots/MICRO-315-TPs-Student/blob/main/pictures/install3.PNG" alt="drawing" width="900"/>
+</p>
+
+Avant démarrer VSCode, veillez à bien lire [Structure des outils de l'IDE](#structure-des-outils-de-lide) puis [Premier démarrage](#premier-démarrage).
