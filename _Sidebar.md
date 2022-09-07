@@ -1,10 +1,10 @@
 # [Home](https://github.com/epfl-mobots/MICRO-315-TPs-Student/wiki)
-# 🦴 Installation de l'IDE pour différents
+# 🦴 Installation de l'IDE
 - [❖  Windows](https://github.com/epfl-mobots/MICRO-315-TPs-Student/wiki/Installation-de-l'IDE---%E2%9D%96-Windows)
 - [🍎 MacOS](https://github.com/epfl-mobots/MICRO-315-TPs)
 - [🐧 Linux](https://github.com/epfl-mobots/MICRO-315-TPs)
 # 🏠 Structure de l'IDE
-- [🛠 Les Outils]()
+- [🛠 Les Outils](https://github.com/epfl-mobots/MICRO-315-TPs-Student/wiki/Structure-de-l'IDE---%F0%9F%9B%A0-Les-Outils)
 - [🗔 L'interface VSCode EPuck2]()
 # 🐞 EPuck2
 - [Présentation de l'EPuck2]()
