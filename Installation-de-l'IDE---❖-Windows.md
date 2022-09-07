@@ -40,7 +40,13 @@
 
 Félicitations, vous avez terminé d'installer VSCode_EPuck2 🥇
 
-# 💡 A lire ensuite
-Avant de démarrer VSCode, veillez à bien lire dans l'ordre : 
-- [Structure des outils de l'IDE](#structure-des-outils-de-lide)
-- [Premier démarrage](#premier-démarrage).
+# ⚠ Premier démarrage
+Lors du premier démarrage de VSCode EPuck2, le parfeux de windows vous alerte que certaines fonctionnalitées ont été bloqué:
+- appuyer sur *annuler*
+<p float="left">
+    <img src="https://github.com/epfl-mobots/MICRO-315-TPs-Student/blob/main/pictures/first_start.PNG" alt="drawing" width="700"/>
+</p>
+
+
+# 💡 A lire ensuite 
+- [Structure de l'IDE - Les Outils](#structure-des-outils-de-lide)
