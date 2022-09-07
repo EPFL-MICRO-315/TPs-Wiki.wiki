@@ -8,8 +8,13 @@
 - [🗔 L'interface VSCode EPuck2]()
 # 🐞 EPuck2
 - [Présentation de l'EPuck2]()
+- [Test de l'EPuck2]()
 # ⚡ STM32
 - [Présentation de la famille STM32]()
 - [GPIO]()
 - [Timer]()
+- [PWM]()
+# ChibiOS
+- [Présentation de ChibiOS]()
+- [Thread]()
 
