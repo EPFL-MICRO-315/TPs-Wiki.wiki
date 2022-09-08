@@ -5,7 +5,7 @@
 - [🐧 Linux](https://github.com/epfl-mobots/MICRO-315-TPs)
 # 🏠 Structure de l'IDE
 - [🛠 Les Outils](https://github.com/epfl-mobots/MICRO-315-TPs-Student/wiki/Structure-de-l'IDE---%F0%9F%9B%A0-Les-Outils)
-- [🗔 L'interface VSCode EPuck2]()
+- [🗔 L'interface VSCode EPuck2](https://github.com/epfl-mobots/MICRO-315-TPs-Student/wiki/%F0%9F%97%94-Interface-VSCode-EPuck2)
 # 🐞 EPuck2
 - [Présentation de l'EPuck2]()
 - [Test de l'EPuck2]()
