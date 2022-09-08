@@ -14,7 +14,7 @@
 - [GPIO]()
 - [Timer]()
 - [PWM]()
-# ChibiOS
+# 🐸 ChibiOS
 - [Présentation de ChibiOS]()
 - [Thread]()
 
