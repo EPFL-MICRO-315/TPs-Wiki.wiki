@@ -40,7 +40,7 @@
 
 Congratulations ! The IDE VSCode EPuck2 has been successfully installed 🥇
 
-# ⚠ First start of the IDE
+# ⚠ first launch of the IDE
 When you first launch the IDE VSCode EPuck2, the windows firewall will alert you about some functionalities that has been blocked
 - click on *cancel*
 <p float="left">
@@ -48,5 +48,5 @@ When you first launch the IDE VSCode EPuck2, the windows firewall will alert you
 </p>
 
 
-# 💡 A lire ensuite 
+# 💡 Further readings
 - [Structure de l'IDE - Les Outils](#structure-des-outils-de-lide)
