@@ -1,5 +1,5 @@
 <p float="center">
-    <img src="https://github.com/epfl-mobots/MICRO-315-TPs-Student/wiki/pictures/e-puck2.png" alt="drawing" width="600"/>
+    <img src="https://github.com/epfl-mobots/MICRO-315-TPs-Student/wiki/pictures/e-puck2.png" alt="drawing" width="400"/>
 </p>
 
 # Welcome to the MICRO-315-TPs-Student wiki!
