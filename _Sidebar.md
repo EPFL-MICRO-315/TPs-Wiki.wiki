@@ -9,6 +9,9 @@
 # 🐞 EPuck2
 - [Presenting the EPuck2](https://github.com/epfl-mobots/MICRO-315-TPs-Student/wiki/EPuck2-%7C-Presenting-the-EPuck2) 🚧
 - [Testing the EPuck2]() 🚫
+# 🐈 Git
+- [Presenting Git]() 🚫
+- [Working in groups]() 🚫
 # ⚡ STM32
 - [Presenting the STM32]() 🚫
 - [GPIO]() 🚫
