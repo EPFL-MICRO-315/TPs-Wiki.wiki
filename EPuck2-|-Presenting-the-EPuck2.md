@@ -1,0 +1,6 @@
+- explication de l'architecture de l'EPuck2:
+    - STM32 principal, programmeur et ESP32
+    - port com
+    - programmeur (bmp) de l'epuck, gdb, mode DFU
+    - communication série
+- test de l'EPuck2
