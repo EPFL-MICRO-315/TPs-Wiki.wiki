@@ -1,7 +1,8 @@
-# Principaux outils
-- Visual Studio Code, ses extensions:
-    - C/C++ de Microsoft
-    - Cortex-Debug de marus25
+# Main tools
+- Visual Studio Code,
+- Visual Studio Code's extensions:
+    - C/C++ from Microsoft
+    - Cortex-Debug from marus25
     - Task Runner
 - Git
 - Git credential manager
@@ -9,42 +10,42 @@
 - CortexDebug
 - Make
 
-# Structure du dossier d'installation
+# Install folder's structure
 ```
 Installation folder
  │
  ├── ...
  ├── EPuck2Tools
  │   ├── Utils
- │   │   ├── STM32F407.svd	        : Fichier indispensable au Debogueur pour lire les registres
- │   │   │                                 des périphériques du STM32F406
- │   │   ├── dfu-util.exe		: Programmeur en mode DFU
- │   │   ├── e-puck2_main-processor.bin	: Programme démo de l'EPuck2
+ │   │   ├── STM32F407.svd	        : Fichier required by gdb debugger in order to
+ │   │   │                                STM32F406's peripheral registers
+ │   │   ├── dfu-util.exe		: Programer in DFU mode
+ │   │   ├── e-puck2_main-processor.bin	: EPuck2 demo program
  │   │   └── zadig-2.3.exe
  │   └── gcc-arm-none-eabi-7-2017-q4-major
  │       ├── ...
  │       ├── bin
  │       │   │
  │       │   ├── ...
- │       │   ├── arm-none-eabi-gcc.exe	: Compilateur
+ │       │   ├── arm-none-eabi-gcc.exe	: Compiler
  │       │   ├── ...
- │       │   ├── arm-none-eabi-gdb.exe	: Debogueur
+ │       │   ├── arm-none-eabi-gdb.exe	: Debogger
  │       │   └── ...
  │       └── ...
  ├── VSCode_EPuck2
  │   ├── ...
  │   ├── data
- │   │   ├── extensions			: Contiens les extensions
- │   │   └── user-data                  : Fichiers de configurations
+ │   │   ├── extensions			: Contains VSCode's extensions
+ │   │   └── user-data                  : Contains settings
  │   └── ...
  └── ...
 ```
 
-# Espace de travail Workplace_EPuck2
-Le dossier **Workplace_EPuck2** est supposé contenir toutes les librairies utilisées pour les TPs.
-La librairie standard C est cependant contenue dans *InstallPath/gcc-arm-none-eabi-7-2017-q4-major*.
-C'est aussi dans **Workplace_EPuck2** que seront stockés les TPs et le mini-projet.
-Le dossier de travail **Workplace_EPuck2** est structuré de la manière suivante:
+# Working folder Workplace_EPuck2
+The folder **Workplace_EPuck2** is meaned to sotre every librairies used during the labs.
+However the C librairy is stored under *InstallPath/gcc-arm-none-eabi-7-2017-q4-major*.
+Labs files and the mini-project will also be stored under **Workplace_EPuck2**.
+The **Workplace_EPuck2** folder's structure is the following:
 ```
 Workplace_EPuck2
  │
