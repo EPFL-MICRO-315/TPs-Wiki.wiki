@@ -3,7 +3,7 @@
 - [❖  Windows](https://github.com/epfl-mobots/MICRO-315-TPs-Student/wiki/Installing-the-IDE---%E2%9D%96-Windows) 🚧
 - [🍎 MacOS]() 🚫
 - [🐧 Linux]() 🚫
-# 🏠 IDE's structure
+# 🏠 IDE
 - [🛠 Tools](https://github.com/epfl-mobots/MICRO-315-TPs-Student/wiki/Structure-IDE---%F0%9F%9B%A0-Tools) 🚧
 - [🗔 User interface](https://github.com/epfl-mobots/MICRO-315-TPs-Student/wiki/%F0%9F%97%94-User-Interface) 🚧
 # 🐞 EPuck2
@@ -15,5 +15,5 @@
 - [Timer]() 🚫
 - [PWM]() 🚫
 # 🐸 ChibiOS
-- [Presenting the ChibiOS](https://github.com/epfl-mobots/MICRO-315-TPs-Student/wiki/ChibiOS-presentation) 🚫
+- [Presenting ChibiOS](https://github.com/epfl-mobots/MICRO-315-TPs-Student/wiki/ChibiOS-presentation) 🚫
 - [Thread]() 🚫
