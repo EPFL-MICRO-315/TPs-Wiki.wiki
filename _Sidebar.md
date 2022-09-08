@@ -15,6 +15,5 @@
 - [Timer]()
 - [PWM]()
 # 🐸 ChibiOS
-- [Présentation de ChibiOS]()
+- [Présentation de ChibiOS](https://github.com/epfl-mobots/MICRO-315-TPs-Student/wiki/ChibiOS-presentation)
 - [Thread]()
-

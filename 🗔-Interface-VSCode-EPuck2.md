@@ -1,1 +1,48 @@
-hello
+# Prerequest
+Install the IDE :
+- [❖  Windows](https://github.com/epfl-mobots/MICRO-315-TPs-Student/wiki/Installation-de-l'IDE---%E2%9D%96-Windows)
+- [🍎 MacOS](https://github.com/epfl-mobots/MICRO-315-TPs)
+- [🐧 Linux](https://github.com/epfl-mobots/MICRO-315-TPs)
+
+# First start
+On the first start, VSCode EPuck2 should something likes this:
+![first_start](pictures/interface_vscode_epuck2/first_start.PNG)
+On the left is a bar containing 5 tabs :
+1. File explorer tab
+2. Search tab
+3. Source control tab
+4. Run and debug tab
+5. Extensions tab
+6. Information bar
+7. Editing area
+
+Let's now do a quick tour of the IDE
+
+## 1. File explorer
+The content of the Lib folder can be divided in 3 parts:
+1. .vscode/ : stores all the workspace's specific settings used by VSCode EPuck2
+    - c_cpp_properties.json : set include path and definition required by Intellisense
+    - launch.json : properties for debug
+    - settings.json : the only settings you should modify, used to set the COM port of the EPuck2
+    - tasks.json : properties to launch compilation
+2. e-puck2_main-processor/ : stores ChibiOS ([ChibiOS Presentation](https://github.com/epfl-mobots/MICRO-315-TPs-Student/wiki/ChibiOS-presentation)) library plus the example code e-puck2_main-processor
+3. ST/ : stores the ST HAL library, nothing more
+
+## 2. A Search and replace
+Just a classical search and replace but with workspace global capabilities
+
+## 3. 🐈 Source control
+This tab is a graphical frontend to git
+
+For more information on git, check the [Git Presentation](https://github.com/epfl-mobots/MICRO-315-TPs-Student/wiki/Git-presentation) 
+
+## 4. Run and Debug
+
+## 5. Extensions
+This tab, as the name suggests is the place where you can manage extensions. In this case, there should be 3 extensions already installed.
+![extensions](pictures/interface_vscode_epuck2/extensions.PNG)
+
+⚠ The **Cortex-Debug** extension should ++not++ be updated to a version more recent than the 1.4.4.
+
+⚠ In the case the extension version is not 1.4.4, you must change it by selecting the right one:
+![extensions](pictures/interface_vscode_epuck2/extension_version.PNG)
