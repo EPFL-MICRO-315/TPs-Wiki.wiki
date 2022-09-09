@@ -1,14 +1,21 @@
+<p align="center">
+    <img src="https://github.com/epfl-mobots/MICRO-315-TPs-Student/wiki/pictures/e-puck2.png" width="500"/>
+</p>
+
 # EPuck2's components
 Below is a picture that summarize the main components of the robot:
 <p align="left">
-    <img src="pictures/presenting-epuck2/overview.png" width="400"/>
+    <img src="https://github.com/epfl-mobots/MICRO-315-TPs-Student/wiki/pictures/presenting-epuck2/overview.png" width="400"/>
 </p>
+
 Below is the same picture but the component related to communication are highlighted.
+
 The other picture summarize connection and protocol connecting the communication related components:
 <p align="left">
-    <img src="pictures/presenting-epuck2/overview_communication.jpg" width="400"/>
-    <img src="pictures/presenting-epuck2/detail_communication.png" width="400"/>
+    <img src="https://github.com/epfl-mobots/MICRO-315-TPs-Student/wiki/pictures/presenting-epuck2/overview_communication.jpg" width="400"/>
+    <img src="https://github.com/epfl-mobots/MICRO-315-TPs-Student/wiki/pictures/presenting-epuck2/detail_communication.png" width="400"/>
 </p>
+
 Among those components, 4 are particuliary important:
 - STM32F407: main mcu
 - STM32F413: mcu used as a programmer
@@ -16,6 +23,7 @@ Among those components, 4 are particuliary important:
 - USB hub
 
 In the context of this course, the code you will produce will be intended to run on the main mcu: the STM32F407
+
 What is connected to the USB Hub (say a computer) will see at most 3 different communication ports:
 
 ## Port Communication 1
