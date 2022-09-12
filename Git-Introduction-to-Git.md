@@ -3,4 +3,81 @@
 - if the installation of the EPuck2 was correctly followed, then git should be already installed
 - this wiki pages intends to quickly introduce to the basics of git
 
+# Initiate a git repository
+- Launch a terminal in the Workplace_EPuck2 directory
+  - on Windows, launch git bash (and not cmd or powershell) with right click in the right directory
+    <p float="left">
+      <img src="https://raw.githubusercontent.com/wiki/epfl-mobots/MICRO-315-TPs-Student/pictures/git/git_bash.PNG" alt="drawing" width="330"/>
+    </p>
+  - on Linux and MacOS, launch any terminal you prefer
+- Let's start by creating a directory called GitIntro into the Workplace_EPuck2, then cd in it
+  ```bash
+  $ mkdir GitIntro1
+  $ cd GitIntro1
+  ```
+- Initiate a git repository by executing
+  ```bash
+  $ git init
+  ```
+  - This command creates a hidden folder named .git/ containing plenty of information relative to git
+  ```bash
+  $ ls -a
+  ./  ../  .git/
+  ```
+- Let's create some files
+  ```
+  $ echo "hello world" > README.md #Creates a file named README.md with hello world written in it
+  ```
+- Now, propose and commit the changes to the **Index**
+  ```bash
+  $ git add *.md #add all the files and folder modified in the current directory and subdirectories ending with **.md**
+  $ git status #print the changes to be committed
+  ```
+  ```bash
+  On branch master
+
+  No commits yet
+
+  Changes to be committed:
+    (use "git rm --cached <file>..." to unstage)
+          new file:   README.md
+  $ git commit -m "First commit!"
+  ```
+- Let's create some more files and make another commit
+  ```bash
+  $ mkdir folder
+  $ echo "goodbye world" > README.md # README.md now contains goodbye world
+  $ echo "here is a text line" > src/text1.txt
+  $ echo "here is another text line" > src/text2.txt
+  $ git add * #to add a every file and folder modified in the current directory and subdirectories
+  $ git commit -m "Created some files"
+  ```
+- Let's now try to roll back to the latest commit
+  - First list the previous commit made in the current branch
+    ```bash
+    $ git log
+    ```
+    ```bash
+    commit 120ef6ab6c8aece6715c2103f35851471d02e26a (HEAD -> master)
+    Author: Martantoine <martantoine@tuta.io>
+    Date:   Mon Sep 12 13:07:57 2022 +0200
+
+        Created some files
+
+    commit a46961f63b6db1ea19acaec283e7b850ff8941ee # the commit we want to roll back to
+    Author: Martantoine <martantoine@tuta.io>
+    Date:   Mon Sep 12 13:03:05 2022 +0200
+
+        First commit!
+    $ ls -a
+    $ cat README.md
+    ```
+    - the long string after **commit** is the commit's unique ID, in this case a46961f63b6db1ea19acaec283e7b850ff8941ee (yours will be different)
+  - Roll back to the first commit
+    ```bash
+    $ git checkout a46961f63b6db1ea19acaec283e7b850ff8941ee
+    $ ls -a
+    $ cat README.md
+    ```
+  - You can see that the repo has now the same content it had when we did our first commit
 [inspiration](https://rogerdudler.github.io/git-guide/)
