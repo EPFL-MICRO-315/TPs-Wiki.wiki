@@ -41,6 +41,8 @@
   Changes to be committed:
     (use "git rm --cached <file>..." to unstage)
           new file:   README.md
+  ```
+  ```bash
   $ git commit -m "First commit!"
   ```
 - Let's create some more files and make another commit
@@ -91,14 +93,23 @@
   $ git checkout my_branch #switch to the branch my_branch
   ```
   - You cans see with `ls` and `cat README.md` that this branch has the content (files and folder) as the branch we checked out before
-  - Let's modify the file src/text1.c and commit the changes 
-  ```bash
-  $ echo "int main() {}" >> folder/text1.c
-  $ git add *
-  $ git commit -m "added the main function"
-  ```
-- Let's go back to the master branch and merge the changes made in the master branch
+- Let's go back to the master branch and commit some changes by some hypothetical indiviudal named Marucs
   ```bash
   $ git checkout master
-  $ git merge my_branch
+  $ echo "int main(char argc, char **argv) {}" >> src/text1.c
+  $ git add *
+  $ git commit -m "Marcus added the main function with arguments"
+  ```
+- Let's go back to the my_branch branch and commit some changes by some hypothetical indiviudal named Luisa
+  ```bash
+  $ git checkout my_branch
+  $ echo "int main() {}" >> src/text1.c
+  $ git add *
+  $ git commit -m "Luisa added the main function"
+  ```
+- It's now time to merge the changes made the two individuals in the master branch
+  ```bash
+  $ git merge master my_branch #Preview the merging changes
+  ```
+
 [inspiration](https://rogerdudler.github.io/git-guide/)
