@@ -141,7 +141,18 @@
     </p>
 
 # 🌍 Create a git repository on Github
+## Pre-requist
+- Own a Github account
 
+## Create a repository
+- Click on `New`
+  <p float="left">
+    <img src="https://raw.githubusercontent.com/wiki/epfl-mobots/MICRO-315-TPs-Student/pictures/git/new_repo_1.PNG" alt="drawing" width="300"/>
+  </p>
+- Choose a name for your repository and click on `Create repository` 
+  <p float="left">
+    <img src="https://raw.githubusercontent.com/wiki/epfl-mobots/MICRO-315-TPs-Student/pictures/git/new_repo_2.PNG" alt="drawing" width="300"/>
+  </p>
 
 # Index
 - `git clone [url]`: Clone (download) a repository that already exists on GitHub, including all of the files, branches, and commits.
