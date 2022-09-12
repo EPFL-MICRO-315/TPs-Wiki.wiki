@@ -6,6 +6,7 @@
 - ⚠ The two members of the group must create github account if they do not own one
 
 # 💻 Computer 1
+## Part 1
 - Launch a terminal in the Workplace_EPuck2 directory
   - on Windows, launch git bash (and not cmd or powershell) with right click in the right directory
     <p float="left">
@@ -17,14 +18,14 @@
   git clone https://github.com/epfl-mobots/MICRO-315-TPs-Student TPs
   cd TPs
   ```
-- Let's check the already existing remotes and branches
+- Let's check the already existing remote
   ```
   $ git remote -v
   origin        https://github.com/epfl-mobots/MICRO-315-TPs-Student (fetch)
   origin        https://github.com/epfl-mobots/MICRO-315-TPs-Student (push)
   ```
   - As we can see, there is one remote named **origin** pointing to the url of the cloned repository
-  - in git, the remote named **origin** is the remote used by default when doing push/pull
+  - in this case, the remote named **origin** will be used by default when doing push/pull
   - However, you have no right to push (write) anything on this github repository
   - The goal is to have a repository you own in which you are administrators
   - 💡 A **remote** is a version of repository stored elsewhere, usually on a server 
@@ -36,6 +37,7 @@
   upstream      https://github.com/epfl-mobots/MICRO-315-TPs-Student (fetch)
   upstream      https://github.com/epfl-mobots/MICRO-315-TPs-Student (push)
   ```
+## Part 2
 - Now create the github repository which will store your work's group during the labs
   - ⚠ Create ONLY ONE github repository per group
   - In fact there is no point having two repositories per group, one repository per group will makes sharing of your work much easier
@@ -55,11 +57,13 @@
   - your workmate will receive an invitation by e-mail that he must accept
   - That's it !
   - 💡 Ignore github's tips on quick setup
+## Part 3
 - Specify a new remote origin repository, replace the github link with the one of your repo
   ```
   $ git remote add origin https://github.com/username/MICRO-315-TPs
   ```
-- Verify the new remote
+- Verify the new remotes
+  ```
   $ git remote -v
   origin          https://github.com/username/TPs (fetch)
   origin          https://github.com/username/TPs (push)
@@ -117,6 +121,10 @@
 # 💻 Computer 2
 - Execute this steps only once the work on computer 1 is over
 - Launch a terminal in the Workplace_EPuck2 directory
+  - on Windows, launch git bash (and not cmd or powershell) with right click in the right directory
+    <p float="left">
+      <img src="https://raw.githubusercontent.com/wiki/epfl-mobots/MICRO-315-TPs-Student/pictures/git/git_bash.PNG" alt="drawing" width="330"/>
+    </p>
 - Clone your workmate repository
   ```
   & git clone https://github.com/username/TPs
@@ -125,7 +133,34 @@
   ```
   & git remote add upstream https://github.com/epfl-mobots/MICRO-315-TPs-Student
   ```
-- Checkout to TP1_Exercise branch
+- Verify the content of the file .git/config
+  ```
+  [core]
+          repositoryformatversion = 0
+          filemode = false
+          bare = false
+          logallrefupdates = true
+          symlinks = false
+          ignorecase = true
+  [remote "upstream"]
+          url = https://github.com/epfl-mobots/MICRO-315-TPs-Student
+          fetch = +refs/heads/*:refs/remotes/upstream/*
+  [branch "main"]
+          remote = origin
+          merge = refs/heads/main
+  [remote "origin"]
+          url = https://github.com/username/TPs
+          fetch = +refs/heads/*:refs/remotes/origin/*
+  [branch "TP1_Exercise"]
+          remote = origin
+          merge = refs/heads/TP1_Exercise
+  ```
+- Checkout to TP1_Exercise branch which should automatically track the remote **origin**
   ```
   $ git checkout TP1_Exercise
+  Switched to a new branch 'TP1_Exercise'
+  branch 'TP1_Exercise' set up to track 'origin/TP1_Exercise'.
   ```
+# 💡 Further readings
+- Congratulations, you have successfully set up your TPs' environment
+- You can now go back to [TP1 - Part 5](https://github.com/epfl-mobots/MICRO-315-TPs-Student/tree/TP1_Exercise#part-5---stm32f4-microcontroller-and-gpio-configuration)
