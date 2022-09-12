@@ -11,6 +11,7 @@
 - [Testing the EPuck2]() 🚫
 # 🐈 Git
 - [Presenting Git]() 🚫
+- [Setting up git for TPs](https://github.com/epfl-mobots/MICRO-315-TPs-Student/wiki/Git-Setting-up-git-for-TPs) 🚧
 - [Working in groups]() 🚫
 # ⚡ STM32
 - [Presenting the STM32]() 🚫
