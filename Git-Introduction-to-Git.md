@@ -1,9 +1,13 @@
 # 🐈 Introduction
 - Git is a worldwide professional tool used to version control project, such tools are essential when working in group
-- if the installation of the EPuck2 was correctly followed, then git should be already installed
 - this wiki pages intends to quickly introduce to the basics of git
 
 # 🔌 Initiate a git repository locally
+## ⚠ Pre-requist
+- Install [EPuck2 IDE](https://github.com/epfl-mobots/MICRO-315-TPs-Student/tree/TP1_Exercise#part-1---integrated-development-environment-ide)
+
+
+## 👉 Create the directory and initiate Git
 - In this section, you will be mostly using git through the git cli (command line interface) which will teach you the most basic of git operations
 - Launch a terminal in the Workplace_EPuck2 directory
   - on Windows, launch git bash (and not cmd or powershell) with right click in the right directory
@@ -25,6 +29,7 @@
   $ ls -a
   ./  ../  .git/
   ```
+## 👉 Your first commits
 - Let's create some files
   ```
   $ echo "hello world" > README.md #Creates a file named README.md with hello world written in it
@@ -55,6 +60,7 @@
   $ git add * #to add a every file and folder modified in the current directory and subdirectories
   $ git commit -m "Created some files"
   ```
+## 👉 Rollback to a previous version
 - Let's now try to roll back to the latest commit
   - First list the previous commit made in the current branch
     ```bash
@@ -75,7 +81,7 @@
     $ ls -a
     $ cat README.md
     ```
-    - the long string after **commit** is the commit's unique ID, in this case a46961f63b6db1ea19acaec283e7b850ff8941ee (yours will be different)
+  - the long string after **commit** is the commit's unique ID, in this case a46961f63b6db1ea19acaec283e7b850ff8941ee (yours will be different)
   - Roll back to the first commit
     ```bash
     $ git checkout a46961f63b6db1ea19acaec283e7b850ff8941ee
@@ -88,6 +94,7 @@
     $ git checkout master
     ```
   - Verify with `ls` and `cat README.md`
+## 👉 Another branch
 - Let's now create a branch
   ```bash  
   $ git checkout -b my_branch
@@ -108,6 +115,7 @@
   $ git add *
   $ git commit -m "Luisa added the main function"
   ```
+## 👉 Merge the branches
 - It's now time to merge the changes made the two individuals in the master branch
   ```bash
   git merge master my_branch
@@ -141,10 +149,10 @@
     </p>
 
 # 🌍 Create a git repository on Github
-## Pre-requist
+## ⚠ Pre-requist
 - Own a Github account
 
-## Create a repository
+## 👉 Create a repository
 - Click on `New`
   <p float="left">
     <img src="https://raw.githubusercontent.com/wiki/epfl-mobots/MICRO-315-TPs-Student/pictures/git/new_repo_1.PNG" alt="drawing" width="550"/>
@@ -153,7 +161,7 @@
   <p float="left">
     <img src="https://raw.githubusercontent.com/wiki/epfl-mobots/MICRO-315-TPs-Student/pictures/git/new_repo_3.PNG" alt="drawing" width="550"/>
   </p>
-## Add a remote
+## 👉 Add a remote
 - Re-launch a terminal in the Workplace_EPuck2/GitIntro directory
   - on Windows, launch git bash (and not cmd or powershell) with right click in the right directory
     <p float="left">
@@ -166,13 +174,14 @@
   git push -u origin --all #Push all branches to the remote origin
   ```
 - Verify the content of GitIntro is now on github
-  <p float="left">
+  -<p float="left">
     <img src="https://raw.githubusercontent.com/wiki/epfl-mobots/MICRO-315-TPs-Student/pictures/git/repo_github.PNG" alt="drawing" width="550"/>
   </p>
-  - `1` Here you can select and manage branches
-  - `2` Here you can see the content of the selected branch or commit
+
+  - 💡 `1` Here you can select and manage branches
+  - 💡 `2` Here you can see the content of the selected branch or commit
 - You can now clone your repository wherever you want
-  ```
+  ```bash
   cd ../ #Go to the WorkplaceEPuck2
   git clone https://github.com/username/GitIntro.git GitIntroCopy #Clone the repository into GitIntroCopy folder
   ```
@@ -188,5 +197,7 @@
 - `git log`: Browse and inspect the evolution of project files.
 - `git remote -v`: Show the associated remote repositories and their stored name, like origin.
 
-[inspiration](https://rogerdudler.github.io/git-guide/)
+# 💡 Further readings
+- [git - the simple guide](https://rogerdudler.github.io/git-guide/)
+- [git - guides](https://github.com/git-guides)
 
