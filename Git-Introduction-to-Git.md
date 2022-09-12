@@ -109,7 +109,30 @@
   ```
 - It's now time to merge the changes made the two individuals in the master branch
   ```bash
-  $ git merge master my_branch #Preview the merging changes
+  git merge master my_branch
   ```
+  ```bash
+  Auto-merging src/text1.c
+  CONFLICT (content): Merge conflict in src/text1.c
+  Automatic merge failed; fix conflicts and then commit the result.
+  ```
+  - In this perfectly normal to have conflicts at this point, in fact Marcus and Luisa have simulteanously modified the same file
+  - To resolve this conflict, we will be using VSCode
+  - Open the file text1.c with VSCode
+    <p float="left">
+      <img src="https://raw.githubusercontent.com/wiki/epfl-mobots/MICRO-315-TPs-Student/pictures/git/git_merge1.PNG" alt="drawing" width="330"/>
+    </p>
+  - Click on `Open in Merge Editor`
+    <p float="left">
+      <img src="https://raw.githubusercontent.com/wiki/epfl-mobots/MICRO-315-TPs-Student/pictures/git/git_merge2.PNG" alt="drawing" width="330"/>
+    </p>
+  - Check the box in 1 to add changes made by Luisa, and the box in 2 to add changes made by Marcus
+  - In the area 3, you can add further modifications
+  - Click on `Accept Merge`
+    <p float="left">
+      <img src="https://raw.githubusercontent.com/wiki/epfl-mobots/MICRO-315-TPs-Student/pictures/git/git_merge3.PNG" alt="drawing" width="330"/>
+    </p>
+  - Click on `Commit`
+
 
 [inspiration](https://rogerdudler.github.io/git-guide/)
