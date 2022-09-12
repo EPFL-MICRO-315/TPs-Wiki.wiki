@@ -3,7 +3,7 @@
 - It is very important to use the git tool, it's highly recommanded to read first [Introduction to Git](https://github.com/epfl-mobots/MICRO-315-TPs-Student/wiki/Git-Introduction-to-Git)
 - Only ONE person needs to perform the initialization of the github repository, this person will have to follow the steps in [Computer1's section](https://github.com/epfl-mobots/MICRO-315-TPs-Student/wiki/Git-Setting-up-git-for-TPs#-computer-1)
 - The other person will have to follow the steps in [Computer2's section](https://github.com/epfl-mobots/MICRO-315-TPs-Student/wiki/Git-Setting-up-git-for-TPs#-computer-2)
-- ⚠ The two members of the group must create github account if they do not own one
+- ⚠ The two members of the group must create github account if they do not yet own one
 
 # 💻 Computer 1
 ## Part 1
@@ -43,15 +43,15 @@
   - In fact there is no point having two repositories per group, one repository per group will makes sharing of your work much easier
   - Click on `New Repository`
     <p float="left">
-      <img src="https://github.com/epfl-mobots/MICRO-315-TPs-Student/blob/TP1_Exercise/pictures/new_repo_1.PNG" alt="drawing" width="500"/>
+      <img src="https://github.com/epfl-mobots/MICRO-315-TPs-Student/blob/TP1_Exercise/pictures/new_repo_1.PNG" alt="drawing" width="650"/>
     </p>
   - Name it as you wish, for instance **MICRO-315-TPs**
     <p float="left">
-      <img src="https://github.com/epfl-mobots/MICRO-315-TPs-Student/blob/TP1_Exercise/pictures/new_repo_2.PNG" alt="drawing" width="500"/>
+      <img src="https://github.com/epfl-mobots/MICRO-315-TPs-Student/blob/TP1_Exercise/pictures/new_repo_2.PNG" alt="drawing" width="600"/>
     </p>
   - Add your workmate in the collaborator list
     <p float="left">
-      <img src="https://github.com/epfl-mobots/MICRO-315-TPs-Student/blob/TP1_Exercise/pictures/collaborator.PNG" alt="drawing" width="500"/>
+      <img src="https://github.com/epfl-mobots/MICRO-315-TPs-Student/blob/TP1_Exercise/pictures/collaborator.PNG" alt="drawing" width="700"/>
     </p>
     
   - your workmate will receive an invitation by e-mail that he must accept
