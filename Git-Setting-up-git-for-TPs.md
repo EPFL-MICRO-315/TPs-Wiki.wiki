@@ -1,14 +1,16 @@
 # Introduction
 - This part explains how to set up the github repository that you will BOTH be using during the labs
-- It is very important to use the git tool
-- Only ONE person needs to perform the initialization of the github repository, this person will have to follow the steps in Computer1's section
-- The other person will have to follow the steps in Computer2's section
+- It is very important to use the git tool, it's highly recommanded to read first [Introduction to Git](https://github.com/epfl-mobots/MICRO-315-TPs-Student/wiki/Git-Introduction-to-Git)
+- Only ONE person needs to perform the initialization of the github repository, this person will have to follow the steps in [Computer1's section](https://github.com/epfl-mobots/MICRO-315-TPs-Student/wiki/Git-Setting-up-git-for-TPs#-computer-1)
+- The other person will have to follow the steps in [Computer2's section](https://github.com/epfl-mobots/MICRO-315-TPs-Student/wiki/Git-Setting-up-git-for-TPs#-computer-2)
 - ⚠ The two members of the group must create github account if they do not own one
 
 # 💻 Computer 1
 - Launch a terminal in the Workplace_EPuck2 directory
   - on Windows, launch git bash (and not cmd or powershell) with right click in the right directory
-  ![git_bash](pi)
+    <p float="left">
+      <img src="https://raw.githubusercontent.com/wiki/epfl-mobots/MICRO-315-TPs-Student/pictures/git/git_bash.PNG" alt="drawing" width="330"/>
+    </p>
   - on Linux and MacOS, launch any terminal you prefer
 - Clone the repository in the Workplace
   ```
