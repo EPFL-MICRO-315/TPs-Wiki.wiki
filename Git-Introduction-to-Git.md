@@ -120,17 +120,17 @@
   - To resolve this conflict, we will be using VSCode
   - Open the file text1.c with VSCode
     <p float="left">
-      <img src="https://raw.githubusercontent.com/wiki/epfl-mobots/MICRO-315-TPs-Student/pictures/git/git_merge1.PNG" alt="drawing" width="330"/>
+      <img src="https://raw.githubusercontent.com/wiki/epfl-mobots/MICRO-315-TPs-Student/pictures/git/git_merge1.PNG" alt="drawing" width="700"/>
     </p>
   - Click on `Open in Merge Editor`
     <p float="left">
-      <img src="https://raw.githubusercontent.com/wiki/epfl-mobots/MICRO-315-TPs-Student/pictures/git/git_merge2.PNG" alt="drawing" width="330"/>
+      <img src="https://raw.githubusercontent.com/wiki/epfl-mobots/MICRO-315-TPs-Student/pictures/git/git_merge2.PNG" alt="drawing" width="700"/>
     </p>
   - Check the box in 1 to add changes made by Luisa, and the box in 2 to add changes made by Marcus
   - In the area 3, you can add further modifications
   - Click on `Accept Merge`
     <p float="left">
-      <img src="https://raw.githubusercontent.com/wiki/epfl-mobots/MICRO-315-TPs-Student/pictures/git/git_merge3.PNG" alt="drawing" width="330"/>
+      <img src="https://raw.githubusercontent.com/wiki/epfl-mobots/MICRO-315-TPs-Student/pictures/git/git_merge3.PNG" alt="drawing" width="700"/>
     </p>
   - Click on `Commit`
 
