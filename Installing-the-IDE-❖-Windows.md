@@ -4,8 +4,8 @@
 - launch the install script Create_VSCode_e-puck2-main/Windows/install.bat
 - 💡 this window pop-up because the install script is not signed, however there are no risk so you can click on `run anyway`
 <p float="left">
-    <img src="https://github.com/epfl-mobots/MICRO-315-TPs-Student/wiki/pictures/install_IDE_windows/click_more_info.PNG" alt="drawing" width="500"/>
-    <img src="https://github.com/epfl-mobots/MICRO-315-TPs-Student/wiki/pictures/install_IDE_windows/run_anyway.PNG" alt="drawing" width="500"/>
+    <img src="https://github.com/epfl-mobots/MICRO-315-TPs-Student/wiki/pictures/windows/click_more_info.PNG" alt="drawing" width="500"/>
+    <img src="https://github.com/epfl-mobots/MICRO-315-TPs-Student/wiki/pictures/windows/run_anyway.PNG" alt="drawing" width="500"/>
 </p>
 
 # 👉 Step 2
@@ -15,19 +15,19 @@
 - click on **`Yes`** to authorize the Git installer to proceed
 - inside the git installer, click on **`next`** and then **`finish`**, make sure that Git Credential Manager is selected
 <p float="left">
-    <img src="https://github.com/epfl-mobots/MICRO-315-TPs-Student/wiki/pictures/install_IDE_windows/git_prompt.PNG" alt="drawing" width="640"/>
-    <img src="https://github.com/epfl-mobots/MICRO-315-TPs-Student/wiki/pictures/install_IDE_windows/gcm.PNG" alt="drawing" width="360"/>
+    <img src="https://github.com/epfl-mobots/MICRO-315-TPs-Student/wiki/pictures/windows/git_prompt.PNG" alt="drawing" width="640"/>
+    <img src="https://github.com/epfl-mobots/MICRO-315-TPs-Student/wiki/pictures/windows/gcm.PNG" alt="drawing" width="360"/>
 </p>
 
 # 👉 Step 3
 - the IDE is by default installed under `C:/Users/NomUtilisateur/AppData/Roaming`, it is however possible type another path if needed
 <p float="left">
-    <img src="https://github.com/epfl-mobots/MICRO-315-TPs-Student/wiki/pictures/install_IDE_windows/install_path.PNG" alt="drawing" width="600"/>
+    <img src="https://github.com/epfl-mobots/MICRO-315-TPs-Student/wiki/pictures/windows/install_path.PNG" alt="drawing" width="600"/>
 </p>
 - if the install script encounters no errors, the output should look something the pictures below
 <p>
-    <img src="https://github.com/epfl-mobots/MICRO-315-TPs-Student/wiki/pictures/install_IDE_windows/install1.PNG" alt="drawing" width="500"/>
-    <img src="https://github.com/epfl-mobots/MICRO-315-TPs-Student/wiki/pictures/install_IDE_windows/install2.PNG" alt="drawing" width="1100"/>
+    <img src="https://github.com/epfl-mobots/MICRO-315-TPs-Student/wiki/pictures/windows/install1.PNG" alt="drawing" width="500"/>
+    <img src="https://github.com/epfl-mobots/MICRO-315-TPs-Student/wiki/pictures/windows/install2.PNG" alt="drawing" width="1100"/>
 </p>
 
 # 👉 Step 4
@@ -35,7 +35,7 @@
 - type *`y`* and **`enter`** to have shortcuts on the desktop and start menu
 - if the install script encounters no errors, the output should look something the pictures below
 <p float="left">
-    <img src="https://github.com/epfl-mobots/MICRO-315-TPs-Student/wiki/pictures/install_IDE_windows/install3.PNG" alt="drawing" width="900"/>
+    <img src="https://github.com/epfl-mobots/MICRO-315-TPs-Student/wiki/pictures/windows/install3.PNG" alt="drawing" width="900"/>
 </p>
 
 Congratulations ! The IDE VSCode EPuck2 has been successfully installed 🥇
@@ -44,7 +44,7 @@ Congratulations ! The IDE VSCode EPuck2 has been successfully installed 🥇
 When you first launch the IDE VSCode EPuck2, the windows firewall will alert you about some functionalities that has been blocked
 - click on **`cancel`**
 <p float="left">
-    <img src="https://github.com/epfl-mobots/MICRO-315-TPs-Student/wiki/pictures/install_IDE_windows/first_start.PNG" alt="drawing" width="700"/>
+    <img src="https://github.com/epfl-mobots/MICRO-315-TPs-Student/wiki/pictures/windows/first_start.PNG" alt="drawing" width="700"/>
 </p>
 
 
