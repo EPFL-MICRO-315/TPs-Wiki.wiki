@@ -1,6 +1,6 @@
 # [Home](https://github.com/epfl-mobots/MICRO-315-TPs-Student/wiki)
 # 🦴 Installing the IDE
-- [❖  Windows](https://github.com/epfl-mobots/MICRO-315-TPs-Student/wiki/Installing-the-IDE---%E2%9D%96-Windows) 🔥
+- [❖  Windows](https://github.com/epfl-mobots/MICRO-315-TPs-Student/wiki/Installing-the-IDE-%E2%9D%96-Windows) 🔥
 - [🍎 MacOS]() 🚫
 - [🐧 Linux]() 🚫
 # 🏠 IDE
