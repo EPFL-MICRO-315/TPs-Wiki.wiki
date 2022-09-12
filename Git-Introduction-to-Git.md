@@ -6,7 +6,6 @@
 ## ⚠ Pre-requist
 - Install [EPuck2 IDE](https://github.com/epfl-mobots/MICRO-315-TPs-Student/tree/TP1_Exercise#part-1---integrated-development-environment-ide)
 
-
 ## 👉 Create the directory and initiate Git
 - In this section, you will be mostly using git through the git cli (command line interface) which will teach you the most basic of git operations
 - Launch a terminal in the Workplace_EPuck2 directory
@@ -185,6 +184,19 @@
   cd ../ #Go to the WorkplaceEPuck2
   git clone https://github.com/username/GitIntro.git GitIntroCopy #Clone the repository into GitIntroCopy folder
   ```
+
+# 🔭 Some theory
+## Workflow
+- Your local repository consists of three **trees** maintained by git
+- The first one is your `Working Directory` which holds the actual files
+
+                         ↓ $ git add 
+- The second one is the `Index` whichacts as a staging area
+
+                         ↓ $ git commit
+- Finally, the `HEAD` which points to the last commit you've made.
+## Remote
+
 # Index
 - `git clone [url]`: Clone (download) a repository that already exists on GitHub, including all of the files, branches, and commits.
 - `git status`: Always a good idea, this command shows you what branch you're on, what files are in the working or staging directory, and any other important information.
