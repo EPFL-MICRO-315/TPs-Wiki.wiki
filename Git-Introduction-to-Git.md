@@ -3,7 +3,7 @@
 - if the installation of the EPuck2 was correctly followed, then git should be already installed
 - this wiki pages intends to quickly introduce to the basics of git
 
-# Initiate a git repository locally
+# 🔌 Initiate a git repository locally
 - In this section, you will be mostly using git through the git cli (command line interface) which will teach you the most basic of git operations
 - Launch a terminal in the Workplace_EPuck2 directory
   - on Windows, launch git bash (and not cmd or powershell) with right click in the right directory
@@ -134,8 +134,13 @@
       <img src="https://raw.githubusercontent.com/wiki/epfl-mobots/MICRO-315-TPs-Student/pictures/git/git_merge3.PNG" alt="drawing" width="700"/>
     </p>
   - Click on `Commit`
+- The merge is now complete, let's see the repository history
+    <p float="left">
+      <img src="https://raw.githubusercontent.com/wiki/epfl-mobots/MICRO-315-TPs-Student/pictures/git/git_history1.PNG" alt="drawing" width="300"/>
+      <img src="https://raw.githubusercontent.com/wiki/epfl-mobots/MICRO-315-TPs-Student/pictures/git/git_history2.PNG" alt="drawing" width="440"/>
+    </p>
 
-# Create a git repository on Github
+# 🌍 Create a git repository on Github
 
 
 # Index
