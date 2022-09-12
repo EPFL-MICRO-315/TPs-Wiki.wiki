@@ -43,11 +43,11 @@
   - In fact there is no point having two repositories per group, one repository per group will makes sharing of your work much easier
   - Click on `New Repository`
     <p float="left">
-      <img src="https://github.com/epfl-mobots/MICRO-315-TPs-Student/blob/TP1_Exercise/pictures/new_repo_1.PNG" alt="drawing" width="650"/>
+      <img src="https://raw.githubusercontent.com/wiki/epfl-mobots/MICRO-315-TPs-Student/pictures/git/new_repo_1.PNG" alt="drawing" width="650"/>
     </p>
   - Name it as you wish, for instance **MICRO-315-TPs**
     <p float="left">
-      <img src="https://github.com/epfl-mobots/MICRO-315-TPs-Student/blob/TP1_Exercise/pictures/new_repo_2.PNG" alt="drawing" width="600"/>
+      <img src="https://raw.githubusercontent.com/wiki/epfl-mobots/MICRO-315-TPs-Student/pictures/git/new_repo_2.PNG" alt="drawing" width="600"/>
     </p>
   - Add your workmate in the collaborator list
     <p float="left">
