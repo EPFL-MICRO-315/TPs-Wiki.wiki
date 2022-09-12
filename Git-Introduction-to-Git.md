@@ -167,8 +167,10 @@
   ```
 - Verify the content of GitIntro is now on github
   <p float="left">
-    <img src="https://raw.githubusercontent.com/wiki/epfl-mobots/MICRO-315-TPs-Student/pictures/git/git_bash.PNG" alt="drawing" width="330"/>
+    <img src="https://raw.githubusercontent.com/wiki/epfl-mobots/MICRO-315-TPs-Student/pictures/git/repo_github.PNG" alt="drawing" width="550"/>
   </p>
+  - `1` Here you can select and manage branches
+  - `2` Here you can see the content of the selected branch or commit
 - You can now clone your repository wherever you want
   ```
   cd ../ #Go to the WorkplaceEPuck2
