@@ -147,13 +147,33 @@
 ## Create a repository
 - Click on `New`
   <p float="left">
-    <img src="https://raw.githubusercontent.com/wiki/epfl-mobots/MICRO-315-TPs-Student/pictures/git/new_repo_1.PNG" alt="drawing" width="300"/>
+    <img src="https://raw.githubusercontent.com/wiki/epfl-mobots/MICRO-315-TPs-Student/pictures/git/new_repo_1.PNG" alt="drawing" width="550"/>
   </p>
 - Choose a name for your repository and click on `Create repository` 
   <p float="left">
-    <img src="https://raw.githubusercontent.com/wiki/epfl-mobots/MICRO-315-TPs-Student/pictures/git/new_repo_2.PNG" alt="drawing" width="300"/>
+    <img src="https://raw.githubusercontent.com/wiki/epfl-mobots/MICRO-315-TPs-Student/pictures/git/new_repo_3.PNG" alt="drawing" width="550"/>
   </p>
-
+## Add a remote
+- Re-launch a terminal in the Workplace_EPuck2/GitIntro directory
+  - on Windows, launch git bash (and not cmd or powershell) with right click in the right directory
+    <p float="left">
+      <img src="https://raw.githubusercontent.com/wiki/epfl-mobots/MICRO-315-TPs-Student/pictures/git/git_bash.PNG" alt="drawing" width="330"/>
+    </p>
+  - on Linux and MacOS, launch any terminal you prefer
+- Add a remote pointing to the newly created github repo to the exist repo GitIntro
+  ```bash
+  git remote add origin https://github.com/username/GitIntro.git
+  git push -u origin --all #Push all branches to the remote origin
+  ```
+- Verify the content of GitIntro is now on github
+  <p float="left">
+    <img src="https://raw.githubusercontent.com/wiki/epfl-mobots/MICRO-315-TPs-Student/pictures/git/git_bash.PNG" alt="drawing" width="330"/>
+  </p>
+- You can now clone your repository wherever you want
+  ```
+  cd ../ #Go to the WorkplaceEPuck2
+  git clone https://github.com/username/GitIntro.git GitIntroCopy #Clone the repository into GitIntroCopy folder
+  ```
 # Index
 - `git clone [url]`: Clone (download) a repository that already exists on GitHub, including all of the files, branches, and commits.
 - `git status`: Always a good idea, this command shows you what branch you're on, what files are in the working or staging directory, and any other important information.
