@@ -3,7 +3,7 @@
 - if the installation of the EPuck2 was correctly followed, then git should be already installed
 - this wiki pages intends to quickly introduce to the basics of git
 
-# Initiate a git repository
+# Initiate a git repository locally
 - Launch a terminal in the Workplace_EPuck2 directory
   - on Windows, launch git bash (and not cmd or powershell) with right click in the right directory
     <p float="left">
@@ -47,8 +47,8 @@
   ```bash
   $ mkdir folder
   $ echo "goodbye world" > README.md # README.md now contains goodbye world
-  $ echo "here is a text line" > src/text1.txt
-  $ echo "here is another text line" > src/text2.txt
+  $ echo "//here is a text line" > src/text1.c
+  $ echo "//here is another text line" > src/text2.c
   $ git add * #to add a every file and folder modified in the current directory and subdirectories
   $ git commit -m "Created some files"
   ```
@@ -80,4 +80,25 @@
     $ cat README.md
     ```
   - You can see that the repo has now the same content it had when we did our first commit
+  - Go back to the latest commit (which is also the HEAD / tip of the branch)
+    ```
+    $ git checkout master
+    ```
+  - Verify with `ls` and `cat README.md`
+- Let's now create a branch
+  ```bash  
+  $ git checkout -b my_branch
+  $ git checkout my_branch #switch to the branch my_branch
+  ```
+  - You cans see with `ls` and `cat README.md` that this branch has the content (files and folder) as the branch we checked out before
+  - Let's modify the file src/text1.c and commit the changes 
+  ```bash
+  $ echo "int main() {}" >> folder/text1.c
+  $ git add *
+  $ git commit -m "added the main function"
+  ```
+- Let's go back to the master branch and merge the changes made in the master branch
+  ```bash
+  $ git checkout master
+  $ git merge my_branch
 [inspiration](https://rogerdudler.github.io/git-guide/)
