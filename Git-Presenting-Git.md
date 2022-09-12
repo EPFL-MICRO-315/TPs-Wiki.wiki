@@ -3,3 +3,4 @@
 - if the installation of the EPuck2 was correctly followed, then git should be already installed
 - this wiki pages intends to quickly introduce to the basics of git
 
+[inspiration](https://rogerdudler.github.io/git-guide/)
