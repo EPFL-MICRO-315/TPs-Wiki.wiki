@@ -11,6 +11,7 @@
 - [Testing the EPuck2]() 🚫
 # 🐈 Git
 - [Presenting Git]() 🚫
+- [Setting up gir for TPs]() 🚧
 - [Working in groups]() 🚫
 # ⚡ STM32
 - [Presenting the STM32]() 🚫
