@@ -4,6 +4,7 @@
 - this wiki pages intends to quickly introduce to the basics of git
 
 # Initiate a git repository locally
+- In this section, you will be mostly using git through the git cli (command line interface) which will teach you the most basic of git operations
 - Launch a terminal in the Workplace_EPuck2 directory
   - on Windows, launch git bash (and not cmd or powershell) with right click in the right directory
     <p float="left">
@@ -126,13 +127,28 @@
     <p float="left">
       <img src="https://raw.githubusercontent.com/wiki/epfl-mobots/MICRO-315-TPs-Student/pictures/git/git_merge2.PNG" alt="drawing" width="700"/>
     </p>
-  - Check the box in 1 to add changes made by Luisa, and the box in 2 to add changes made by Marcus
-  - In the area 3, you can add further modifications
+  - Check the box in `1` to add changes made by Luisa, and the box in `2` to add changes made by Marcus
+  - In the area `3`, you can add further modifications
   - Click on `Accept Merge`
     <p float="left">
       <img src="https://raw.githubusercontent.com/wiki/epfl-mobots/MICRO-315-TPs-Student/pictures/git/git_merge3.PNG" alt="drawing" width="700"/>
     </p>
   - Click on `Commit`
 
+# Create a git repository on Github
+
+
+# Index
+- `git clone [url]`: Clone (download) a repository that already exists on GitHub, including all of the files, branches, and commits.
+- `git status`: Always a good idea, this command shows you what branch you're on, what files are in the working or staging directory, and any other important information.
+- `git branch`: This shows the existing branches in your local repository. You can also use git branch [banch-name] to create a branch from your current location, or git branch --all to see all branches, both the local ones on your machine, and the remote tracking branches stored from the last git pull or - `git fetch` from the remote.
+- `git checkout [branch-name]`: Switches to the specified branch and updates the working directory.
+- `git add [file]`: Snapshots the file in preparation for versioning, adding it to the staging area.
+- `git commit -m "descriptive message"`: Records file snapshots permanently in version history.
+- `git pull`: Updates your current local working branch with all new commits from the corresponding remote branch on GitHub. git pull is a combination of `git fetch` and `git merge`.
+- `git push`: Uploads all local branch commits to the remote.
+- `git log`: Browse and inspect the evolution of project files.
+- `git remote -v`: Show the associated remote repositories and their stored name, like origin.
 
 [inspiration](https://rogerdudler.github.io/git-guide/)
+
