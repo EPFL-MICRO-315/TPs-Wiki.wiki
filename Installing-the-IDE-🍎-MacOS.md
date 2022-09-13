@@ -15,24 +15,25 @@
 - 💡 it's highly recommended to type *`y`* if you are not sure whether or not Git Credential Manager is installed
 <p float="left">
     <img src="https://github.com/epfl-mobots/MICRO-315-TPs-Student/wiki/pictures/macos/2.png" alt="drawing" width="640"/>
-    <img src="https://github.com/epfl-mobots/MICRO-315-TPs-Student/wiki/pictures/macos/3.png" alt="drawing" width="360"/>
+    <img src="https://github.com/epfl-mobots/MICRO-315-TPs-Student/wiki/pictures/macos/3.png" alt="drawing" width="640"/>
 </p>
 
 # 👉 Step 3
 - the IDE is by default installed under `/Users/NomUtilisateur/Applications/`, it is however possible type another path if needed
 <p float="left">
-    <img src="https://github.com/epfl-mobots/MICRO-315-TPs-Student/wiki/pictures/macos/4.png" alt="drawing" width="600"/>
+    <img src="https://github.com/epfl-mobots/MICRO-315-TPs-Student/wiki/pictures/macos/4.png" alt="drawing" width="640"/>
 </p>
+
 - if the install script encounters no errors, the output should look something the pictures below
 <p>
-    <img src="https://github.com/epfl-mobots/MICRO-315-TPs-Student/wiki/pictures/windows/5.png" alt="drawing" width="500"/>
+    <img src="https://github.com/epfl-mobots/MICRO-315-TPs-Student/wiki/pictures/macos/5.png" alt="drawing" width="640"/>
 </p>
 
 # 👉 Step 4
 - by default, the workplace folder is located at `/Users/NomUtilisateur/Documents/Workplace_EPuck2`, it is however possible type another path if needed
 - if the install script encounters no errors, the output should look something the pictures below
 <p float="left">
-    <img src="https://github.com/epfl-mobots/MICRO-315-TPs-Student/wiki/pictures/macos/6.png" alt="drawing" width="900"/>
+    <img src="https://github.com/epfl-mobots/MICRO-315-TPs-Student/wiki/pictures/macos/6.png" alt="drawing" width="640"/>
 </p>
 
 Congratulations ! The IDE VSCode EPuck2 has been successfully installed 🥇
