@@ -1,7 +1,7 @@
 # 👉 Step 1
 - download the .zip of the setup program: https://github.com/epfl-mobots/Create_VSCode_e-puck2/archive/refs/heads/main.zip
 - extract the .zip (right click - extract)
-- launch the install script Create_VSCode_e-puck2-main/Windows/install.bat
+- launch the install script **Create_VSCode_e-puck2-main/Windows/install.bat**
 - 💡 this window pop-up because the install script is not signed, however there are no risk so you can click on `run anyway`
 <p float="left">
     <img src="https://github.com/epfl-mobots/MICRO-315-TPs-Student/wiki/pictures/windows/click_more_info.PNG" alt="drawing" width="500"/>
@@ -24,10 +24,13 @@
 <p float="left">
     <img src="https://github.com/epfl-mobots/MICRO-315-TPs-Student/wiki/pictures/windows/install_path.PNG" alt="drawing" width="600"/>
 </p>
+
 - if the install script encounters no errors, the output should look something the pictures below
 <p>
     <img src="https://github.com/epfl-mobots/MICRO-315-TPs-Student/wiki/pictures/windows/install1.PNG" alt="drawing" width="500"/>
-    <img src="https://github.com/epfl-mobots/MICRO-315-TPs-Student/wiki/pictures/windows/install2.PNG" alt="drawing" width="1100"/>
+</p>
+<p>
+    <img src="https://github.com/epfl-mobots/MICRO-315-TPs-Student/wiki/pictures/windows/install2.PNG" alt="drawing" width="700"/>
 </p>
 
 # 👉 Step 4
@@ -43,6 +46,16 @@ Congratulations ! The IDE VSCode EPuck2 has been successfully installed 🥇
 # ⚠ first launch of the IDE
 When you first launch the IDE VSCode EPuck2, the windows firewall will alert you about some functionalities that has been blocked
 - click on **`cancel`**
+<p float="left">
+    <img src="https://github.com/epfl-mobots/MICRO-315-TPs-Student/wiki/pictures/windows/first_start.PNG" alt="drawing" width="700"/>
+</p>
+
+# ⚠ DFU-Util
+- In the case you have to program the main processor using the dfu mode, you might need to install a driver for the STM32 DFU
+- Go to your **InstallPath**/EPuck2Tools/Utils
+- Run zadig-2.3.exe
+- Select libusbK
+- click on **`Install WCID Driver`**
 <p float="left">
     <img src="https://github.com/epfl-mobots/MICRO-315-TPs-Student/wiki/pictures/windows/first_start.PNG" alt="drawing" width="700"/>
 </p>
