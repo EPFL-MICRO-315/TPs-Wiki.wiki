@@ -34,5 +34,9 @@
 
 Congratulations ! The IDE VSCode EPuck2 has been successfully installed 🥇
 
+# ⚠ Info
+- The install.sh script has been tested on Ubuntu 22.04.01
+- it should however work without issue on other Linux's distribution
+
 # 💡 Further readings
 - [Structure de l'IDE - Les Outils](#structure-des-outils-de-lide)
