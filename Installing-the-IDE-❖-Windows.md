@@ -51,13 +51,19 @@ When you first launch the IDE VSCode EPuck2, the windows firewall will alert you
 </p>
 
 # ⚠ DFU-Util
-- In the case you have to program the main processor using the dfu mode, you might need to install a driver for the STM32 DFU
+- In the case you have to program the main processor using the DFU mode, you might need to install a driver for the STM32 BOOTLOADER
+- You can see whether or not a driver is installed for the STM32 BOOTLOADER by opening the device manager and searching for **STM32 BOOTLOADER**
+- ⚠ the epuck2 must be connected and booted in the main processor DFU mode
+<p float="left">
+    <img src="https://github.com/epfl-mobots/MICRO-315-TPs-Student/wiki/pictures/windows/driver_issue.PNG" alt="drawing" width="700"/>
+</p>
+
 - Go to your **InstallPath**/EPuck2Tools/Utils
 - Run zadig-2.3.exe
 - Select libusbK
 - click on **`Install WCID Driver`**
 <p float="left">
-    <img src="https://github.com/epfl-mobots/MICRO-315-TPs-Student/wiki/pictures/windows/first_start.PNG" alt="drawing" width="700"/>
+    <img src="https://github.com/epfl-mobots/MICRO-315-TPs-Student/wiki/pictures/windows/zadig.PNG" alt="drawing" width="700"/>
 </p>
 
 
