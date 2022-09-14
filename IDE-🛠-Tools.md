@@ -1,15 +1,17 @@
-# Main tools
-- Visual Studio Code,
-- Visual Studio Code's extensions:
-    - C/C++ from Microsoft
-    - Cortex-Debug from marus25
-    - Task Runner
-- Git
-- Git credential manager
-- ARM Toolchain
-- Make
+# 🛠 Main tools
+| Tool | Usage |
+|---|---|
+| `Visual Studio Code` | Editing software |
+| `C/C++ from Microsoft` | VSCode extension adding support for C/C++ |
+| `Cortex-Debug from marus25` | VSCode extension adding support for cortex based MCUs |
+| `Task Runner` | VSCode extension adding launch task's buttons |
+| `Git` | Version control system |
+| `Git credential manager` | Store your git password and email |
+| `ARM Toolchain` | Compile and debug for ARM based MCUs |
+| `Make` | Execute makefile |
 
-# Install folder's structure
+# Install folder's structure 🌲
+- IDE's tools are installed in the following structure (it is a little bit different for MacOS)
 ```
 Installation folder
  │
@@ -41,17 +43,29 @@ Installation folder
 ```
 
 # Working folder Workplace_EPuck2
-The folder **Workplace_EPuck2** is meaned to store every librairies used during the labs.
-However the C librairy is stored under *InstallPath/gcc-arm-none-eabi-7-2017-q4-major*.
-Labs files and the mini-project will also be stored under **Workplace_EPuck2**.
-The **Workplace_EPuck2** folder's structure is the following:
+## Librairies 📚
+- The folder **Workplace_EPuck2/Lib** is meaned to store every librairies used during the labs.
+- However the C librairy is stored under *InstallPath/gcc-arm-none-eabi-7-2017-q4-major*.
+
+## Labs 🥼
+- Labs files and the mini-project will be stored under **Workplace_EPuck2/TPs**.
+- One must checkout branches to switch between TP1_Exercise, TP1_Solution, ...
+  - e.g:
+    ```bash
+    git checkout TP1_Solution #Switch to the tp1's solution
+    ``` 
+- The **Workplace_EPuck2** folder's structure is the following:
 ```
 Workplace_EPuck2
  │
  ├── Lib
- │   ├── e-puck2_main-processor         : Reference code for testing purpose and used as library too for TPs based on ChibiOS RTOS
- │   └── ST                             : Library for first basic TPs (without RTOS)
- ├── TP1
- ├── TP2
+ │   ├── e-puck2_main-processor         : Library used for TPs based on ChibiOS RTOS
+ │   └── ST                             : Library used for first basic TPs (without RTOS)
+ ├── TPs                                :  
+ │   ├── git branch TP1_Exercise        
+ │   ├── git branch TP1_Solution
+ │   ├── git branch TP2_Exercise
+ │   ├── git branch TP2_Solution
+ │   └── ...
  └── ...
  ```
