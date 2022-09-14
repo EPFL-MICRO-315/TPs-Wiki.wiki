@@ -61,7 +61,7 @@ Workplace_EPuck2
  ├── Lib
  │   ├── e-puck2_main-processor         : Library used for TPs based on ChibiOS RTOS
  │   └── ST                             : Library used for first basic TPs (without RTOS)
- ├── TPs                                :  
+ ├── TPs
  │   ├── git branch TP1_Exercise        
  │   ├── git branch TP1_Solution
  │   ├── git branch TP2_Exercise
