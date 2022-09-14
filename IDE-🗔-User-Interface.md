@@ -1,8 +1,8 @@
-# **Prerequest**
+# **Prerequisites**
 Install the IDE :
-- [❖  Windows](https://github.com/epfl-mobots/MICRO-315-TPs-Student/wiki/Installation-de-l'IDE---%E2%9D%96-Windows)
-- [🍎 MacOS](https://github.com/epfl-mobots/MICRO-315-TPs)
-- [🐧 Linux](https://github.com/epfl-mobots/MICRO-315-TPs)
+- [❖  Windows](https://github.com/epfl-mobots/MICRO-315-TPs-Student/wiki/Installing-the-IDE-%E2%9D%96-Windows)
+- [🍎 MacOS](https://github.com/epfl-mobots/MICRO-315-TPs-Student/wiki/Installing-the-IDE-%F0%9F%8D%8E-MacOS)
+- [🐧 Linux](https://github.com/epfl-mobots/MICRO-315-TPs-Student/wiki/Installing-the-%F0%9F%90%A7-Linux)
 
 # **First start**
 On the first start, VSCode EPuck2 should something likes this:
