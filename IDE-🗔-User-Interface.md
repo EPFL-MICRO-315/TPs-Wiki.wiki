@@ -1,10 +1,10 @@
-# **Prerequisites**
+# ⏚ **Prerequisites**
 - Install the IDE :
   - [❖  Windows](https://github.com/epfl-mobots/MICRO-315-TPs-Student/wiki/Installing-the-IDE-%E2%9D%96-Windows)
   - [🍎 MacOS](https://github.com/epfl-mobots/MICRO-315-TPs-Student/wiki/Installing-the-IDE-%F0%9F%8D%8E-MacOS)
   - [🐧 Linux](https://github.com/epfl-mobots/MICRO-315-TPs-Student/wiki/Installing-the-%F0%9F%90%A7-Linux)
 
-# **First start**
+# 🔰 **First start**
 - On the first start, VSCode EPuck2 should something likes this:
 <p float="left">
     <img src="https://github.com/epfl-mobots/MICRO-315-TPs-Student/wiki/pictures/interface_vscode_epuck2/first_start.PNG" alt="drawing" width="900"/>
