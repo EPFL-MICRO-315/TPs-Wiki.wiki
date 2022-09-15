@@ -19,7 +19,7 @@
     </p>
   - ⚠ There are 6 launch configurations on the picture because the opened folder (**Workplace_EPuck2/Lib**) has configurations for testing the **e-puck2_main-processor** and **ST** librairies
 
-# Usage of the debugger
+# 🌌 Usage of the debugger
 - It is possible to debug in many different ways once the debugger is connected to the EPuck2
   - **Breakpoint**: to stop the program once the PC reaches a specific line, click on the left of the line, manage all breakpoints in 
   - **Restart or Reset**: the EPuck2: Has the same effect as if the hardware reset button is pressed
@@ -39,10 +39,12 @@
   5. **Cortex Peripherals**: display the cortex peripherals registers' values
   6. **Cortex registers**: display the cortex's registers
 
-## Example
+## 🛶 Example
 - In this example, we put a breakpoint on the line `47`
 - Once the PC reaches this breakpoint, we click on **Step into**
 - the PC then jumps in the content of the sub-routine gpio_toggle()
+- In the **Call stack** tab, you can see currently active sub-routines
+  - the active sub-routine is the one on the top of the list
 - to go out of this sub-routine and be back in the main function, we can either:
   - Click on **Step out**
   - Click on **Step over** until the PC reaches the end of the sub-routine
