@@ -42,7 +42,7 @@
   - 💡 A **remote** is a version of repository stored elsewhere, usually on a server 
 
 ## Part 2
-- Specify another remote repository, this new remote is where you will fetch the Solutions
+- Specify another remote repository named reference, this new remote is where you will fetch the Solutions
   ```
   $ git remote add origin https://github.com/EPFL-MICRO-315/TPs-Student
   ```
@@ -51,8 +51,8 @@
   $ git remote -v
   origin        https://github.com/EPFL-MICRO-315/tps-2023-group_123456_789123 (fetch)
   origin        https://github.com/EPFL-MICRO-315/tps-2023-group_123456_789123 (push)
-  solution      https://github.com/EPFL-MICRO-315/TPs-Student (fetch)
-  solution      https://github.com/EPFL-MICRO-315/TPs-Student (push)
+  reference     https://github.com/EPFL-MICRO-315/TPs-Student (fetch)
+  reference     https://github.com/EPFL-MICRO-315/TPs-Student (push)
   ```
 - Checkout to TP1_Exercise branch and push the changes to your repo
   ```
@@ -84,7 +84,7 @@
           logallrefupdates = true
           symlinks = false
           ignorecase = true
-  [remote "solution"]
+  [remote "reference"]
           url = https://github.com/EPFL-MICRO-315/TPs-Student
           fetch = +refs/heads/*:refs/remotes/upstream/*
   [branch "main"]
