@@ -4,7 +4,7 @@
 
 # 🔌 Initiate a git repository locally
 ## ⚠ Pre-requist
-- Install [EPuck2 IDE](https://github.com/epfl-mobots/MICRO-315-TPs-Student/tree/TP1_Exercise#part-1---integrated-development-environment-ide)
+- Install [EPuck2 IDE](https://github.com/EPFL-MICRO-315/TPs-Student/tree/TP1_Exercise#part-1---integrated-development-environment-ide)
 
 ## 👉 Create the directory and initiate Git
 - In this section, you will be mostly using git through the git cli (command line interface) which will teach you the most basic of git operations

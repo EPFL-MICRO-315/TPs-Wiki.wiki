@@ -21,8 +21,8 @@
       - launch.json : properties for debug
       - settings.json : the only settings you should modify, used to set the COM port of the EPuck2
       - tasks.json : properties to launch compilation
-  2. e-puck2_main-processor/ : stores ChibiOS library, click 👉 [here: ChibiOS Presentation](https://github.com/epfl-mobots/MICRO-315-TPs-Student/wiki/ChibiOS-presentation) for more info about ChibiOS
-  3. ST/ : stores the ST HAL library, click 👉 [here: Presenting the STM32](https://github.com/epfl-mobots/MICRO-315-TPs-Student/wiki/STM32-Presenting-the-STM32) for more info about STM32
+  2. e-puck2_main-processor/ : stores ChibiOS library, click 👉 [here: ChibiOS Presentation](https://github.com/EPFL-MICRO-315/TPs-Student/wiki/ChibiOS-presentation) for more info about ChibiOS
+  3. ST/ : stores the ST HAL library, click 👉 [here: Presenting the STM32](https://github.com/EPFL-MICRO-315/TPs-Student/wiki/STM32-Presenting-the-STM32) for more info about STM32
 
 ## **2. 🔍 A Search and replace**
 - Just a classical search and replace but with workspace global capabilities
@@ -30,11 +30,11 @@
 
 ## **3. 🐈 Source control**
 - This tab is a graphical frontend to git
-- For more information on git, click 👉 [here: Git Presentation](https://github.com/epfl-mobots/MICRO-315-TPs-Student/wiki/Git-presentation) 
+- For more information on git, click 👉 [here: Git Presentation](https://github.com/EPFL-MICRO-315/TPs-Student/wiki/Git-presentation) 
 
 ## **4. 🐛 Run and Debug**
 - This tab is a graphical frontend to GDB ([GNU Debugger](https://www.sourceware.org/gdb/))
-- 💡 Click 👉 [here: Debugging](https://github.com/epfl-mobots/MICRO-315-TPs-Student/wiki/IDE-%F0%9F%90%9B-Debugging) for more info about debugging the EPuck2 using the IDE
+- 💡 Click 👉 [here: Debugging](https://github.com/EPFL-MICRO-315/TPs-Student/wiki/IDE-%F0%9F%90%9B-Debugging) for more info about debugging the EPuck2 using the IDE
 
 
 ## **5. 🔌 Extensions**

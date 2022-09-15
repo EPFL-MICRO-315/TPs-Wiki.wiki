@@ -1,6 +1,6 @@
 # Introduction
 - This part explains how to set up the GitHub repository that you will BOTH be using during the labs
-- It is very important to use the git tool, it's highly recommended to read first [Introduction to Git](https://github.com/epfl-mobots/MICRO-315-TPs-Student/wiki/Git-Introduction-to-Git)
+- It is very important to use the git tool, it's highly recommended to read first [Introduction to Git](https://github.com/EPFL-MICRO-315/TPs-Student/wiki/Git-Introduction-to-Git)
 - ⚠ The two members of the group must create GitHub account if they do not yet own one
 - ⚠ you should be in a group of two before going any further in this document!
 - ⚠ the **lab groups** are the same as the **mini-projet** groups
@@ -105,4 +105,4 @@
 
 # 💡 Further readings
 - Congratulations, you have successfully set up your TPs' environment
-- You can now go back to [TP1 - Part 5](https://github.com/epfl-mobots/MICRO-315-TPs-Student/tree/TP1_Exercise#part-5---stm32f4-microcontroller-and-gpio-configuration)
+- You can now go back to [TP1 - Part 5](https://github.com/EPFL-MICRO-315/TPs-Student/tree/TP1_Exercise#part-5---stm32f4-microcontroller-and-gpio-configuration)
