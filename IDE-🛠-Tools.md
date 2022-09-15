@@ -10,7 +10,7 @@
 | `ARM Toolchain` | Compile and debug for ARM based MCUs |
 | `Make` | Execute makefile |
 
-# Install folder's structure 🌲
+# 🌲 Installation folder's structure 
 - IDE's tools are installed in the following structure (it is a little bit different for MacOS)
 ```
 Installation folder
