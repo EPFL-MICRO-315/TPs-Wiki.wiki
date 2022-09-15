@@ -1,11 +1,43 @@
-## Demo program 1
+# Open the Lib folder
+<p align="left">
+  <img src="https://github.com/epfl-mobots/MICRO-315-TPs-Student/wiki/pictures/testing-epuck2/1.PNG" width="800"/>
+  <img src="https://github.com/epfl-mobots/MICRO-315-TPs-Student/wiki/pictures/testing-epuck2/2.PNG" width="800"/>
+</p>
+
+# Demo program 1
 - open in VSCode EPuck2 the folder under Workplace_EPuck2/Lib
 - run the task `Make ST`
-- go in the **Run and Debug** and click on `Start Debugging` OR press `F5`
-- run the task `Run ST`
+  <p align="left">
+    <img src="https://github.com/epfl-mobots/MICRO-315-TPs-Student/wiki/pictures/testing-epuck2/3.PNG" width="800"/>
+  </p>
 
-## Demo program 2
-- still in the folder Workplace_EPuck2/Lib
+- go in the **Run and Debug**
+- select `BMP ST launch to main`
+  <p align="left">
+    <img src="https://github.com/epfl-mobots/MICRO-315-TPs-Student/wiki/pictures/testing-epuck2/4.PNG" width="800"/>
+  </p>
+
+- click on `Start Debugging` OR press `F5`
+
+# Demo program 2
 - run the task `Make e-puck2_main-processor`
+  <p align="left">
+    <img src="https://github.com/epfl-mobots/MICRO-315-TPs-Student/wiki/pictures/testing-epuck2/5.PNG" width="800"/>
+  </p>
+
+- go in the **Run and Debug**
+- select `BMP e-puck2_main-processor launch to main`
+  <p align="left">
+    <img src="https://github.com/epfl-mobots/MICRO-315-TPs-Student/wiki/pictures/testing-epuck2/6.PNG" width="800"/>
+  </p>
+
+- click on `Start Debugging` OR press `F5`
 - go in the **Run and Debug** and click on `Start Debugging` OR press `F5`
-- run the task `Run EPuckMonitor`
+- go back to explorer tab and run the task `Run EPuckMonitor`
+
+# Clean libairies
+- Once you are done with testing the EPuck2, you must clean the build files
+- Run the tasks `Clean e-puck2_main-processor` and `clean ST`
+  <p align="left">
+    <img src="https://github.com/epfl-mobots/MICRO-315-TPs-Student/wiki/pictures/testing-epuck2/7.PNG" width="800"/>
+  </p>
