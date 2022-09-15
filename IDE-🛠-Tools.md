@@ -5,6 +5,7 @@
 | `C/C++ from Microsoft` | VSCode extension adding support for C/C++ |
 | `Cortex-Debug from marus25` | VSCode extension adding support for cortex based MCUs |
 | `Task Runner` | VSCode extension adding launch task's buttons |
+| `Git History from donjayamanne` | VSCode extension adding a lot to the IDE's Git GUI |
 | `Git` | Version control system |
 | `Git credential manager` | Store your git password and email |
 | `ARM Toolchain` | Compile and debug for ARM based MCUs |
