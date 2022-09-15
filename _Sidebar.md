@@ -13,7 +13,7 @@
 - [Testing the EPuck2](https://github.com/epfl-mobots/MICRO-315-TPs-Student/wiki/EPuck2-Testing-the-EPuck2) 🔥
 # 🐈 Git
 - [Introduction to Git](https://github.com/epfl-mobots/MICRO-315-TPs-Student/wiki/Git-Introduction-to-Git) 🔥
-- [Setting up git for TPs](https://github.com/epfl-mobots/MICRO-315-TPs-Student/wiki/Git-Setting-up-git-for-TPs) 🚧
+- [Setting up git for TPs](https://github.com/epfl-mobots/MICRO-315-TPs-Student/wiki/Git-Setting-up-git-for-TPs) 🔥
 - [Working in groups]() 🚫
 # ⚡ STM32
 - [Presenting the STM32](https://github.com/epfl-mobots/MICRO-315-TPs-Student/wiki/STM32-Presenting-the-STM32) 🚫
