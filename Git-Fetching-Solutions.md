@@ -15,8 +15,38 @@
 
 - Checkout to the solution
   <p float="left">
-    <img src="https://github.com/epfl-mobots/MICRO-315-TPs-Student/wiki/pictures/git/3.PNG" alt="drawing" width="800"/>
-    <img src="https://github.com/epfl-mobots/MICRO-315-TPs-Student/wiki/pictures/git/4.PNG" alt="drawing" width="800"/>
+    <img src="https://github.com/epfl-mobots/MICRO-315-TPs-Student/wiki/pictures/git/3.PNG" alt="drawing" width="900"/>
   </p>
 
 # Compare your code with the solution
+- In the Source Control tab, click on the history button
+  <p float="left">
+    <img src="https://github.com/epfl-mobots/MICRO-315-TPs-Student/wiki/pictures/git/4.PNG" alt="drawing" width="900"/>
+  </p>
+
+- Select the branch Solution (e.g TP1_Solution)
+  <p float="left">
+    <img src="https://github.com/epfl-mobots/MICRO-315-TPs-Student/wiki/pictures/git/9.PNG" alt="drawing" width="900"/>
+  </p>
+
+- Click on the `more` button at the HEAD of the branch (the latest commit)
+- Click on `Select this commit ...`
+  <p float="left">
+    <img src="https://github.com/epfl-mobots/MICRO-315-TPs-Student/wiki/pictures/git/5.PNG" alt="drawing" width="900"/>
+  </p>
+
+- Select the branch Exercise (e.g TP1_Exercise)
+  <p float="left">
+    <img src="https://github.com/epfl-mobots/MICRO-315-TPs-Student/wiki/pictures/git/6.PNG" alt="drawing" width="900"/>
+  </p>
+
+- Click on the `more` button at the HEAD of the branch (the latest commit)
+- Click on `Compare with ...`
+  <p float="left">
+    <img src="https://github.com/epfl-mobots/MICRO-315-TPs-Student/wiki/pictures/git/7.PNG" alt="drawing" width="900"/>
+  </p>
+
+- Now go to the Explorer tab and compare using the `Compare Commits` tools
+  <p float="left">
+    <img src="https://github.com/epfl-mobots/MICRO-315-TPs-Student/wiki/pictures/git/8.PNG" alt="drawing" width="900"/>
+  </p>
