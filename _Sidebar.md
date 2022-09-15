@@ -5,8 +5,8 @@
 - [🐧 Linux](https://github.com/epfl-mobots/MICRO-315-TPs-Student/wiki/Installing-the-%F0%9F%90%A7-Linux) 🔥
 # 🏠 IDE
 - [🛠 Tools](https://github.com/epfl-mobots/MICRO-315-TPs-Student/wiki/IDE-%F0%9F%9B%A0-Tools) 🔥
-- [🗔 User interface](https://github.com/epfl-mobots/MICRO-315-TPs-Student/wiki/IDE-%F0%9F%97%94-User-Interface) 🚧
-- [🐛 Debugging](https://github.com/epfl-mobots/MICRO-315-TPs-Student/wiki/IDE-%F0%9F%90%9B-Debugging) 🚧
+- [🗔 User interface](https://github.com/epfl-mobots/MICRO-315-TPs-Student/wiki/IDE-%F0%9F%97%94-User-Interface) 🔥
+- [🐛 Debugging](https://github.com/epfl-mobots/MICRO-315-TPs-Student/wiki/IDE-%F0%9F%90%9B-Debugging) 🔥
 
 # 🐞 EPuck2
 - [Presenting the EPuck2](https://github.com/epfl-mobots/MICRO-315-TPs-Student/wiki/EPuck2-Presenting-the-EPuck2) 🚧
