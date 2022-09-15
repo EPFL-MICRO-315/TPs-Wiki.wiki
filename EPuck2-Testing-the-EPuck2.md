@@ -33,8 +33,15 @@
 
 - click on `Start Debugging` OR press `F5`
 - go in the **Run and Debug** and click on `Start Debugging` OR press `F5`
+- Make sure the EPuck's selector position is on `8`
 - go back to explorer tab and run the task `Run EPuckMonitor`
-
+- connect to corresponding com port of the serial
+  - On MacOS, open a terminal and type `ls /dev/ttyASM*` or `/dev/cu.usbmodemEPUC` and test each com port on epuck monitor until the connection is successful
+  - On Windows, launch the `device manager` and search for USB Serial Devices, test each COM port on epuck monitor until the connection is successful
+  <p align="left">
+    <img src="https://github.com/epfl-mobots/MICRO-315-TPs-Student/wiki/pictures/testing-epuck2/10.PNG" width="800"/>
+    <img src="https://github.com/epfl-mobots/MICRO-315-TPs-Student/wiki/pictures/testing-epuck2/8.PNG" width="800"/>
+  </p>
 # Clean libairies
 - Once you are done with testing the EPuck2, you must clean the build files
 - Run the tasks `Clean e-puck2_main-processor` and `clean ST`
