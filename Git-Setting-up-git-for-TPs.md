@@ -44,7 +44,7 @@
 ## Part 2
 - Specify another remote repository named reference, this new remote is where you will fetch the Solutions
   ```
-  $ git remote add origin https://github.com/EPFL-MICRO-315/TPs-Student
+  $ git remote add reference https://github.com/EPFL-MICRO-315/TPs-Student
   ```
 - Verify the new remotes
   ```
