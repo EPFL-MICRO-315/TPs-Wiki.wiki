@@ -40,7 +40,7 @@
 
 ## **4. 🐛 Run and Debug**
 - This tab is a graphical frontend to GDB ([GNU Debugger](https://www.sourceware.org/gdb/))
-- Click 👉 [here: Debugging](https://github.com/epfl-mobots/MICRO-315-TPs-Student/wiki/IDE-%F0%9F%90%9B-Debugging) for more info about debugging the EPuck2 using the IDE
+- 💡 Click 👉 [here: Debugging](https://github.com/epfl-mobots/MICRO-315-TPs-Student/wiki/IDE-%F0%9F%90%9B-Debugging) for more info about debugging the EPuck2 using the IDE
 
 
 ## **5. 🔌 Extensions**
