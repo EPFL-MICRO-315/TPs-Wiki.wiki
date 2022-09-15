@@ -38,7 +38,7 @@
 
 
 ## **5. 🔌 Extensions**
-- This tab, as the name suggests is the place where you can manage extensions. In this case, there should be 3 extensions already installed.
+- This tab, as the name suggests is the place where you can manage extensions. In this case, there should be 4 extensions already installed.
 <p float="left">
     <img src="https://github.com/epfl-mobots/MICRO-315-TPs-Student/wiki/pictures/interface_vscode_epuck2/extensions.PNG" alt="drawing" width="600"/>
 </p>
