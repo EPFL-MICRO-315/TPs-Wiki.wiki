@@ -21,20 +21,31 @@
 
 # Usage of the debugger
 - It is possible to debug in many different ways once the debugger is connected to the EPuck2
-  - Breakpoint: to stop the program once the PC reaches a specific line, click on the left of the line, manage all breakpoints in 
-  - Reset the EPuck2: Has the same effect as if the reset button is pressed ??
-  - Continue: un-freeze the execution of the program
-  - Stop: disconnect the debugger from the EPuck2, the EPuck2 will continue to run the program on its own
+  - **Breakpoint**: to stop the program once the PC reaches a specific line, click on the left of the line, manage all breakpoints in 
+  - **Restart or Reset**: the EPuck2: Has the same effect as if the hardware reset button is pressed
+  - **Continue**: un-freeze the execution of the program
+  - **Step over**: the PC runs until it hit the next line of source file
+  - **Step in**: the PC jumps into the sub-routine of the current line
+  - **Step out**: the PC jumps out of the sub-routine and go back to the parent sub-routine
+  - **Stop**: disconnect the debugger from the EPuck2, the EPuck2 will continue to run the program on its own
     <p float="left">
       <img src="https://github.com/epfl-mobots/MICRO-315-TPs-Student/wiki/pictures/interface_vscode_epuck2/3.PNG" alt="drawing" width="800"/>
     </p>
 - There are many ways to monitor information using the debugger
-  1. Variables: display registers and local, global and static variables
-  2. Watch: display variable content, support C syntax (**&i** display the address of the **i** variable, **i/1000** display the value i / 1000)
-  3. Call stack: keeps track of the currently active sub-routines
-  4. Breakpoints:
-  5. Cortex Peripherals: display the cortex peripherals registers' values
-  6. Cortex registers:
-    <p float="left">
-      <img src="https://github.com/epfl-mobots/MICRO-315-TPs-Student/wiki/pictures/interface_vscode_epuck2/4.PNG" alt="drawing" width="900"/>
-    </p>
+  1. **Variables**: display registers and local, global and static variables
+  2. **Watch**: display variable content, support C syntax (**&i** display the address of the **i** variable, **i/1000** display the value i / 1000)
+  3. **Call stack**: keeps track of the currently active sub-routines
+  4. **Breakpoints**:
+  5. **Cortex Peripherals**: display the cortex peripherals registers' values
+  6. **Cortex registers**: display the cortex's registers
+
+## Example
+- In this example, we put a breakpoint on the line `47`
+- Once the PC reaches this breakpoint, we click on **Step into**
+- the PC then jumps in the content of the sub-routine gpio_toggle()
+- to go out of this sub-routine and be back in the main function, we can either:
+  - Click on **Step out**
+  - Click on **Step over** until the PC reaches the end of the sub-routine
+  <p float="left">
+    <img src="https://github.com/epfl-mobots/MICRO-315-TPs-Student/wiki/pictures/interface_vscode_epuck2/4.PNG" alt="drawing" width="900"/>
+  </p>
