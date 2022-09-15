@@ -1,19 +1,19 @@
 <p align="center">
-    <img src="https://github.com/epfl-mobots/MICRO-315-TPs-Student/wiki/pictures/e-puck2.png" width="500"/>
+    <img src="https://github.com/EPFL-MICRO-315/TPs-Student/wiki/pictures/e-puck2.png" width="500"/>
 </p>
 
 # 💠 EPuck2's components
 - Below is a picture that summarize the main components of the robot:
 <p align="left">
-    <img src="https://github.com/epfl-mobots/MICRO-315-TPs-Student/wiki/pictures/presenting-epuck2/overview.png" width="800"/>
+    <img src="https://github.com/EPFL-MICRO-315/TPs-Student/wiki/pictures/presenting-epuck2/overview.png" width="800"/>
 </p>
 
 # 🖧 Communication related components
 - Below is the same picture but the component related to communication are highlighted.
 - The other picture summarizes connection and protocol connecting the communication related components:
 <p align="left">
-    <img src="https://github.com/epfl-mobots/MICRO-315-TPs-Student/wiki/pictures/presenting-epuck2/overview_communication.jpg" width="500"/>
-    <img src="https://github.com/epfl-mobots/MICRO-315-TPs-Student/wiki/pictures/presenting-epuck2/detail_communication.png" width="500"/>
+    <img src="https://github.com/EPFL-MICRO-315/TPs-Student/wiki/pictures/presenting-epuck2/overview_communication.jpg" width="500"/>
+    <img src="https://github.com/EPFL-MICRO-315/TPs-Student/wiki/pictures/presenting-epuck2/detail_communication.png" width="500"/>
 </p>
 
 - Among those components, 4 are particuliary important:

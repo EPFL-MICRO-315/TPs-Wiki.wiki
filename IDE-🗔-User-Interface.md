@@ -1,7 +1,7 @@
 # 🔰 **First start**
 - On the first start, VSCode EPuck2 should something likes this:
 <p float="left">
-    <img src="https://github.com/epfl-mobots/MICRO-315-TPs-Student/wiki/pictures/interface_vscode_epuck2/first_start.PNG" alt="drawing" width="900"/>
+    <img src="https://github.com/EPFL-MICRO-315/TPs-Student/wiki/pictures/interface_vscode_epuck2/first_start.PNG" alt="drawing" width="900"/>
 </p>
 
 - On the left is a bar containing 5 tabs :
@@ -40,12 +40,12 @@
 ## **5. 🔌 Extensions**
 - This tab, as the name suggests is the place where you can manage extensions. In this case, there should be 4 extensions already installed.
 <p float="left">
-    <img src="https://github.com/epfl-mobots/MICRO-315-TPs-Student/wiki/pictures/interface_vscode_epuck2/extensions.PNG" alt="drawing" width="600"/>
+    <img src="https://github.com/EPFL-MICRO-315/TPs-Student/wiki/pictures/interface_vscode_epuck2/extensions.PNG" alt="drawing" width="600"/>
 </p>
 
 ### ⚠ Warning
 - The **Cortex-Debug** extension should **NOT** be updated to a version more recent than the 1.4.4.
 - In the case the extension version is not 1.4.4, you must change it by selecting the right one:
 <p float="left">
-    <img src="https://github.com/epfl-mobots/MICRO-315-TPs-Student/wiki/pictures/interface_vscode_epuck2/extension_version.PNG" alt="drawing" width="900"/>
+    <img src="https://github.com/EPFL-MICRO-315/TPs-Student/wiki/pictures/interface_vscode_epuck2/extension_version.PNG" alt="drawing" width="900"/>
 </p>
