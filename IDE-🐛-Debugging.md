@@ -51,3 +51,6 @@
   <p float="left">
     <img src="https://github.com/epfl-mobots/MICRO-315-TPs-Student/wiki/pictures/interface_vscode_epuck2/4.PNG" alt="drawing" width="900"/>
   </p>
+
+# 💡 Further readings
+- [Cortex-Debug extension's wiki](https://github.com/Marus/cortex-debug/wiki)
