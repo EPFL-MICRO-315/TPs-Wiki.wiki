@@ -10,7 +10,7 @@
 # Downloading the solution
 - First, fetch all the remotes
   <p float="left">
-      <img src="https://github.com/EPFL-MICRO-315/TPs-Student/wiki/pictures/git/2.PNG" alt="drawing" width="800"/>
+      <img src="https://github.com/EPFL-MICRO-315/TPs-Student/wiki/pictures/git/2.PNG" alt="drawing" width="900"/>
   </p>
 
 - Checkout to the solution
