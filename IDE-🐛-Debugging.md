@@ -9,6 +9,7 @@
   - ⚠ There are 2 make and clean tasks on the picture because the opened folder (**Workplace_EPuck2/Lib**) has tasks for testing the **e-puck2_main-processor** and **ST** librairies
 
 # 🚀 Launch debugging
+- First you must specify the port to which the gdb-server is connected, click [here](https://github.com/EPFL-MICRO-315/TPs-Student/wiki/EPuck2-Presenting-the-EPuck2#identify-the-ports) for more info
 - First make sure to be in the `Run and Debug` tab (`1`)
 - Select a launch configuration at `2` among
   - `BMP launch to main`, launch and stop the program at the start of the main function
