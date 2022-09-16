@@ -14,8 +14,8 @@
 # 🐈 Git
 - [Introduction to Git](https://github.com/EPFL-MICRO-315/TPs-Student/wiki/Git-Introduction-to-Git) 🔥
 - [Setting up git for TPs](https://github.com/EPFL-MICRO-315/TPs-Student/wiki/Git-Setting-up-git-for-TPs) 🔥
-- [Working in groups]() 🚫
 - [Fetching Solutions](https://github.com/EPFL-MICRO-315/TPs-Student/wiki/Git-Fetching-Solutions) 🚧
+- [Working in groups]() 🚫
 
 # ⚡ STM32
 - [Presenting the STM32](https://github.com/EPFL-MICRO-315/TPs-Student/wiki/STM32-Presenting-the-STM32) 🚫
