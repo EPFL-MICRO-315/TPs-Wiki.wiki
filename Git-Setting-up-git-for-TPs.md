@@ -10,7 +10,7 @@
 - select among the name list your name, ask for an assistant if you do not find your name 
 - do not pay attention to created repository, this one will not be used
   <p float="left">
-    <img src="https://raw.githubusercontent.com/wiki/epfl-mobots/MICRO-315-TPs-Student/pictures/git/1.PNG" alt="drawing" width="500"/>
+    <img src="https://raw.githubusercontent.com/wiki/EPFL-MICRO-315/TPs-Student/pictures/git/1.PNG" alt="drawing" width="500"/>
   </p>
 - go to [GitHub classroom - TPs 2023](https://classroom.github.com/a/bQXcK75Z)
 - your team's name is: group-SCIPER1-SCIPER2
@@ -23,7 +23,7 @@
 - Launch a terminal in the Workplace_EPuck2 directory
   - on Windows, launch git bash (and not cmd or PowerShell) with right click in the right directory
     <p float="left">
-      <img src="https://raw.githubusercontent.com/wiki/epfl-mobots/MICRO-315-TPs-Student/pictures/git/git_bash.PNG" alt="drawing" width="330"/>
+      <img src="https://raw.githubusercontent.com/wiki/EPFL-MICRO-315/TPs-Student/pictures/git/git_bash.PNG" alt="drawing" width="330"/>
     </p>
   - on Linux and MacOS, launch any terminal you prefer
 - Clone the repository GitHub classroom have created for you (e.g https://github.com/EPFL-MICRO-315/tps-2023-group_123456_789123) in the Workplace

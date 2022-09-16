@@ -11,7 +11,7 @@
 - Launch a terminal in the Workplace_EPuck2 directory
   - on Windows, launch git bash (and not cmd or powershell) with right click in the right directory
     <p float="left">
-      <img src="https://raw.githubusercontent.com/wiki/epfl-mobots/MICRO-315-TPs-Student/pictures/git/git_bash.PNG" alt="drawing" width="330"/>
+      <img src="https://raw.githubusercontent.com/wiki/EPFL-MICRO-315/TPs-Student/pictures/git/git_bash.PNG" alt="drawing" width="330"/>
     </p>
   - on Linux and MacOS, launch any terminal you prefer
 - Let's start by creating a directory called GitIntro into the Workplace_EPuck2, then cd in it
@@ -128,23 +128,23 @@
   - To resolve this conflict, we will be using VSCode
   - Open the file text1.c with VSCode
     <p float="left">
-      <img src="https://raw.githubusercontent.com/wiki/epfl-mobots/MICRO-315-TPs-Student/pictures/git/git_merge1.PNG" alt="drawing" width="700"/>
+      <img src="https://raw.githubusercontent.com/wiki/EPFL-MICRO-315/TPs-Student/pictures/git/git_merge1.PNG" alt="drawing" width="700"/>
     </p>
   - Click on `Open in Merge Editor`
     <p float="left">
-      <img src="https://raw.githubusercontent.com/wiki/epfl-mobots/MICRO-315-TPs-Student/pictures/git/git_merge2.PNG" alt="drawing" width="700"/>
+      <img src="https://raw.githubusercontent.com/wiki/EPFL-MICRO-315/TPs-Student/pictures/git/git_merge2.PNG" alt="drawing" width="700"/>
     </p>
   - Check the box in `1` to add changes made by Luisa, and the box in `2` to add changes made by Marcus
   - In the area `3`, you can add further modifications
   - Click on `Accept Merge`
     <p float="left">
-      <img src="https://raw.githubusercontent.com/wiki/epfl-mobots/MICRO-315-TPs-Student/pictures/git/git_merge3.PNG" alt="drawing" width="700"/>
+      <img src="https://raw.githubusercontent.com/wiki/EPFL-MICRO-315/TPs-Student/pictures/git/git_merge3.PNG" alt="drawing" width="700"/>
     </p>
   - Click on `Commit`
 - The merge is now complete, let's see the repository history
     <p float="left">
-      <img src="https://raw.githubusercontent.com/wiki/epfl-mobots/MICRO-315-TPs-Student/pictures/git/git_history1.PNG" alt="drawing" width="300"/>
-      <img src="https://raw.githubusercontent.com/wiki/epfl-mobots/MICRO-315-TPs-Student/pictures/git/git_history2.PNG" alt="drawing" width="440"/>
+      <img src="https://raw.githubusercontent.com/wiki/EPFL-MICRO-315/TPs-Student/pictures/git/git_history1.PNG" alt="drawing" width="300"/>
+      <img src="https://raw.githubusercontent.com/wiki/EPFL-MICRO-315/TPs-Student/pictures/git/git_history2.PNG" alt="drawing" width="440"/>
     </p>
 
 # 🌍 Create a git repository on Github
@@ -154,17 +154,17 @@
 ## 👉 Create a repository
 - Click on `New`
   <p float="left">
-    <img src="https://raw.githubusercontent.com/wiki/epfl-mobots/MICRO-315-TPs-Student/pictures/git/new_repo_1.PNG" alt="drawing" width="550"/>
+    <img src="https://raw.githubusercontent.com/wiki/EPFL-MICRO-315/TPs-Student/pictures/git/new_repo_1.PNG" alt="drawing" width="550"/>
   </p>
 - Choose a name for your repository and click on `Create repository` 
   <p float="left">
-    <img src="https://raw.githubusercontent.com/wiki/epfl-mobots/MICRO-315-TPs-Student/pictures/git/new_repo_3.PNG" alt="drawing" width="550"/>
+    <img src="https://raw.githubusercontent.com/wiki/EPFL-MICRO-315/TPs-Student/pictures/git/new_repo_3.PNG" alt="drawing" width="550"/>
   </p>
 ## 👉 Add a remote
 - Re-launch a terminal in the Workplace_EPuck2/GitIntro directory
   - on Windows, launch git bash (and not cmd or powershell) with right click in the right directory
     <p float="left">
-      <img src="https://raw.githubusercontent.com/wiki/epfl-mobots/MICRO-315-TPs-Student/pictures/git/git_bash.PNG" alt="drawing" width="330"/>
+      <img src="https://raw.githubusercontent.com/wiki/EPFL-MICRO-315/TPs-Student/pictures/git/git_bash.PNG" alt="drawing" width="330"/>
     </p>
   - on Linux and MacOS, launch any terminal you prefer
 - Add a remote pointing to the newly created github repo to the exist repo GitIntro
@@ -174,7 +174,7 @@
   ```
 - Verify the content of GitIntro is now on github
   -<p float="left">
-    <img src="https://raw.githubusercontent.com/wiki/epfl-mobots/MICRO-315-TPs-Student/pictures/git/repo_github.PNG" alt="drawing" width="550"/>
+    <img src="https://raw.githubusercontent.com/wiki/EPFL-MICRO-315/TPs-Student/pictures/git/repo_github.PNG" alt="drawing" width="550"/>
   </p>
 
   - 💡 `1` Here you can select and manage branches
