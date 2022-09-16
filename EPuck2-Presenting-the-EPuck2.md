@@ -43,5 +43,8 @@
 - Through this port, it is possible to communicate directly with the **main MCU STM32F407** using the **USB** protocol
 - ⚠ this port will not show up if the STM32F407 is not programmed to do so
 
+## Identify the ports
+TODO
+
 # 💡 Further readings
 - In the courtesy of [GCTronic](https://www.gctronic.com/doc/index.php/e-puck2)
