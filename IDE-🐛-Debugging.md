@@ -40,6 +40,8 @@
   5. **Cortex Peripherals**: display the cortex peripherals registers' values
   6. **Cortex registers**: display the cortex's registers
 
+`TODO`: talk about memory view, disassebly
+
 ## 🛶 Example
 - In this example, we put a breakpoint on the line `47`
 - Once the PC reaches this breakpoint, we click on **Step into**
