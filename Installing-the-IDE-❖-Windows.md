@@ -1,10 +1,14 @@
 # 👉 Step 1
-- download the .zip of the setup program: https://github.com/epfl-mobots/Create_VSCode_e-puck2/archive/refs/heads/main.zip
+- download the .zip of the setup program [here](https://github.com/EPFL-MICRO-315/Create_VSCode_e-puck2/archive/refs/tags/v1.0.zip)
 - extract the .zip (right click - extract)
 - launch the install script **Create_VSCode_e-puck2-main/Windows/install.bat**
-- 💡 this window pop-up because the install script is not signed, however there are no risk so you can click on `run anyway`
+- 💡 this window pop-up because the install script is not signed, however there are no risk so you can click on `More info`
+- then `run anyway`
 <p float="left">
     <img src="https://github.com/EPFL-MICRO-315/TPs-Student/wiki/pictures/windows/click_more_info.PNG" alt="drawing" width="500"/>
+</p>
+
+<p float="left">
     <img src="https://github.com/EPFL-MICRO-315/TPs-Student/wiki/pictures/windows/run_anyway.PNG" alt="drawing" width="500"/>
 </p>
 
