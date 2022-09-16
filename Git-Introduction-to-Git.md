@@ -11,7 +11,7 @@
 - Launch a terminal in the Workplace_EPuck2 directory
   - on Windows, launch git bash (and not cmd or powershell) with right click in the right directory
     <p float="left">
-      <img src="https://raw.githubusercontent.com/wiki/EPFL-MICRO-315/TPs-Student/pictures/git/git_bash.PNG" alt="drawing" width="330"/>
+      <img src="../pictures/git/git_bash.PNG" alt="drawing" width="330"/>
     </p>
   - on Linux and MacOS, launch any terminal you prefer
 - Let's start by creating a directory called GitIntro into the Workplace_EPuck2, then cd in it
