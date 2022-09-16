@@ -17,7 +17,7 @@
 - To resolve those conflicts, one must simply merge the 2 version
 
 ## Example
-- In a purely hypothetical context, suppose that
+In a purely hypothetical context, suppose that:
 - the student1 modifies the file main.c and then push the changes to the repository
 - the student2 modifies the file main.c and then try to push the changes to the repository BUT he forgot to pull the changes student2 made
 - student2's push trial will not succeed because of conflicts, in fact the file main.c was modified both student at the same time
@@ -37,4 +37,11 @@
   </p>
 
 # 💡 Recommendation for the mini-projet
-
+- Supposing your group have dispatched the work among student1 and student2 by tasks
+- It makes sense in this case to create a ranch for student1 and another for student2 respectively named `student1` and `student2`
+- There would still be a main branch named `main`
+- Once student1 is happy with his version, he can do a merge with the branch `student1` once in the branch `main`:
+  ```bash
+  $ git checkout main
+  $ git merge student1
+  ```
