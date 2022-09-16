@@ -44,7 +44,8 @@
 - ⚠ this port will not show up if the STM32F407 is not programmed to do so
 
 ## Identify the ports
-TODO
+TODO:
+explains how to identify on Windows, Linux and MacOS the different com port
 
 # 💡 Further readings
 - In the courtesy of [GCTronic](https://www.gctronic.com/doc/index.php/e-puck2)
