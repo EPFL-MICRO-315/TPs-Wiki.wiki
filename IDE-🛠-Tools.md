@@ -46,8 +46,8 @@ Installation folder
 # 👷 Working folder Workplace_EPuck2
 ## 📚 Librairies
 - The folder **Workplace_EPuck2/Lib** is meaned to store every librairies used during the labs.
-- However the C librairy is stored under *InstallPath/gcc-arm-none-eabi-7-2017-q4-major*.
-
+- However the port of GNU GCC, binutil and newlib C librairy for the ARM processor are stored under *InstallPath/gcc-arm-none-eabi-7-2017-q4-major*.
+- The build system is a simple Makefile
 ## 🥼 Labs
 - Labs files and the mini-project will be stored under **Workplace_EPuck2/TPs**.
 - One must checkout branches to switch between TP1_Exercise, TP1_Solution, ...
