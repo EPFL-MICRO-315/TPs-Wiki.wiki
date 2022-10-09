@@ -39,8 +39,20 @@
   4. **Breakpoints**:
   5. **Cortex Peripherals**: display the cortex peripherals registers' values
   6. **Cortex registers**: display the cortex's registers
-
-`TODO`: talk about memory view, disassebly
+- It is possible to see the assembly code of your program, you can either:
+  1. View the assembly code of a single function
+      - Open the **Command Palette** (`Ctrl` + `Shift` + `p`)
+      - select `Cortex-Debug: View Disassembly (Function)`
+      - specify the function name to analyze (ex: main)
+      - the function assembly code will then be diplayed
+  2. View the assembly code of the currently executed intructions
+      - Open the **Command Palette** (`Ctrl` + `Shift` + `p`)
+      - select `Open Disassembly View`
+      - the currently executed instructions will be displayed in C and in assembly
+- It is possible to check the memory content
+  - Open the **Command Palette** (`Ctrl` + `Shift` + `p`)
+  - select `Cortex-Debug: View Memory`
+  - specify the start and the lenght of the memory segment to be analyzed
 
 ## 🛶 Example
 - In this example, we put a breakpoint on the line `47`

@@ -1,3 +1,11 @@
+# Information
+- the currently only supported Linux distribution is Ubuntu
+- ⚠ if you wish to install VSCode EPuck2 on a distribution, you might need to change some portions of the install script:
+    - In case your distro uses another package manager (ex: pacman)
+        - make sure to change the `apt-get install` to `pacman -S`
+        - check for package availability
+    - if the command `useradd $USER dialout` is not available, search for equivalence
+        - ex (Archlinux): `sudo usermod -aG uucp $USER`
 # 👉 Step 1
 - download the .zip of the setup program: https://github.com/epfl-mobots/Create_VSCode_e-puck2/archive/refs/heads/main.zip
 - extract the .zip
