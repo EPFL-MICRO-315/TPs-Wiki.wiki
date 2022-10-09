@@ -44,8 +44,34 @@
 - ⚠ this port will not show up if the STM32F407 is not programmed to do so
 
 ## Identify the ports
-TODO:
-explains how to identify on Windows, Linux and MacOS the different com port
+### ❖ Windows
+- Open the *Device Manager* (`Windows` + `X`, then `M`)
+- Go in the Ports section
+- Identify the USB Serial Device related to the e-puck2
+    - 💡 unplug then plug again the USB cable to find by discriminatin the serial ports of the e-puck2
+- Identify the ID of the port attributed to the device e-puck2 GDB Server
+    - 💡 open the properties and look for the property *Bus reported device description* under *Details*
+<p align="left">
+    <img src="https://github.com/EPFL-MICRO-315/TPs-Student/wiki/pictures/presenting-epuck2/DeviceManager.png" width="800"/>
+</p>
+
+### 🍎 MacOS
+- Open a terminal window and enter the following command: `ls /dev/cu.usbmodem*`
+- Look for **cu.usbmodemEPUCKX**, where **X** is the number attributed by your computer
+- You should find two names, with a numbering near to each other, which are respectively e-puck2 GDB Server (lower number) and e-puck2 Serial Monitor (higher number)
+- 💡 A third device cu.usbmodemXXXX may be also available, that is related to **e-puck2 STM32F407 port**
+
+### 🐧 Linux
+- Open a terminal window and enter the following command: `ls /dev/ttyACM*`
+- Look for **ttyACMX** and **ttyACMX**, where **X** is the number attributed by your computer
+- You should find two names, with a numbering near to each other, which are respectively e-puck2 GDB Server and e-puck2 Serial Monitor
+
+### Select the port
+- In *VSCode EPuck2*, open the file **.vscode/setting.jon**
+- Modify the **com_port** settings accordingly
+    - Windows: `"com_port": "\\\\.\\COM14",`
+    - Linux: `"com_port": "/dev/ttyACMx",`
+    - MacOS: `"com_port": "/dev/cu.usbmodemEPUCKx",`
 
 # 💡 Further readings
 - In the courtesy of [GCTronic](https://www.gctronic.com/doc/index.php/e-puck2)
