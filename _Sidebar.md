@@ -18,10 +18,10 @@
 - [Working in groups](https://github.com/EPFL-MICRO-315/TPs-Student/wiki/Git-Working-in-groups) 🔥
 
 # ⚡ STM32
-- [Presenting the STM32](https://github.com/EPFL-MICRO-315/TPs-Student/wiki/STM32-Presenting-the-STM32) 🚧
-- [GPIO]() 🚧
-- [Timer]() 🚫
-- [PWM]() 🚫
+- [Presenting the STM32](https://github.com/EPFL-MICRO-315/TPs-Student/wiki/STM32-Presenting-the-STM32) 🔥
+- [GPIO](https://github.com/EPFL-MICRO-315/TPs-Student/wiki/STM32-GPIO) 🔥
+- [Timer](https://github.com/EPFL-MICRO-315/TPs-Student/wiki/STM32-Timer) 🔥
+- [PWM]() 🚫🚧
 # 🐸 ChibiOS
 - [Presenting ChibiOS](https://github.com/EPFL-MICRO-315/TPs-Student/wiki/ChibiOS-presentation) 🚫
 - [Thread]() 🚫
