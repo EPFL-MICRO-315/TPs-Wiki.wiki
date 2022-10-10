@@ -58,39 +58,3 @@
   ```c
   uint8_t r |= (101 << 3); //r = 0bxx1x1xxx
   ```
-
-# Clock configuration
-- In the ST library, there is a file called **system_clock_config.c** which contains the function **SystemClock_Config**, the first function to be called
-    - have a look at the main function in the file demo/main.c under the ST library
-- The function will not be described in details, however, you can read the comments to have an overview of how the clock is configured
-```c
-/**
-  * @brief  System Clock Configuration
-  *         The system Clock is configured as follow :
-  *            System Clock source            = PLL (HSE)
-  *            SYSCLK(Hz)                     = 168000000
-  *            HCLK(Hz)                       = 168000000
-  *            AHB Prescaler                  = 1
-  *            APB1 Prescaler                 = 4
-  *            APB2 Prescaler                 = 2
-  *            HSE Frequency(Hz)              = 24000000
-  *            PLL_M                          = 24
-  *            PLL_N                          = 336
-  *            PLL_P                          = 2
-  *            VDD(V)                         = 3.0
-  *            Main regulator output voltage  = Scale1 mode
-  *            Flash Latency(WS)              = 5
-  * @param  None
-  * @retval None
-  */
-```
-- The system clock is set to 168 MHz and there is a prescaler of 4 configured for the APB1 bus peripheral that will be used further to configure the timer
-- ⚠ After the call of **SystemClock_Config**, you must enable the corresponding clock to use a peripheral (e.g: GPIO)
-  - Set the **enable** bit in the registers **RCC_AHBxENR** or **RCC_APBxENR**y, depending on which bus the peripheral is connected to
-  - ex of demo/main.c under the ST library:
-    ```c
-    int main(void) {
-      SystemClock_Config();
-      RCC->AHB1ENR |= RCC_AHB1ENR_GPIODEN;
-    }
-    ```
