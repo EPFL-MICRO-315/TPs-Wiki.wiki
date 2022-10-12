@@ -2,7 +2,7 @@
 - To be the most effective, it's essential to use correctly the tool Git
 - In fact, Git is a tool great for both versioning and working in teams
 - Git is such a versatile tool that there is never only one way to do it
-- There are however you should not do and things we recommend you do
+- There are however things you should not do and things we recommend you do
 
 # 💡 Recommendation for the TPs
 - do not create more branches than the set 
