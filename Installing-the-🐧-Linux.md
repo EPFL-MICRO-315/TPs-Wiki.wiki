@@ -1,6 +1,6 @@
 # Information
 - the currently only supported Linux distribution is Ubuntu
-- ⚠ if you wish to install VSCode EPuck2 on a distribution, you might need to change some portions of the install script:
+- ⚠ if you wish to install VSCode EPuck2 on another distribution than Ubuntu, you might need to change some portions of the install script:
     - In case your distro uses another package manager (ex: pacman)
         - make sure to change the `apt-get install` to `pacman -S`
         - check for package availability
