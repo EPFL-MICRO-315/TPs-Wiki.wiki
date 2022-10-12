@@ -12,7 +12,7 @@
   - TP2_Exercise
   - TP2_Solution
   - ...
-- Both of you work in the same branch, let's say TP1_Exercise
+- You and your teammate should be working in the same branch (e.g: TP1_Exercise)
 - If both of you have edited files in the same time on your own computer, then you might run into conflicts
 - To resolve those conflicts, one must simply merge the 2 version
 
