@@ -3,7 +3,7 @@
 </p>
 
 # 💠 EPuck2's components
-- Below is a picture that summarize the main components of the robot:
+- Below is a picture that summarizes the main components of the robot:
 <p align="left">
     <img src="https://github.com/EPFL-MICRO-315/TPs-Student/wiki/pictures/presenting-epuck2/overview.png" width="800"/>
 </p>
