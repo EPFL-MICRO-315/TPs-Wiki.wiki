@@ -72,4 +72,4 @@ When you first launch the IDE VSCode EPuck2, the windows firewall will alert you
 
 
 # 💡 Further readings
-- [Structure de l'IDE - Les Outils](#structure-des-outils-de-lide)
+- [IDE - Tools](https://github.com/EPFL-MICRO-315/TPs-Student/wiki/IDE-%F0%9F%9B%A0-Tools)
