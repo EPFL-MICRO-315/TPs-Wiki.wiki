@@ -14,7 +14,7 @@
   - ...
 - You and your teammate should be working in the same branch (e.g: TP1_Exercise)
 - If both of you have edited files in the same time on your own computer, then you might run into conflicts
-- To resolve those conflicts, one must simply merge the 2 version
+- To solve those conflicts, simply merge the two versions
 
 ## Example
 In a purely hypothetical context, suppose that:
@@ -37,8 +37,8 @@ In a purely hypothetical context, suppose that:
   </p>
 
 # 💡 Recommendation for the mini-projet
-- Supposing your group have dispatched the work among student1 and student2 by tasks
-- It makes sense in this case to create a ranch for student1 and another for student2 respectively named `student1` and `student2`
+Supposing your group has dispatched the work among student1 and student2 by tasks:
+- It makes sense in this case to create a branch for student1 and another for student2 respectively named `student1` and `student2`
 - There would still be a main branch named `main`
 - Once student1 is happy with his version, he can do a merge with the branch `student1` once in the branch `main`:
   ```bash

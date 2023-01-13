@@ -13,7 +13,7 @@
     <img src="https://github.com/EPFL-MICRO-315/TPs-Student/wiki/pictures/git/1.PNG" alt="drawing" width="500"/>
   </p>
 - go to [GitHub classroom - TPs 2023](https://classroom.github.com/a/bQXcK75Z)
-- your team's name is: group-SCIPER1-SCIPER2
+- your team's name is: group_SCIPER1_SCIPER2
 - create a team if none of your group has already created it in GitHub classroom, otherwise join it
 - click on `Accept this assignment`
 - a repository under https://github.com/EPFL-MICRO-315/tps-2023-group-123456-789123 should have now be created

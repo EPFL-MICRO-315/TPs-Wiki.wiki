@@ -61,7 +61,7 @@
   ```
 ## 👉 Rollback to a previous version
 - Let's now try to roll back to the latest commit
-  - First list the previous commit made in the current branch
+  - First list the previous commits made in the current branch
     ```bash
     $ git log
     ```
@@ -77,8 +77,6 @@
     Date:   Mon Sep 12 13:03:05 2022 +0200
 
         First commit!
-    $ ls -a
-    $ cat README.md
     ```
   - the long string after **commit** is the commit's unique ID, in this case a46961f63b6db1ea19acaec283e7b850ff8941ee (yours will be different)
   - Roll back to the first commit
@@ -88,7 +86,7 @@
     $ cat README.md
     ```
   - You can see that the repo has now the same content it had when we did our first commit
-  - Go back to the latest commit (which is also the HEAD / tip of the branch)
+  - Go back to the latest commit (the tip of the branch)
     ```
     $ git checkout master
     ```
@@ -96,11 +94,10 @@
 ## 👉 Another branch
 - Let's now create a branch
   ```bash  
-  $ git checkout -b my_branch
-  $ git checkout my_branch #switch to the branch my_branch
+  $ git checkout -b my_branch #Creates a new branch called "my_branch" and switches to it
   ```
   - You cans see with `ls` and `cat README.md` that this branch has the content (files and folder) as the branch we checked out before
-- Let's go back to the master branch and commit some changes by some hypothetical indiviudal named Marucs
+- Let's go back to the master branch and commit some changes by some hypothetical indiviudal named Marcus
   ```bash
   $ git checkout master
   $ echo "int main(char argc, char **argv) {}" >> src/text1.c
@@ -115,7 +112,7 @@
   $ git commit -m "Luisa added the main function"
   ```
 ## 👉 Merge the branches
-- It's now time to merge the changes made the two individuals in the master branch
+- It's now time to merge the changes made by both Marcus and Luisa in the master branch
   ```bash
   git merge master my_branch
   ```
@@ -124,8 +121,8 @@
   CONFLICT (content): Merge conflict in src/text1.c
   Automatic merge failed; fix conflicts and then commit the result.
   ```
-  - In this perfectly normal to have conflicts at this point, in fact Marcus and Luisa have simulteanously modified the same file
-  - To resolve this conflict, we will be using VSCode
+  - It's perfectly normal to have conflicts at this point, as in fact Marcus and Luisa have modified the same file and added the same function
+  - To solve this conflict, we will be using VSCode
   - Open the file text1.c with VSCode
     <p float="left">
       <img src="https://github.com/EPFL-MICRO-315/TPs-Student/wiki/pictures/git/git_merge1.PNG" alt="drawing" width="700"/>
@@ -152,7 +149,7 @@
 - Own a Github account
 
 ## 👉 Create a repository
-- Click on `New`
+- On https://github.com/, click on `New`
   <p float="left">
     <img src="https://github.com/EPFL-MICRO-315/TPs-Student/wiki/pictures/git/new_repo_1.PNG" alt="drawing" width="550"/>
   </p>
@@ -200,7 +197,7 @@
 # Index
 - `git clone [url]`: Clone (download) a repository that already exists on GitHub, including all of the files, branches, and commits.
 - `git status`: Always a good idea, this command shows you what branch you're on, what files are in the working or staging directory, and any other important information.
-- `git branch`: This shows the existing branches in your local repository. You can also use git branch [banch-name] to create a branch from your current location, or git branch --all to see all branches, both the local ones on your machine, and the remote tracking branches stored from the last git pull or - `git fetch` from the remote.
+- `git branch`: This shows the existing branches in your local repository. You can also use git branch [branch-name] to create a branch from your current location, or git branch --all to see all branches, both the local ones on your machine, and the remote tracking branches stored from the last git pull or - `git fetch` from the remote.
 - `git checkout [branch-name]`: Switches to the specified branch and updates the working directory.
 - `git add [file]`: Snapshots the file in preparation for versioning, adding it to the staging area.
 - `git commit -m "descriptive message"`: Records file snapshots permanently in version history.
