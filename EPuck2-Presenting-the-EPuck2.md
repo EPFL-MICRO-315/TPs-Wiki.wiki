@@ -3,7 +3,7 @@
 </p>
 
 # 💠 EPuck2's components
-- Below is a picture that summarize the main components of the robot:
+- Below is a picture that summarizes the main components of the robot:
 <p align="left">
     <img src="https://github.com/EPFL-MICRO-315/TPs-Student/wiki/pictures/presenting-epuck2/overview.png" width="800"/>
 </p>
@@ -36,8 +36,8 @@
     - the **ESP32**
     - the **CAN bus**
 - By default, the serial is linked to the **main MCU STM32F407**, a gdb command is required to choose another target
-- 💡 More precisely, the **UART** is tunneled into the USB, the **programmer's MCU STM32F413** then de-encapsulates the packets and send it to one of the three targets
-- `tunnel protocol`: a tunnel protocol is communication protocol making use of encapsulation. Put in other words, a tunnel put the data inside packet, once arrived at the end of the tunnel, the original message is de-encapsulated from the packet.
+- 💡 More precisely, the **UART** is tunneled into the USB, the **programmer's MCU STM32F413** then de-encapsulates the packets and sends them to one of the three targets
+- `tunnel protocol`: a tunnel protocol is a communication protocol making use of encapsulation. Put in other words, a tunnel puts the data inside packets and, once arrived at the end of the tunnel, the original message is de-encapsulated from the packets.
 
 ## Port Communication 3 [Optional]
 - Through this port, it is possible to communicate directly with the **main MCU STM32F407** using the **USB** protocol

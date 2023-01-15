@@ -39,7 +39,7 @@
 - Make sure the EPuck's selector position is on `8`
 - go back to explorer tab and run the task `Run EPuckMonitor`
 - connect to corresponding com port of the serial
-  - On MacOS, open a terminal and type `ls /dev/ttyASM*` or `/dev/cu.usbmodemEPUC` and test each com port on epuck monitor until the connection is successful
+  - On MacOS, open a terminal and type `ls /dev/ttyASM*` or `ls /dev/cu.usbmodemEPUCK*` and test each com port on epuck monitor until the connection is successful
   - On Windows, launch the `device manager` and search for USB Serial Devices, test each COM port on epuck monitor until the connection is successful
   <p align="left">
     <img src="https://github.com/EPFL-MICRO-315/TPs-Student/wiki/pictures/testing-epuck2/9.PNG" width="800"/>
