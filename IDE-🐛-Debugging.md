@@ -1,5 +1,5 @@
 # 🔨 Compilation
-- Before trying to debug, the code must be compiled into a file executable by the STM32: a file with the extension **.elf**
+- Before trying to debug, the code must be compiled into a file executable by the STM32: a file with the **.elf** extension
 - To compile, you can either:
   - type `Ctrl` + `Shift` + `P`, then type `run task`, and finally select the `Make` task
   - click on the `Make`task in the **Task Runner** tab under the **Explorer**
