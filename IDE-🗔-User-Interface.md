@@ -7,7 +7,7 @@
 - On the left is a bar containing 5 tabs :
   1. File explorer tab
   2. Search tab
-  3. Source control tab
+  3. Source control (Git) tab
   4. Run and debug tab
   5. Extensions tab
   6. Information bar
@@ -21,20 +21,22 @@
       - launch.json : properties for debug
       - settings.json : the only settings you should modify, used to set the COM port of the EPuck2
       - tasks.json : properties to launch compilation
-  2. e-puck2_main-processor/ : stores ChibiOS library, click 👉 [here: ChibiOS Presentation](https://github.com/EPFL-MICRO-315/TPs-Student/wiki/ChibiOS-presentation) for more info about ChibiOS
-  3. ST/ : stores the ST HAL library, click 👉 [here: Presenting the STM32](https://github.com/EPFL-MICRO-315/TPs-Student/wiki/STM32-Presenting-the-STM32) for more info about STM32
+  2. e-puck2_main-processor/ : stores ChibiOS library, click 👉 [here](https://github.com/EPFL-MICRO-315/TPs-Student/wiki/ChibiOS-Presenting-ChibiOS) for more info about ChibiOS
+  3. ST/ : stores the ST HAL library, click 👉 [here](https://github.com/EPFL-MICRO-315/TPs-Student/wiki/STM32-Presenting-the-STM32) for more info about STM32
 
 ## **2. 🔍 A Search and replace**
 - Just a classical search and replace but with workspace global capabilities
-- For a file wide search and replace functionality, type `Ctrl`+ `F` in an opened file
+- For a file wide search and replace functionality, type `Ctrl`+ `F` (`Cmd`+ `F` for MacOS) in an opened file
+- To do this on all workspace, add `Shift` to the previous shortcuts
+- To do this on a dedicated folder, select this folder on `File explorer` tab, then type `Shift + Alt + F` (`Shift + Option + F` on MacOS)
 
 ## **3. 🐈 Source control**
 - This tab is a graphical frontend to git
-- For more information on git, click 👉 [here: Git Presentation](https://github.com/EPFL-MICRO-315/TPs-Student/wiki/Git-presentation) 
+- For more information on git, click 👉 [here](https://github.com/EPFL-MICRO-315/TPs-Student/wiki/Git-Introduction-to-Git) 
 
 ## **4. 🐛 Run and Debug**
 - This tab is a graphical frontend to GDB ([GNU Debugger](https://www.sourceware.org/gdb/))
-- 💡 Click 👉 [here: Debugging](https://github.com/EPFL-MICRO-315/TPs-Student/wiki/IDE-%F0%9F%90%9B-Debugging) for more info about debugging the EPuck2 using the IDE
+- 💡 Click 👉 [here](https://github.com/EPFL-MICRO-315/TPs-Student/wiki/IDE-%F0%9F%90%9B-Debugging) for more info about debugging the EPuck2 using the IDE
 
 
 ## **5. 🔌 Extensions**
