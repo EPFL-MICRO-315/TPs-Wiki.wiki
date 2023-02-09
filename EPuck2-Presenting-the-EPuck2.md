@@ -25,14 +25,14 @@
 - What is connected to the USB Hub (say a computer) will see at most 3 different communication ports:
 
 ## Port Communication 1 - GDB Server
-- Through this port, it is possible to program / debug the main mcu STM32F407 using the **SWD** protocol
+- Through this port, it is possible to program/debug the main mcu STM32F407 using the **SWD** (Serial Wire Debug) protocol
 - The programmer's MCU STM32F413 runs among others the GDB server (the program used to program/debug)
 - It is this GDB server that manage the **SWD** protocol
 - The EPuck2's embedded programmer/debugger is actually derived from the Black Magic Probe, a debugging hardware platform that can be used over a variety of MCU
 
 ## Port Communication 2 - Serial Monitor
 - Through this port, it is possible to communicate via **UART** with either:
-    - the **main MCU STM32F407**: the target used in the context of this course via SD3 port
+    - the **main MCU STM32F407**: the target used in the context of this course via its SD3 port
     - the **ESP32**
     - the **CAN bus**
 - By default, the serial is linked to the **main MCU STM32F407**. A special gdb command is required to choose another target
@@ -40,8 +40,8 @@
 - `tunnel protocol`: a tunnel protocol is a communication protocol making use of encapsulation. Put in other words, a tunnel puts the data inside packets and, once arrived at the end of the tunnel, the original message is de-encapsulated from the packets.
 
 ## Port Communication 3 - STM32F407 [Optional]  
-- Through this port, it is possible to communicate directly with the **main MCU STM32F407** using the **USB** protocol
-- ⚠ this port will not show up if the STM32F407 is not programmed to do so. That requires the use of a software driver on the microcontroller for the USB port, hence being optional
+- Through this port, it is possible to communicate directly with the **main MCU STM32F407** using the **USB** protocol via its SDU1 port
+- ⚠ This port will not show up if the STM32F407 is not programmed to do so. That requires the use of a software driver on the microcontroller for the USB port, hence being optional
 
 ## Identify the ports
 ### ❖ Windows
