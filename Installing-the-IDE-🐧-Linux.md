@@ -27,7 +27,7 @@
 
 # 👉 Step 3
 - the IDE is by default installed under `/Users/NomUtilisateur/Applications/`, it is however possible type another path if needed
-- if the install script encounters no errors, the output should look something the pictures below
+- if the install script encounters no error, the output should look something the pictures below
 <p float="left">
     <img src="https://github.com/EPFL-MICRO-315/TPs-Student/wiki/pictures/linux/3.png" alt="drawing" width="750"/>
     <img src="https://github.com/EPFL-MICRO-315/TPs-Student/wiki/pictures/linux/4.png" alt="drawing" width="750"/>
@@ -35,7 +35,7 @@
 
 # 👉 Step 4
 - by default, the workplace folder is located at `/Users/NomUtilisateur/Documents/Workplace_EPuck2`, it is however possible type another path if needed
-- if the install script encounters no errors, the output should look something the pictures below
+- if the install script encounters no error, the output should look something the pictures below
 <p float="left">
     <img src="https://github.com/EPFL-MICRO-315/TPs-Student/wiki/pictures/linux/5.png" alt="drawing" width="750"/>
 </p>
