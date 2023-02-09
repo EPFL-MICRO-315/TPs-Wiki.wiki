@@ -24,7 +24,7 @@
 </p>
 
 # 👉 Step 3
-- the IDE is by default installed under `C:/Users/NomUtilisateur/AppData/Roaming`, it is however possible type another path if needed
+- the IDE is by default installed under `C:/Users/UserName/AppData/Roaming`, it is however possible type another path if needed
 <p float="left">
     <img src="https://github.com/EPFL-MICRO-315/TPs-Student/wiki/pictures/windows/install_path.PNG" alt="drawing" width="600"/>
 </p>
@@ -38,7 +38,7 @@
 </p>
 
 # 👉 Step 4
-- by default, the workplace folder is located at `C:/Users/NomUtilisateur/Documents/Workplace_EPuck2`, it is however possible type another path if needed
+- by default, the workplace folder is located at `C:/Users/UserName/Documents/Workplace_EPuck2`, it is however possible type another path if needed
 - type *`y`* and **`enter`** to have shortcuts on the desktop and start menu
 - if the install script encounters no errors, the output should look something the pictures below
 <p float="left">
@@ -47,7 +47,7 @@
 
 Congratulations ! The IDE VSCode EPuck2 has been successfully installed 🥇
 
-# ⚠ first launch of the IDE
+# ⚠ First launch of the IDE
 When you first launch the IDE VSCode EPuck2, the windows firewall will alert you about some functionalities that has been blocked
 - click on **`cancel`**
 <p float="left">
@@ -64,8 +64,9 @@ When you first launch the IDE VSCode EPuck2, the windows firewall will alert you
 
 - Go to your **InstallPath**/EPuck2Tools/Utils
 - Run zadig-2.3.exe
+- Chek that **`STM32 BOOTLOADER`** is selected
 - Select libusbK
-- click on **`Install WCID Driver`**
+- click on **`Install Driver`**
 <p float="left">
     <img src="https://github.com/EPFL-MICRO-315/TPs-Student/wiki/pictures/windows/zadig.PNG" alt="drawing" width="700"/>
 </p>
