@@ -19,7 +19,7 @@
 
 - click on `Start Debugging` OR press `F5`
 - Press on the right blue arrow continue `|▶` or press `F5` to run the program
-- 4 Red LEDs should now be blinking
+- 4 Red LEDs on the EPuck2 robot should now be blinking
 
 # Demo program 2
 - run the task `Make e-puck2_main-processor`
@@ -44,6 +44,7 @@
     <img src="https://github.com/EPFL-MICRO-315/TPs-Student/wiki/pictures/testing-epuck2/9.PNG" width="800"/>
     <img src="https://github.com/EPFL-MICRO-315/TPs-Student/wiki/pictures/testing-epuck2/8.PNG" width="800"/>
   </p>
+- Now you are ready to test all the features of your EPuck2 robot
 
 # Clean libairies
 - Once you are done with testing the EPuck2, you must clean the build files
