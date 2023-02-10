@@ -20,7 +20,7 @@
   - STM32F407: main mcu
   - STM32F413: mcu used as a programmer
   - ESP32: mcu with bluetooth and wifi capabilities
-  - USB hub
+  - USB hub: connect the USB ports of microcontrollers F407 and F413 (each 1) to the USB connector
 - In the context of this course, the code you will produce will be intended to run on the main mcu: the STM32F407
 - What is connected to the USB Hub (say a computer) will see at most 3 different communication ports:
 
