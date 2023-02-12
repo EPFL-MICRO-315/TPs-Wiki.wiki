@@ -1,10 +1,10 @@
 # Introduction
 - The STM32F4 is a 32-bit microcontroller series from STMicroelectronics including a standard ARM Cortex-M4 processor core, SRAM and flash memory and various peripherals
 - More information:
-  - [STM32F407 Data Sheet](https://moodle.epfl.ch/mod/resource/view.php?id=12203)
-  - [STM32F407 Reference Manual](https://moodle.epfl.ch/mod/resource/view.php?id=12238)
-  - [Cortex-M4 Technical Reference Manual](https://moodle.epfl.ch/mod/resource/view.php?id=974318)
-  - [Cortex-M4 Generic User Guide](https://moodle.epfl.ch/mod/resource/view.php?id=974319)
+  - [STM32F407 Data Sheet](https://github.com/EPFL-MICRO-315/TPs-Student/wiki/datasheets/STM32-datasheet.pdf)
+  - [STM32F407 Reference Manual](https://github.com/EPFL-MICRO-315/TPs-Student/wiki/datasheets/STM32-reference-manual.pdf)
+  - [Cortex-M4 Technical Reference Manual](https://github.com/EPFL-MICRO-315/TPs-Student/wiki/datasheets/Cortex-M4-technical-reference-manual.pdf)
+  - [Cortex-M4 Generic User Guide](https://github.com/EPFL-MICRO-315/TPs-Student/wiki/datasheets/Cortex-M4-generic-user-guide.pdf)
 
 # Bus architecture
 - The STM32F4 main system consists of a 32bit AHB bus matrix which connects the ARM processor to Flash memory, SRAM memory and peripheral buses APB1 and APB2
