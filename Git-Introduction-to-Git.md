@@ -2,25 +2,30 @@
 - Git is a worldwide professional tool used to version control project, such tools are essential when working in group
 - this wiki pages intends to quickly introduce to the basics of git
 
+# 🔭 Some theory
 ## Commit history
 - each person have its own **branch** where he can work independently
 - a **commit** is a snapshot of the code
 - a **branching** is the process of creating a new independent branch from another by copying its content
 - a **merge** is a fusion of 2 branches (e.g: fusion of the work of Bob and Alice)
     <p float="left">
-        <img src="pictures/git/commit-history.svg" alt="drawing" width="600"/>
+        <img src="pictures/git/commit-history.svg" alt="drawing" width="800"/>
     </p>
 
 ## Workflow
 - below you can find the typical workflow when using git
     <p float="left">
-        <img src="pictures/git/workflow.svg" alt="drawing" width="600"/>
+        <img src="pictures/git/workflow.svg" alt="drawing" width="800"/>
     </p>
 - **workplace**: files/folders directly accessible from your computer
 - **stagging area**: temporary place where are added modified files before beeing committed
 - **local repository**: local copy of the repository on your computer
 - **remote repository**: repository on a server (e.g: Github, Gitlab, etc)
 - 💡 if you don't fully understand this part, don't worry the practical parts will help to clarify
+
+## Remote
+- a **remote** is a repository hosted on a server, in opposite with the **local repository** hosted on your computer (thus only accessible by you)
+- it is possible to have multiple **remotes** linked to one **local repository**, giving the ability to push/pull/fetch from a specific repository
 
 # 🔌 Initiate a git repository locally
 ## ⚠ Pre-requist
@@ -202,29 +207,30 @@
   git clone https://github.com/username/GitIntro.git GitIntroCopy #Clone the repository into GitIntroCopy folder
   ```
 
-# 🔭 Some theory
-## Workflow
-- Your local repository consists of three **trees** maintained by git
-- The first one is your `Working Directory` which holds the actual files
-
-                         ↓ $ git add 
-- The second one is the `Index` whichacts as a staging area
-
-                         ↓ $ git commit
-- Finally, the `HEAD` which points to the last commit you've made.
-## Remote
-
 # Index
-- `git clone [url]`: Clone (download) a repository that already exists on GitHub, including all of the files, branches, and commits.
-- `git status`: Always a good idea, this command shows you what branch you're on, what files are in the working or staging directory, and any other important information.
-- `git branch`: This shows the existing branches in your local repository. You can also use git branch [branch-name] to create a branch from your current location, or git branch --all to see all branches, both the local ones on your machine, and the remote tracking branches stored from the last git pull or - `git fetch` from the remote.
-- `git checkout [branch-name]`: Switches to the specified branch and updates the working directory.
-- `git add [file]`: Snapshots the file in preparation for versioning, adding it to the staging area.
-- `git commit -m "descriptive message"`: Records file snapshots permanently in version history.
-- `git pull`: Updates your current local working branch with all new commits from the corresponding remote branch on GitHub. git pull is a combination of `git fetch` and `git merge`.
-- `git push`: Uploads all local branch commits to the remote.
-- `git log`: Browse and inspect the evolution of project files.
-- `git remote -v`: Show the associated remote repositories and their stored name, like origin.
+- `git clone <url>`: Clone (download) a repository that already exists on GitHub, including all of the files, branches, and commits.
+- `git status`: Always good to use, this command shows you what branch you're on, what files are in the working or staging directory, and any other important information.
+- `git branch`: This shows the existing branches in your local repository
+git branch <branch-name>: Create a branch from your current location
+- `git branch –all`: See all branches, both the local ones on your machine, and the remote tracked branches
+- `git checkout <branch-name>`: Switches to the specified branch and updates the working directory
+- `git add/rm <file>`: Snapshots the file in preparation for versioning, adding/removing it to the staging area
+- `git commit -m "<descriptive message>"`: Records file snapshots permanently in version history
+- `git fetch`: Updates your current local repository branch with all new commits from the corresponding remote branch on GitHub
+- `git pull`: Updates your current local working branch with all new commits from the corresponding remote branch on GitHub
+`git pull` is a combination of `git fetch` and `git merge`
+- `git push`: Uploads all local branch commits to the remote
+- `git log`: Browse and inspect the evolution of project files
+- `git remote -v`: Show the associated remote repositories and their stored name, like origin
+- `git reset <file>`: Unstage a file while retaining the changes in working directory
+- `git diff`: diff of what is changed but not staged
+- `git diff --staged`: diff of what is staged but not yet committed
+- `git merge <branch>`: merge the specified branch’s history into the current one
+- `git reset –-hard <commit>`: clear staging area, rewrite working tree from specified commit
+- `git config –global user.name “<username>”`: set a name that is identifiable for credit when review version history
+- `git config –global user.email “<email>”`: set an email that will be associated with each history marker
+- `.gitignore`: a file specifying any file/folder to be ignored when staging modifications
+- `origin`: name given by default to the remote from which the repo was cloned.
 
 # 💡 Further readings
 - [git - the simple guide](https://rogerdudler.github.io/git-guide/)
