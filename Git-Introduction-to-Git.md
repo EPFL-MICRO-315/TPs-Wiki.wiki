@@ -2,6 +2,26 @@
 - Git is a worldwide professional tool used to version control project, such tools are essential when working in group
 - this wiki pages intends to quickly introduce to the basics of git
 
+## Commit history
+- each person have its own **branch** where he can work independently
+- a **commit** is a snapshot of the code
+- a **branching** is the process of creating a new independent branch from another by copying its content
+- a **merge** is a fusion of 2 branches (e.g: fusion of the work of Bob and Alice)
+    <p float="left">
+        <img src="pictures/git/commit-history.svg" alt="drawing" width="600"/>
+    </p>
+
+## Workflow
+- below you can find the typical workflow when using git
+    <p float="left">
+        <img src="pictures/git/workflow.svg" alt="drawing" width="600"/>
+    </p>
+- **workplace**: files/folders directly accessible from your computer
+- **stagging area**: temporary place where are added modified files before beeing committed
+- **local repository**: local copy of the repository on your computer
+- **remote repository**: repository on a server (e.g: Github, Gitlab, etc)
+- 💡 if you don't fully understand this part, don't worry the practical parts will help to clarify
+
 # 🔌 Initiate a git repository locally
 ## ⚠ Pre-requist
 - Install [EPuck2 IDE](https://github.com/EPFL-MICRO-315/TPs-Student/tree/TP1_Exercise#part-1---integrated-development-environment-ide)
@@ -23,7 +43,7 @@
   ```bash
   $ git init
   ```
-  - This command creates a hidden folder named .git/ containing plenty of information relative to git
+  - This command creates a hidden folder named .git/ containing all the informations/history of the repository
   ```bash
   $ ls -a
   ./  ../  .git/
