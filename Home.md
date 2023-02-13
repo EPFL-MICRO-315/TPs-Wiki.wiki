@@ -2,6 +2,6 @@
 To get started, check [TP1](https://github.com/EPFL-MICRO-315/TPs-Student/tree/TP1_Exercise)  
 
 <p align="center">
-    <img src="https://github.com/EPFL-MICRO-315/TPs-Student/wiki/pictures/e-puck2.png" width="400"/>
+    <img src="pictures/e-puck2.png" width="400"/>
 </p>
 

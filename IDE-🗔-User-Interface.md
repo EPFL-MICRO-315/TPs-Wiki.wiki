@@ -1,7 +1,7 @@
 # 🔰 **First start**
 - On the first start, VSCode EPuck2 should something likes this:
 <p float="left">
-    <img src="https://github.com/EPFL-MICRO-315/TPs-Student/wiki/pictures/interface_vscode_epuck2/first_start.PNG" alt="drawing" width="900"/>
+    <img src="pictures/interface_vscode_epuck2/first_start.PNG" alt="drawing" width="900"/>
 </p>
 
 - On the left is a bar containing 5 tabs :
@@ -21,8 +21,8 @@
       - launch.json : properties for debug
       - settings.json : the only settings you should modify, used to set the COM port of the EPuck2
       - tasks.json : properties to launch compilation
-  2. e-puck2_main-processor/ : stores ChibiOS library, click 👉 [here](https://github.com/EPFL-MICRO-315/TPs-Student/wiki/ChibiOS-Presenting-ChibiOS) for more info about ChibiOS
-  3. ST/ : stores the ST HAL library, click 👉 [here](https://github.com/EPFL-MICRO-315/TPs-Student/wiki/STM32-Presenting-the-STM32) for more info about STM32
+  2. e-puck2_main-processor/ : stores ChibiOS library, click 👉 [here](ChibiOS-Presenting-ChibiOS) for more info about ChibiOS
+  3. ST/ : stores the ST HAL library, click 👉 [here](STM32-Presenting-the-STM32) for more info about STM32
 
 ## **2. 🔍 A Search and replace**
 - Just a classical search and replace but with workspace global capabilities
@@ -32,22 +32,22 @@
 
 ## **3. 🐈 Source control**
 - This tab is a graphical frontend to git
-- For more information on git, click 👉 [here](https://github.com/EPFL-MICRO-315/TPs-Student/wiki/Git-Introduction-to-Git) 
+- For more information on git, click 👉 [here](Git-Introduction-to-Git) 
 
 ## **4. 🐛 Run and Debug**
 - This tab is a graphical frontend to GDB ([GNU Debugger](https://www.sourceware.org/gdb/))
-- 💡 Click 👉 [here](https://github.com/EPFL-MICRO-315/TPs-Student/wiki/IDE-%F0%9F%90%9B-Debugging) for more info about debugging the EPuck2 using the IDE
+- 💡 Click 👉 [here](IDE-%F0%9F%90%9B-Debugging) for more info about debugging the EPuck2 using the IDE
 
 
 ## **5. 🔌 Extensions**
 - This tab, as the name suggests is the place where you can manage extensions. In this case, there should be 4 extensions already installed.
 <p float="left">
-    <img src="https://github.com/EPFL-MICRO-315/TPs-Student/wiki/pictures/interface_vscode_epuck2/extensions.PNG" alt="drawing" width="600"/>
+    <img src="pictures/interface_vscode_epuck2/extensions.PNG" alt="drawing" width="600"/>
 </p>
 
 ### ⚠ Warning
 - The **Cortex-Debug** extension should **NOT** be updated to a version more recent than the 1.4.4.
 - In the case the extension version is not 1.4.4, you must change it by selecting the right one:
 <p float="left">
-    <img src="https://github.com/EPFL-MICRO-315/TPs-Student/wiki/pictures/interface_vscode_epuck2/extension_version.PNG" alt="drawing" width="900"/>
+    <img src="pictures/interface_vscode_epuck2/extension_version.PNG" alt="drawing" width="900"/>
 </p>

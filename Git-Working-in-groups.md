@@ -23,17 +23,17 @@ In a purely hypothetical context, suppose that:
 - student2's push trial will not succeed because of conflicts, in fact the file main.c was modified both student at the same time
 - on student1's computer, VSCode will ask to merge the 2 branches
   <p float="left">
-      <img src="https://github.com/EPFL-MICRO-315/TPs-Student/wiki/pictures/git/20.PNG" alt="drawing" width="800"/>
+      <img src="pictures/git/20.PNG" alt="drawing" width="800"/>
   </p>
 - you can click `Open merge editor` to be in a more user friendly UI
   <p float="left">
-      <img src="https://github.com/EPFL-MICRO-315/TPs-Student/wiki/pictures/git/21.PNG" alt="drawing" width="800"/>
+      <img src="pictures/git/21.PNG" alt="drawing" width="800"/>
   </p>
 - in the areas `1` and `2` you can select which changes, line by line that will appear in the merged branch
 - it is also possible to make further changes in the area `3`
 - When you think the merge is complete, click on `Accept Merge` and then commit it
   <p float="left">
-      <img src="https://github.com/EPFL-MICRO-315/TPs-Student/wiki/pictures/git/22.PNG" alt="drawing" width="800"/>
+      <img src="pictures/git/22.PNG" alt="drawing" width="800"/>
   </p>
 
 # 💡 Recommendation for the mini-projet

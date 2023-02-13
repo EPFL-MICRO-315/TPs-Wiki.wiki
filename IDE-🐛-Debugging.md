@@ -4,19 +4,19 @@
   - type `Ctrl` + `Shift` + `P`, then type `run task`, and finally select the `Make` task
   - click on the `Make`task in the **Task Runner** tab under the **Explorer**
     <p float="left">
-      <img src="https://github.com/EPFL-MICRO-315/TPs-Student/wiki/pictures/interface_vscode_epuck2/1.PNG" alt="drawing" width="800"/>
+      <img src="pictures/interface_vscode_epuck2/1.PNG" alt="drawing" width="800"/>
     </p>
   - ⚠ There are 2 make and clean tasks on the picture because the opened folder (**Workplace_EPuck2/Lib**) has tasks for testing the **e-puck2_main-processor** and **ST** libraries
 
 # 🚀 Launch debugging
-- First you must specify the port to which the gdb-server is connected, click [here](https://github.com/EPFL-MICRO-315/TPs-Student/wiki/EPuck2-Presenting-the-EPuck2#identify-the-ports) for more info
+- First you must specify the port to which the gdb-server is connected, click [here](EPuck2-Presenting-the-EPuck2#identify-the-ports) for more info
 - First make sure to be in the `Run and Debug` tab (`1`)
 - Select a launch configuration at `2` among
   - `BMP launch to main`, launch and stop the program at the start of the main function
   - `BMP launch to reset`, launch and stop the program at the very beginning of the program (where the PC=0)
   - `BMP attach`, connect (attach) to an epuck2 already running the program
     <p float="left">
-      <img src="https://github.com/EPFL-MICRO-315/TPs-Student/wiki/pictures/interface_vscode_epuck2/2.PNG" alt="drawing" width="800"/>
+      <img src="pictures/interface_vscode_epuck2/2.PNG" alt="drawing" width="800"/>
     </p>
   - ⚠ There are 6 launch configurations on the picture because the opened folder (**Workplace_EPuck2/Lib**) has configurations for testing the **e-puck2_main-processor** and **ST** libraries
 
@@ -30,7 +30,7 @@
   - **Step out**: the PC jumps out of the sub-routine and goes back to the parent sub-routine
   - **Stop**: disconnects the debugger from the EPuck2; the EPuck2 will continue to run the program on its own
     <p float="left">
-      <img src="https://github.com/EPFL-MICRO-315/TPs-Student/wiki/pictures/interface_vscode_epuck2/3.PNG" alt="drawing" width="800"/>
+      <img src="pictures/interface_vscode_epuck2/3.PNG" alt="drawing" width="800"/>
     </p>
 - There are many ways to monitor information using the debugger
   1. **Variables**: displays registers, local, global and static variables
@@ -64,7 +64,7 @@
   - Click on **Step out**
   - Click on **Step over** until the PC reaches the end of the sub-routine
   <p float="left">
-    <img src="https://github.com/EPFL-MICRO-315/TPs-Student/wiki/pictures/interface_vscode_epuck2/4.PNG" alt="drawing" width="900"/>
+    <img src="pictures/interface_vscode_epuck2/4.PNG" alt="drawing" width="900"/>
   </p>
 
 # 💡 Further readings

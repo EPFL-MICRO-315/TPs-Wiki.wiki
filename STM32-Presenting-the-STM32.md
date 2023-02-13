@@ -1,16 +1,16 @@
 # Introduction
 - The STM32F4 is a 32-bit microcontroller series from STMicroelectronics including a standard ARM Cortex-M4 processor core, SRAM and flash memory and various peripherals
 - More information:
-  - [STM32F407 Data Sheet](https://github.com/EPFL-MICRO-315/TPs-Student/wiki/datasheets/STM32-datasheet.pdf)
-  - [STM32F407 Reference Manual](https://github.com/EPFL-MICRO-315/TPs-Student/wiki/datasheets/STM32-reference-manual.pdf)
-  - [Cortex-M4 Technical Reference Manual](https://github.com/EPFL-MICRO-315/TPs-Student/wiki/datasheets/Cortex-M4-technical-reference-manual.pdf)
-  - [Cortex-M4 Generic User Guide](https://github.com/EPFL-MICRO-315/TPs-Student/wiki/datasheets/Cortex-M4-generic-user-guide.pdf)
+  - [STM32F407 Data Sheet](datasheets/STM32-datasheet.pdf)
+  - [STM32F407 Reference Manual](datasheets/STM32-reference-manual.pdf)
+  - [Cortex-M4 Technical Reference Manual](datasheets/Cortex-M4-technical-reference-manual.pdf)
+  - [Cortex-M4 Generic User Guide](datasheets/Cortex-M4-generic-user-guide.pdf)
 
 # Bus architecture
 - The STM32F4 main system consists of a 32bit AHB bus matrix which connects the ARM processor to Flash memory, SRAM memory and peripheral buses APB1 and APB2
 - The picture below shows the bus matrix connections in more detail [STM32 Reference Manual chapter 2 **Memory and bus architecture**]
   <p float="left">
-    <img src="https://github.com/EPFL-MICRO-315/TPs-Student/wiki/pictures/stm32/stm32f4_bus_matrix.png" alt="drawing" width="900"/>
+    <img src="pictures/stm32/stm32f4_bus_matrix.png" alt="drawing" width="900"/>
   </p>
 - The different buses are transparently mapped into the memory address space
 - For example FLASH starts at 0x08000000, SRAM memory starts at 0x20000000 and peripheral buses AHBx and APBx start at 0x4000000

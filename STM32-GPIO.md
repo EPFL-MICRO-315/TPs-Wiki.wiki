@@ -5,7 +5,7 @@
   - 💡 You can find this information in the Reference Manual or in the datasheet in chapter Memory map
 - Here, we enable GPIOD clock by setting **GPIODEN** bit in the **AHB1ENR** register, which is shown in the figure below
   <p float="left">
-    <img src="https://github.com/EPFL-MICRO-315/TPs-Student/wiki/pictures/stm32/stm32f4_RCC_AHB1ENR.png" alt="drawing" width="900"/>
+    <img src="pictures/stm32/stm32f4_RCC_AHB1ENR.png" alt="drawing" width="900"/>
   </p>
 - The peripheral registers and bit masks are conveniently defined in **stm32f407xx.h** as shown in listing below
   ```c
@@ -62,7 +62,7 @@
 - The figure below shows the basic GPIO structure for one port bit
 - Study the schema to get an understanding of the peripheral functions
   <p float="left">
-    <img src="https://github.com/EPFL-MICRO-315/TPs-Student/wiki/pictures/stm32/stm32f4_gpio.png" alt="drawing" width="900"/>
+    <img src="pictures/stm32/stm32f4_gpio.png" alt="drawing" width="900"/>
   </p>
 - A GPIO pin has 4 configuration registers:
   - **MODER**: Mode configuration (input, output, alternate function or analog)

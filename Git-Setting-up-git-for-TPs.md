@@ -1,6 +1,6 @@
 # Introduction
 - This part explains how to set up the GitHub repository that you will BOTH be using during the labs
-- It is very important to use the git tool, it's highly recommended to read first [Introduction to Git](https://github.com/EPFL-MICRO-315/TPs-Student/wiki/Git-Introduction-to-Git)
+- It is very important to use the git tool, it's highly recommended to read first [Introduction to Git](Git-Introduction-to-Git)
 - ⚠ The two members of the group must create GitHub account if they do not yet own one
 - ⚠ you should be in a group of two before going any further in this document!
 - ⚠ the **lab groups** are the same as the **mini-projet** groups
@@ -10,7 +10,7 @@
 - select among the name list your name, ask for an assistant if you do not find your name 
 - do not pay attention to created repository, this one will not be used
   <p float="left">
-    <img src="https://github.com/EPFL-MICRO-315/TPs-Student/wiki/pictures/git/1.PNG" alt="drawing" width="500"/>
+    <img src="pictures/git/1.PNG" alt="drawing" width="500"/>
   </p>
 - go to [GitHub classroom - TPs 2023](https://classroom.github.com/a/bQXcK75Z)
 - your team's name is: group_SCIPER1_SCIPER2
@@ -23,7 +23,7 @@
 - Launch a terminal in the Workplace_EPuck2 directory
   - on Windows, launch git bash (and not cmd or PowerShell) with right click in the right directory
     <p float="left">
-      <img src="https://github.com/EPFL-MICRO-315/TPs-Student/wiki/pictures/git/git_bash.PNG" alt="drawing" width="330"/>
+      <img src="pictures/git/git_bash.PNG" alt="drawing" width="330"/>
     </p>
   - on Linux and MacOS, launch any terminal you prefer
 - Clone the repository GitHub classroom have created for you (e.g https://github.com/EPFL-MICRO-315/tps-2023-group_123456_789123) in the Workplace

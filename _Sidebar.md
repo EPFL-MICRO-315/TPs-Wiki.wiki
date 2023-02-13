@@ -1,4 +1,4 @@
-# [Home](https://github.com/EPFL-MICRO-315/TPs-Student/wiki)
+# [Home](Home)
 # 🦴 Installing the IDE
 - [❖  Windows](Installing-the-IDE-❖-Windows) 🔥
 - [🍎 MacOS](Installing-the-IDE-%F0%9F%8D%8E-MacOS) 🔥
