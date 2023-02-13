@@ -25,14 +25,14 @@
 
 ## Remote
 - a **remote** is a repository hosted on a server, in opposite with the **local repository** hosted on your computer (thus only accessible by you)
-- it is possible to have multiple **remotes** linked to one **local repository**, giving the ability to push/pull/fetch from a specific repository
+- it is possible to have multiple **remotes** linked to one **local repository**, giving the ability to push/pull/fetch to/from a specific repository
 
 # 🔌 Initiate a git repository locally
 ## ⚠ Pre-requist
 - Install [EPuck2 IDE](https://github.com/EPFL-MICRO-315/TPs-Student/tree/TP1_Exercise#part-1---integrated-development-environment-ide)
 
 ## 👉 Create the directory and initiate Git
-- In this section, you will be mostly using git through the git cli (command line interface) which will teach you the most basic of git operations
+- In this section, you will mostly use git through the git cli (command line interface) which will teach you the most basic of git operations
 - Launch a terminal in the Workplace_EPuck2 directory
   - on Windows, launch git bash (and not cmd or powershell) with right click in the right directory
     <p float="left">
@@ -58,9 +58,9 @@
   ```
   $ echo "hello world" > README.md #Creates a file named README.md with hello world written in it
   ```
-- Now, propose and commit the changes to the **Index**
+- Now, stagge and commit the changes to the **local repository**
   ```bash
-  $ git add *.md #add all the files and folder modified in the current directory and subdirectories ending with **.md**
+  $ git add *.md #add all the files and folder modified in the current directory and subdirectories ending with .md
   $ git status #print the changes to be committed
   ```
   ```bash
@@ -92,13 +92,13 @@
     ```
     ```bash
     commit 120ef6ab6c8aece6715c2103f35851471d02e26a (HEAD -> master)
-    Author: Martantoine <martantoine@tuta.io>
+    Author: Marcus <marcus@epfl.ch>
     Date:   Mon Sep 12 13:07:57 2022 +0200
 
         Created some files
 
     commit a46961f63b6db1ea19acaec283e7b850ff8941ee # the commit we want to roll back to
-    Author: Martantoine <martantoine@tuta.io>
+    Author: Marcus <marcus@epfl.ch>
     Date:   Mon Sep 12 13:03:05 2022 +0200
 
         First commit!
@@ -121,7 +121,7 @@
   ```bash  
   $ git checkout -b my_branch #Creates a new branch called "my_branch" and switches to it
   ```
-  - You cans see with `ls` and `cat README.md` that this branch has the content (files and folder) as the branch we checked out before
+  - You cans see with `ls` and `cat README.md` that this branch has the same content (files and folder) of the previous branch you were in before.
 - Let's go back to the master branch and commit some changes by some hypothetical indiviudal named Marcus
   ```bash
   $ git checkout master
@@ -137,16 +137,17 @@
   $ git commit -m "Luisa added the main function"
   ```
 ## 👉 Merge the branches
-- It's now time to merge the changes made by both Marcus and Luisa in the master branch
+- It's now time to merge the changes made by Luisa with the changes made by Marcus in the master branch
   ```bash
-  git merge master my_branch
+  git checkout master
+  git merge my_branch
   ```
   ```bash
   Auto-merging src/text1.c
   CONFLICT (content): Merge conflict in src/text1.c
   Automatic merge failed; fix conflicts and then commit the result.
   ```
-  - It's perfectly normal to have conflicts at this point, as in fact Marcus and Luisa have modified the same file and added the same function
+  - It's perfectly normal to have conflicts at this point, since Marcus and Luisa have modified the same file
   - To solve this conflict, we will be using VSCode
   - Open the file text1.c with VSCode
     <p float="left">
@@ -183,7 +184,7 @@
     <img src="pictures/git/new_repo_3.PNG" alt="drawing" width="550"/>
   </p>
 ## 👉 Add a remote
-- Re-launch a terminal in the Workplace_EPuck2/GitIntro directory
+- Launch a terminal in the Workplace_EPuck2/GitIntro directory
   - on Windows, launch git bash (and not cmd or powershell) with right click in the right directory
     <p float="left">
       <img src="pictures/git/git_bash.PNG" alt="drawing" width="330"/>
@@ -195,7 +196,7 @@
   git push -u origin --all #Push all branches to the remote origin
   ```
 - Verify the content of GitIntro is now on github
-  -<p float="left">
+  <p float="left">
     <img src="pictures/git/repo_github.PNG" alt="drawing" width="550"/>
   </p>
 
@@ -208,8 +209,8 @@
   ```
 
 # Index
-- `git clone <url>`: Clone (download) a repository that already exists on GitHub, including all of the files, branches, and commits.
-- `git status`: Always good to use, this command shows you what branch you're on, what files are in the working or staging directory, and any other important information.
+- `git clone <url>`: Clone (download) a repository that already exists on GitHub, including all of the files, branches, and commits
+- `git status`: Always good to use, this command shows you what branch you're on, what files are in the working or staging directory, and any other important information
 - `git branch`: This shows the existing branches in your local repository
 git branch <branch-name>: Create a branch from your current location
 - `git branch –all`: See all branches, both the local ones on your machine, and the remote tracked branches
