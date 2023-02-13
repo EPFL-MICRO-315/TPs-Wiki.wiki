@@ -26,16 +26,16 @@
       <img src="pictures/git/git_bash.PNG" alt="drawing" width="330"/>
     </p>
   - on Linux and MacOS, launch any terminal you prefer
-- Clone the repository GitHub classroom have created for you (e.g https://github.com/EPFL-MICRO-315/tps-2023-group_123456_789123) in the Workplace
+- Clone the repository GitHub classroom have created for you (e.g https://github.com/EPFL-MICRO-315/tps-2023-group_name1_name2) in the Workplace
   ```
-  git clone https://github.com/EPFL-MICRO-315/tps-2023-group_123456_789123 TPs
+  git clone https://github.com/EPFL-MICRO-315/tps-2023-group_name1_name2 TPs
   cd TPs
   ```
 - Let's check the already existing remote
   ```
   $ git remote -v
-  origin        https://github.com/EPFL-MICRO-315/tps-2023-group_123456_789123 (fetch)
-  origin        https://github.com/EPFL-MICRO-315/tps-2023-group_123456_789123 (push)
+  origin        https://github.com/EPFL-MICRO-315/tps-2023-group_name1_name2 (fetch)
+  origin        https://github.com/EPFL-MICRO-315/tps-2023-group_name1_name2 (push)
   ```
   - As we can see, there is one remote named **origin** pointing to the URL of the cloned repository
   - in this case, the remote named **origin** will be used by default when doing push/pull
@@ -49,8 +49,8 @@
 - Verify the new remotes
   ```
   $ git remote -v
-  origin        https://github.com/EPFL-MICRO-315/tps-2023-group_123456_789123 (fetch)
-  origin        https://github.com/EPFL-MICRO-315/tps-2023-group_123456_789123 (push)
+  origin        https://github.com/EPFL-MICRO-315/tps-2023-group_name1_name2 (fetch)
+  origin        https://github.com/EPFL-MICRO-315/tps-2023-group_name1_name2 (push)
   reference     https://github.com/EPFL-MICRO-315/TPs-Student (fetch)
   reference     https://github.com/EPFL-MICRO-315/TPs-Student (push)
   ```
@@ -69,7 +69,7 @@
   remote: Resolving deltas: 100% (5/5), done.
   remote:
   remote: Create a pull request for 'TP1_Exercise' on GitHub by visiting:
-  remote:      https://github.com/EPFL-MICRO-315/tps-2023-group_123456_789123/pull/new/TP1_Exercise
+  remote:      https://github.com/EPFL-MICRO-315/tps-2023-group_name1_name2/pull/new/TP1_Exercise
   remote:
   To https://github.com/username/TPs
    * [new branch]      TP1_Exercise -> TP1_Exercise
@@ -91,14 +91,14 @@
           remote = origin
           merge = refs/heads/main
   [remote "origin"]
-          url = https://github.com/EPFL-MICRO-315/tps-2023-group_123456_789123
+          url = https://github.com/EPFL-MICRO-315/tps-2023-group_name1_name2
           fetch = +refs/heads/*:refs/remotes/origin/*
   [branch "TP1_Exercise"]
           remote = origin
           merge = refs/heads/TP1_Exercise
   ```
   - This config file is one of the main git config files,
-  - It is local to your copy of the repository, thus a clone of https://github.com/EPFL-MICRO-315/tps-2023-group_123456_789123 won't contain the content .git/config
+  - It is local to your copy of the repository, thus a clone of https://github.com/EPFL-MICRO-315/tps-2023-group_name1_name2 won't contain the content .git/config
   - That is why those steps must be performed on every computer to be used
   - This file tells us many things, in this case the branches **main** and **TP1_Exercise**'s are tracking **origin**
   - This means you don't have to specify the remote when performing a `git push main` or `git push TP1_Exercise` 
