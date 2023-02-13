@@ -1,6 +1,6 @@
 # [Home](https://github.com/EPFL-MICRO-315/TPs-Student/wiki)
 # 🦴 Installing the IDE
-- [❖  Windows](https://github.com/EPFL-MICRO-315/TPs-Student/wiki/Installing-the-IDE-%E2%9D%96-Windows) 🔥
+- [❖  Windows](Installing-the-IDE-❖-Windows.md) 🔥
 - [🍎 MacOS](https://github.com/EPFL-MICRO-315/TPs-Student/wiki/Installing-the-IDE-%F0%9F%8D%8E-MacOS) 🔥
 - [🐧 Linux](https://github.com/EPFL-MICRO-315/TPs-Student/wiki/Installing-the-IDE-%F0%9F%90%A7-Linux) 🔥
 # 🏠 IDE
@@ -11,7 +11,7 @@
 # 🐞 EPuck2
 - [Presenting the EPuck2](https://github.com/EPFL-MICRO-315/TPs-Student/wiki/EPuck2-Presenting-the-EPuck2) 🔥
 - [Testing the EPuck2](https://github.com/EPFL-MICRO-315/TPs-Student/wiki/EPuck2-Testing-the-EPuck2) 🔥
-- [Motor](https://github.com/EPFL-MICRO-315/TPs-Student/wiki/EPuck2-Motor) 🔥
+- [Motor](EPuck2-Motor) 🔥
 # 🐈 Git
 - [Introduction to Git](https://github.com/EPFL-MICRO-315/TPs-Student/wiki/Git-Introduction-to-Git) 🔥
 - [Setting up git for TPs](https://github.com/EPFL-MICRO-315/TPs-Student/wiki/Git-Setting-up-git-for-TPs) 🔥
