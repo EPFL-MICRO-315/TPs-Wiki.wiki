@@ -12,16 +12,25 @@
   - TP2_Exercise
   - TP2_Solution
   - ...
-- You and your teammate should be working in the same branch (e.g: TP1_Exercise)
+- Because you are likely to work on only one computer during the TPs, we recommand you and your teammate to work in the same branch (e.g: TP1_Exercise)
 - If both of you have edited files in the same time on your own computer, then you might run into conflicts
 - To solve those conflicts, simply merge the two versions
 
 ## Example
+### 🌌 Conflict
 In a purely hypothetical context, suppose that:
 - the student1 modifies the file main.c and then push the changes to the repository
-- the student2 modifies the file main.c and then try to push the changes to the repository BUT he forgot to pull the changes student2 made
-- student2's push trial will not succeed because of conflicts, in fact the file main.c was modified both student at the same time
-- on student1's computer, VSCode will ask to merge the 2 branches
+- the student2 modifies the file main.c and then try to push the changes to the repository BUT he forgot to pull the changes student1 made
+- student2's push trial will not succeed because of conflicts, in fact the file main.c have 2 conflicting histories
+
+### 🔨 Resolution Idea
+- 💡 there are mutiple ways of solving thid conflict, for the sake of simplicity no fancy operations like rebase will be used, instrad we propose you a method using 2 operations: `fetch` and `merge`
+- the conflict resolution will be naturaly resolved from student2's computer
+- fetch the student1's modification
+  <p float="left">
+      <img src="pictures/git/fetch-all.png" alt="drawing" width="400"/>
+  </p>
+- merge the student1's modification with the current branch
   <p float="left">
       <img src="pictures/git/20.PNG" alt="drawing" width="800"/>
   </p>
@@ -40,7 +49,7 @@ In a purely hypothetical context, suppose that:
 Supposing your group has dispatched the work among student1 and student2 by tasks:
 - It makes sense in this case to create a branch for student1 and another for student2 respectively named `student1` and `student2`
 - There would still be a main branch named `main`
-- Once student1 is happy with his version, he can do a merge with the branch `student1` once in the branch `main`:
+- Once student1 is happy with his version, he merge his modifications with the branch `main`:
   ```bash
   $ git checkout main
   $ git merge student1

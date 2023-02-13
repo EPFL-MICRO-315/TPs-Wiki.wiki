@@ -5,10 +5,10 @@
 
 # ⚠ Pre-requist
 - You must first be sure to have added the remote reference to your local repository
-- Click [here]() if it's not done yet
+- Click [here](Git-Setting-up-git-for-TPs) if it's not done yet
 
 # 👉 Steps to follow
-- First, fetch all the remotes
+- First, fetch from all the remotes
   <p float="left">
       <img src="pictures/git/2.PNG" alt="drawing" width="900"/>
   </p>
