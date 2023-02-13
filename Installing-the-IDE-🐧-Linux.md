@@ -7,7 +7,7 @@
     - if the command `useradd $USER dialout` is not available, search for equivalence
         - ex (Archlinux): `sudo usermod -aG uucp $USER`
 # 👉 Step 1
-- download the .zip of the setup program: https://github.com/epfl-mobots/Create_VSCode_e-puck2/archive/refs/heads/main.zip
+- download the .zip of the setup program: https://github.com/EPFL-MICRO-315/Create_VSCode_e-puck2/archive/refs/tags/RefTag.zip
 - extract the .zip
 - launch a terminal under Create_VSCode_e-puck2-main/Linux
 - type `chmod 700 install.sh` to make the script runnable

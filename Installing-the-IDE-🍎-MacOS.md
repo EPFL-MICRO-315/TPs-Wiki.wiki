@@ -1,5 +1,5 @@
 # 👉 Step 1
-- download the .zip of the setup program: https://github.com/epfl-mobots/Create_VSCode_e-puck2/archive/refs/heads/main.zip
+- download the .zip of the setup program: https://github.com/EPFL-MICRO-315/Create_VSCode_e-puck2/archive/refs/tags/RefTag.zip
 - extract the .zip (??)
 - launch a terminal under Create_VSCode_e-puck2-main/MacOS
 - type `chmod 700 install.sh` to make the script runnable
