@@ -10,7 +10,7 @@
 
 # 🐞 EPuck2
 - [Presenting the EPuck2](https://github.com/EPFL-MICRO-315/TPs-Student/wiki/EPuck2-Presenting-the-EPuck2) 🔥
-- [Testing the EPuck2](https://github.com/EPFL-MICRO-315/TPs-Student/wiki/EPuck2-Testing-the-EPuck2) 🔥
+- [Testing the EPuck2](EPuck2-Testing-the-EPuck2.md) 🔥
 - [Motor](EPuck2-Motor) 🔥
 # 🐈 Git
 - [Introduction to Git](https://github.com/EPFL-MICRO-315/TPs-Student/wiki/Git-Introduction-to-Git) 🔥
