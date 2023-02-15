@@ -73,7 +73,7 @@
           new file:   README.md
   ```
   ```bash
-  $ git commit -m "First commit!"
+  $ git commit -m 'First commit!'
   ```
 - Let's create some more files and make another commit
   ```bash
@@ -82,7 +82,7 @@
   $ echo "//here is a text line" > src/text1.c
   $ echo "//here is another text line" > src/text2.c
   $ git add * #to add a every file and folder modified in the current directory and subdirectories
-  $ git commit -m "Created some files"
+  $ git commit -m 'Created some files'
   ```
 ## 👉 Rollback to a previous version
 - Let's now try to roll back to the latest commit
@@ -127,14 +127,14 @@
   $ git checkout master
   $ echo "int main(char argc, char **argv) {}" >> src/text1.c
   $ git add *
-  $ git commit -m "Marcus added the main function with arguments"
+  $ git commit -m 'Marcus added the main function with arguments'
   ```
 - Let's go back to the my_branch branch and commit some changes by some hypothetical indiviudal named Luisa
   ```bash
   $ git checkout my_branch
   $ echo "int main() {}" >> src/text1.c
   $ git add *
-  $ git commit -m "Luisa added the main function"
+  $ git commit 'Luisa added the main function'
   ```
 ## 👉 Merge the branches
 - It's now time to merge the changes made by Luisa with the changes made by Marcus in the master branch
@@ -216,7 +216,7 @@ git branch <branch-name>: Create a branch from your current location
 - `git branch –all`: See all branches, both the local ones on your machine, and the remote tracked branches
 - `git checkout <branch-name>`: Switches to the specified branch and updates the working directory
 - `git add/rm <file>`: Snapshots the file in preparation for versioning, adding/removing it to the staging area
-- `git commit -m "<descriptive message>"`: Records file snapshots permanently in version history
+- `git commit -m '<descriptive message>'`: Records file snapshots permanently in version history
 - `git fetch`: Updates your current local repository branch with all new commits from the corresponding remote branch on GitHub
 - `git pull`: Updates your current local working branch with all new commits from the corresponding remote branch on GitHub
 `git pull` is a combination of `git fetch` and `git merge`
