@@ -77,7 +77,7 @@
   ```
 - Let's create some more files and make another commit
   ```bash
-  $ mkdir folder
+  $ mkdir src
   $ echo "goodbye world" > README.md # README.md now contains goodbye world
   $ echo "//here is a text line" > src/text1.c
   $ echo "//here is another text line" > src/text2.c
