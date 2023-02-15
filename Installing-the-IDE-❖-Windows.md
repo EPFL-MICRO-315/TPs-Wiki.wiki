@@ -1,7 +1,7 @@
 # 👉 Step 1
 - download the .zip of the setup program [here](https://github.com/EPFL-MICRO-315/Create_VSCode_e-puck2/archive/refs/tags/RefTag.zip)
 - extract the .zip (right click - extract)
-- launch the install script **Create_VSCode_e-puck2-main/Windows/install.bat**
+- launch the install script **Create_VSCode_e-puck2-RefTag/Windows/install.bat**
 - 💡 this window pop-up because the install script is not signed, however there are no risk so you can click on `More info`
 - then `run anyway`
 <p float="left">
