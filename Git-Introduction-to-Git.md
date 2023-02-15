@@ -60,8 +60,10 @@
   ```
 - Now, stagge and commit the changes to the **local repository**
   ```bash
-  $ git add *.md #add all the files and folder modified in the current directory and subdirectories ending with .md
-  $ git status #print the changes to be committed
+  # Add all the files and folder modified in the current directory and subdirectories ending with .md
+  $ git add *.md
+  # Print the changes to be committed
+  $ git status
   ```
   ```bash
   On branch master
@@ -78,10 +80,12 @@
 - Let's create some more files and make another commit
   ```bash
   $ mkdir src
-  $ echo "goodbye world" > README.md # README.md now contains goodbye world
+  # README.md will contains goodbye world
+  $ echo "goodbye world" > README.md
   $ echo "//here is a text line" > src/text1.c
   $ echo "//here is another text line" > src/text2.c
-  $ git add * #to add a every file and folder modified in the current directory and subdirectories
+  # To add every file and folder modified in the current directory and subdirectories
+  $ git add *
   $ git commit -m 'Created some files'
   ```
 ## 👉 Rollback to a previous version
@@ -119,7 +123,8 @@
 ## 👉 Another branch
 - Let's now create a branch
   ```bash  
-  $ git checkout -b my_branch #Creates a new branch called "my_branch" and switches to it
+   # Creates a new branch called "my_branch" and switches to it
+   $ git checkout -b my_branch
   ```
   - You cans see with `ls` and `cat README.md` that this branch has the same content (files and folder) of the previous branch you were in before.
 - Let's go back to the master branch and commit some changes by some hypothetical indiviudal named Marcus
@@ -191,9 +196,11 @@
     </p>
   - on Linux and MacOS, launch any terminal you prefer
 - Add a remote pointing to the newly created github repo to the exist repo GitIntro
+- ⚠ Replace **'username'** with the one you have under GitHub
   ```bash
   git remote add origin https://github.com/username/GitIntro.git
-  git push -u origin --all #Push all branches to the remote origin
+  # Push all branches to the remote origin
+  git push -u origin --all
   ```
 - Verify the content of GitIntro is now on github
   <p float="left">
@@ -204,8 +211,10 @@
   - 💡 `2` Here you can see the content of the selected branch or commit
 - You can now clone your repository wherever you want
   ```bash
-  cd ../ #Go to the WorkplaceEPuck2
-  git clone https://github.com/username/GitIntro.git GitIntroCopy #Clone the repository into GitIntroCopy folder
+  # Go to the WorkplaceEPuck2
+  cd ../
+  # Clone the repository into GitIntroCopy folder
+  git clone https://github.com/<<username>>/GitIntro.git GitIntroCopy
   ```
 
 # Index

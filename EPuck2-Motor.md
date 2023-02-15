@@ -27,9 +27,10 @@
     </p>
 ### 💡 Tips and Tricks
 - The 4-bit value in the [state machine figure ](#figure-2) indicates the values you have to put in the 4 binary signals that control the windings of the stepper motor
-- To make the motors turn, these signals have to change in a cyclical way according to the FSM
+- To make the motors turn, these signals have to change in a cyclical way according to the FSM (Finite state machine)
 - Two timers, one for each motor (timers 6 and timer 7 are recommended) must be used:
   - each timer interrupt makes the motor performing one step
   - the interval of timer interrupt must be set accordingly to the desired speed of each wheel
 - There must be a step counter allowing the robot to move for a given number of steps
 - Do not consider trapezoidal speed profiles but just rectangular (on-off) speed profiless
+- ⚠ On the [state machine figure ](#figure-2) it misses the state **`0000`** where the 2 coils are not supplied at all. This is the state in which the motor must be when it is stopped so as not to consume and especially not to heat; indeed, it should be avoided to remain in the 4 active states for too long
