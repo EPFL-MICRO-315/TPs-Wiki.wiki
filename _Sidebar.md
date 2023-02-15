@@ -25,5 +25,5 @@
 - [PWM](STM32-PWM) 🔥
 
 # 🐸 ChibiOS
-- [Generality about RTOS](ChibiOS-Generality-about-RTOS) 🔥
+- [Generalities about RTOS](ChibiOS-Generalities-about-RTOS) 🔥
 - [Presenting ChibiOS](ChibiOS-Presenting-ChibiOS) 🔥
