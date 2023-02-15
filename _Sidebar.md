@@ -25,5 +25,5 @@
 - [PWM](STM32-PWM) 🔥
 
 # 🐸 ChibiOS
-- [Presenting ChibiOS](ChibiOS-presentation) 🚫🚧
+- [Presenting ChibiOS](ChibiOS-Presenting-ChibiOS) 🚫🚧
 - [Thread]() 🚫
