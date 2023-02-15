@@ -39,6 +39,15 @@
 - 💡 More precisely, the **UART** is tunneled into the USB, the **programmer's MCU STM32F413** then de-encapsulates the packets and sends them to one of the three targets
 - `tunnel protocol`: a tunnel protocol is a communication protocol making use of encapsulation. Put in other words, a tunnel puts the data inside packets and, once arrived at the end of the tunnel, the original message is de-encapsulated from the packets.
 
+### STM32F407 UART commincation - Serial Monitor
+- Looking at the electrical documentation of the e-puck2 shows that the **UART3** is connected to the programmer
+- In order to see what the e-puck2 is writing to the serial port, you need to connect a terminal to the good USB com port of the programmer (there are only two: **GDB server** and **Serial Monitor**)
+- You can then use **Hterm**, **RealTerm** or any capable software to read the data from the e-puck2
+- You must specify
+    - com port
+    - enable the DTR signal (otherwise you won't be receiving anything)
+    - other parameters such as the baudrate, parity, ... are not relevant
+
 ## Port Communication 3 - STM32F407 [Optional]  
 - Through this port, it is possible to communicate directly with the **main MCU STM32F407** using the **USB** protocol via its SDU1 port
 - ⚠ This port will not show up if the STM32F407 is not programmed to do so. That requires the use of a software driver on the microcontroller for the USB port, hence being optional
