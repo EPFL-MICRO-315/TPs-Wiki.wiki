@@ -12,6 +12,7 @@
 - [Presenting the EPuck2](EPuck2-Presenting-the-EPuck2) 🔥
 - [Testing the EPuck2](EPuck2-Testing-the-EPuck2) 🔥
 - [Motor](EPuck2-Motor) 🔥
+- [Camera](EPuck2-Camera) 🔥
 - [Bluetooth](EPuck2-Bluetooth) 🔥
 
 # 🐈 Git
