@@ -12,6 +12,8 @@
 - [Presenting the EPuck2](EPuck2-Presenting-the-EPuck2) 🔥
 - [Testing the EPuck2](EPuck2-Testing-the-EPuck2) 🔥
 - [Motor](EPuck2-Motor) 🔥
+- [Bluetooth](EPuck2-Bluetooth) 🔥
+
 # 🐈 Git
 - [Introduction to Git](Git-Introduction-to-Git) 🔥
 - [Setting up git for TPs](Git-Setting-up-git-for-TPs) 🔥
