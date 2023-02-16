@@ -56,6 +56,11 @@
     - enable the DTR signal (otherwise you won't be receiving anything)
     - other parameters such as the baudrate, parity, ... are not relevant
 
+## Conclusion on communication with the e-puck2
+- The e-puck2 has quite complex interconnections between its components. What interests us here is to understand the 2 different ways you can communicate with the microcontroller such that you are able to use them in your code to transmit data to the computer
+- One way is directly using the **USB** of the microcontroller and the other way uses the **UART3** which then goes through the programmer and the ESP32. The programmer converts it to a USB com port and the ESP32 converts it to a Bluetooth com port
+- Thus you have two distinct ways to communicate with a computer that you can use simultaneously and independently, namely the USB and the UART3
+
 ## Behavior of the different com ports -- ChibiOS specific
 - The USB protocol is much more complex than the Serial one (UART), it implements a complete flow control
 - The Serial could also have a flow control but it would have taken more than two pins for the communication
