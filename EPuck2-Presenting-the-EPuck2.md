@@ -99,7 +99,7 @@
 - Run the task `List Epuck2 ports`
 
 ### Select the port
-- In *VSCode EPuck2*, open the file **.vscode/setting.jon**
+- In *VSCode EPuck2*, open the file **.vscode/settings.json**
 - Modify the **com_port** settings accordingly
     - Windows: `"com_port": "\\\\.\\COMx",`
     - Linux: `"com_port": "/dev/ttyACMx",`
