@@ -53,7 +53,8 @@ Installation folder
 - One must checkout branches to switch between TP1_Exercise, TP1_Solution, ...
   - e.g:
     ```bash
-    git checkout TP1_Solution #Switch to the tp1's solution
+    # Switch to the tp1's solution
+    git checkout TP1_Solution
     ``` 
 - The **Workplace_EPuck2** folder's structure is the following:
 ```
