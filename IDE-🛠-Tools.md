@@ -12,7 +12,7 @@
 | `Make` | Execute makefile |
 
 # 🌲 Installation folder's structure 
-- IDE's tools are installed in the following structure (it is a little bit different for MacOS)
+- IDE's tools are installed in the following structure (`it is a little bit different for MacOS or Linux`)
 ```
 Installation folder
  │
@@ -21,8 +21,8 @@ Installation folder
  │   ├── Utils
  │   │   ├── STM32F407.svd	        : Fichier required by gdb debugger in order to
  │   │   │                                interact with STM32F406's peripheral registers
- │   │   ├── dfu-util.exe		: Programmer in DFU mode
  │   │   ├── e-puck2_main-processor.bin	: Binary of EPuck2 demo program
+ │   │   ├── dfu-util.exe		: Programmer in DFU mode
  │   │   └── zadig-2.3.exe              : Tool installing usb drivers
  │   └── gcc-arm-none-eabi-7-2017-q4-major
  │       ├── ...
