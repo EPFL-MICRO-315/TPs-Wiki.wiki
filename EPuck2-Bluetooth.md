@@ -31,7 +31,7 @@ This wiki page explains how to use the Bluetooth of the e-puck2
 - You will have the choice between 3 com ports (possibly 6 for Windows 10)
 - To know which com port is the UART one, you need to do the following steps : 
 
-## On Windosw 10
+## On Windows 10
 - )n the **Bluetooth \& other devices** window, click on **More Bluetooth options** ([figure 3](#figure-3))
 - Then go on the **COM ports** tab ([figure 4](#figure-4))
 - It will give you a list of Bluetooth com ports
