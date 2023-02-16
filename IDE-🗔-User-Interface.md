@@ -22,8 +22,8 @@ When you open VSCode EPuck2 for the first time, nothing is shown in the file exp
       - launch.json : properties for debug
       - settings.json : the only settings you should modify, used to set the COM port of the EPuck2
       - tasks.json : properties to launch compilation
-  2. e-puck2_main-processor/ : stores ChibiOS library, click 👉 [here](ChibiOS-Presenting-ChibiOS) for more info about ChibiOS
-  3. ST/ : stores the ST HAL library, click 👉 [here](STM32-Presenting-the-STM32) for more info about STM32
+  2. e-puck2_main-processor/ : stores ChibiOS library, click 👉 [here](ChibiOS-Presenting-ChibiOS) for more info about ChibiOS (this is going to be useful from TP3 onwards, and you will have an introduction during the course)
+  3. ST/ : stores the ST HAL library, click 👉 [here](STM32-Presenting-the-STM32) for more info about STM32 (this is useful now !)
 
 ## **2. 🔍 A Search and replace**
 - Just a classical search and replace but with workspace global capabilities
