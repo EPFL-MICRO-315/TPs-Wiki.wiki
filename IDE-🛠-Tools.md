@@ -6,6 +6,8 @@
 | `Cortex-Debug from marus25` | VSCode extension adding support for cortex based MCUs |
 | `Task Runner` | VSCode extension adding launch task's buttons |
 | `Git History from donjayamanne` | VSCode extension adding a lot to the IDE's Git GUI |
+| `Git Graph from mhutchie` | VSCode extension adding graph view and control on Git repositories |
+| `VSCode-PDF from tomoki1207` | VSCode extension adding an integrated reader of pdf files |
 | `Git` | Version control system |
 | `Git credential manager` | Store your git password and email |
 | `ARM Toolchain` | Compile and debug for ARM based MCUs |
@@ -19,7 +21,7 @@ Installation folder
  ├── ...
  ├── EPuck2Tools
  │   ├── Utils
- │   │   ├── STM32F407.svd	        : Fichier required by gdb debugger in order to
+ │   │   ├── STM32F407.svd	        : File required by gdb debugger in order to
  │   │   │                                interact with STM32F406's peripheral registers
  │   │   ├── e-puck2_main-processor.bin	: Binary of EPuck2 demo program
  │   │   ├── dfu-util.exe		: Programmer in DFU mode
