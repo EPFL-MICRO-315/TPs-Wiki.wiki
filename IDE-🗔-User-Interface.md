@@ -15,17 +15,17 @@
 - Let's now do a quick tour of the IDE
 
 ## **1. 📁 File explorer**
-When you open VSCode EPuck2 for the first time, nothing is shown in the file explorer. In order to investigate a bit that tab, you can open the Lib folder that is located in the workspace. If you need help, you can check [here](EPuck2-Testing-the-EPuck2) how to do it.
+When you open VSCode EPuck2 for the first time, nothing is shown in the file explorer. In order to investigate a bit that tab, you can open the Lib folder that is located in the workspace. If you need help, you can check [here](EPuck2-Testing-the-EPuck2#open-the-lib-folder) how to do it.
 - The content of the Lib folder can be divided in 3 parts:
   1. .vscode/ : stores all the workspace's specific settings used by VSCode EPuck2
       - c_cpp_properties.json : set include path and definition required by Intellisense
       - launch.json : properties for debug
-      - settings.json : the only settings you should modify, used to set the COM port of the EPuck2
+      - settings.json : the only settings you should modify, used to set the programmer/debugger COM port of the EPuck2 (GDB-Server)
       - tasks.json : properties to launch compilation
   2. e-puck2_main-processor/ : stores ChibiOS library, click 👉 [here](ChibiOS-Presenting-ChibiOS) for more info about ChibiOS (this is going to be useful from TP3 onwards, and you will have an introduction during the course)
   3. ST/ : stores the ST HAL library, click 👉 [here](STM32-Presenting-the-STM32) for more info about STM32 (this is useful now !)
 
-## **2. 🔍 A Search and replace**
+## **2. 🔍 Search and replace**
 - Just a classical search and replace but with workspace global capabilities
 - For a file wide search and replace functionality, type `Ctrl`+ `F` (`Cmd`+ `F` for MacOS) in an opened file
 - To do this on all workspace, add `Shift` to the previous shortcuts
@@ -41,9 +41,9 @@ When you open VSCode EPuck2 for the first time, nothing is shown in the file exp
 
 
 ## **5. 🔌 Extensions**
-- This tab, as the name suggests is the place where you can manage extensions. In this case, there should be 4 extensions already installed.
+- This tab, as the name suggests is the place where you can manage extensions. In this case, there should be 6 extensions already installed.
 <p float="left">
-    <img src="pictures/interface_vscode_epuck2/extensions.PNG" alt="drawing" width="600"/>
+    <img src="pictures/interface_vscode_epuck2/extensions.PNG" alt="drawing" width="200"/>
 </p>
 
 ### ⚠ Warning
