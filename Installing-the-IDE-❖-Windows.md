@@ -17,14 +17,14 @@
 - type *`y`* and **`enter`** to install git and its tools git-credential-manager
 - 💡 it's highly recommended to type *`y`* if you are not sure whether or not Git Credential Manager is installed
 - click on **`Yes`** to authorize the Git installer to proceed
-- inside the git installer, click on **`next`** and then **`finish`**, make sure that Git Credential Manager is selected
+- inside the git installer, click on **`next`** (many times) in order to use default choices and at the end click on **`finish`**. Make sure that Git Credential Manager is selected
 <p float="left">
     <img src="pictures/windows/git_prompt.PNG" alt="drawing" width="640"/>
     <img src="pictures/windows/gcm.PNG" alt="drawing" width="360"/>
 </p>
 
 # 👉 Step 3
-- the IDE is by default installed under `C:/Users/UserName/AppData/Roaming`, it is however possible type another path if needed
+- the IDE is by default installed under `C:/Users/`***UserName***`/AppData/Roaming`, it is however possible type another path if needed
 <p float="left">
     <img src="pictures/windows/install_path.PNG" alt="drawing" width="600"/>
 </p>
@@ -36,13 +36,16 @@
 <p>
     <img src="pictures/windows/install2.PNG" alt="drawing" width="700"/>
 </p>
+<p>
+    <img src="pictures/windows/install3.PNG" alt="drawing" width="700"/>
+</p>
 
 # 👉 Step 4
-- by default, the workplace folder is located at `C:/Users/UserName/Documents/Workplace_EPuck2`, it is however possible type another path if needed
+- by default, the workplace folder is located at `C:/Users/`***UserName***`/Documents/Workplace_EPuck2`, it is however possible type another path if needed
 - type *`y`* and **`enter`** to have shortcuts on the desktop and start menu
 - if the install script encounters no errors, the output should look something the pictures below
 <p float="left">
-    <img src="pictures/windows/install3.PNG" alt="drawing" width="900"/>
+    <img src="pictures/windows/install4.PNG" alt="drawing" width="700"/>
 </p>
 
 Congratulations ! The IDE VSCode EPuck2 has been successfully installed 🥇
@@ -54,7 +57,7 @@ When you first launch the IDE VSCode EPuck2, the windows firewall will alert you
     <img src="pictures/windows/first_start.PNG" alt="drawing" width="700"/>
 </p>
 
-# ⚠ DFU-Util
+# ⚠ DFU-Util - Will be introduced in detail later then you can skip this section for the moment
 - In the case you have to program the main processor using the DFU mode, you might need to install a driver for the STM32 BOOTLOADER
 - You can see whether or not a driver is installed for the STM32 BOOTLOADER by opening the device manager and searching for **STM32 BOOTLOADER**
 - ⚠ the epuck2 must be connected and booted in the main processor DFU mode

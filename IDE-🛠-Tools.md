@@ -6,23 +6,25 @@
 | `Cortex-Debug from marus25` | VSCode extension adding support for cortex based MCUs |
 | `Task Runner` | VSCode extension adding launch task's buttons |
 | `Git History from donjayamanne` | VSCode extension adding a lot to the IDE's Git GUI |
+| `Git Graph from mhutchie` | VSCode extension adding graph view and control on Git repositories |
+| `VSCode-PDF from tomoki1207` | VSCode extension adding an integrated reader of pdf files |
 | `Git` | Version control system |
 | `Git credential manager` | Store your git password and email |
 | `ARM Toolchain` | Compile and debug for ARM based MCUs |
 | `Make` | Execute makefile |
 
 # 🌲 Installation folder's structure 
-- IDE's tools are installed in the following structure (it is a little bit different for MacOS)
+- IDE's tools are installed in the following structure (`it is a little bit different for Linux and even more for MacOS`)
 ```
 Installation folder
  │
  ├── ...
  ├── EPuck2Tools
  │   ├── Utils
- │   │   ├── STM32F407.svd	        : Fichier required by gdb debugger in order to
+ │   │   ├── STM32F407.svd	        : File required by gdb debugger in order to
  │   │   │                                interact with STM32F406's peripheral registers
- │   │   ├── dfu-util.exe		: Programmer in DFU mode
  │   │   ├── e-puck2_main-processor.bin	: Binary of EPuck2 demo program
+ │   │   ├── dfu-util.exe		: Programmer in DFU mode
  │   │   └── zadig-2.3.exe              : Tool installing usb drivers
  │   └── gcc-arm-none-eabi-7-2017-q4-major
  │       ├── ...
@@ -53,7 +55,8 @@ Installation folder
 - One must checkout branches to switch between TP1_Exercise, TP1_Solution, ...
   - e.g:
     ```bash
-    git checkout TP1_Solution #Switch to the tp1's solution
+    # Switch to the tp1's solution
+    git checkout TP1_Solution
     ``` 
 - The **Workplace_EPuck2** folder's structure is the following:
 ```

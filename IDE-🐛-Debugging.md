@@ -11,7 +11,7 @@
 # 🚀 Launch debugging
 - First you must specify the port to which the gdb-server is connected, click [here](EPuck2-Presenting-the-EPuck2#identify-the-ports) for more info
 - First make sure to be in the `Run and Debug` tab (`1`)
-- Select a launch configuration at `2` among
+- Open the choice box (`2`) and select the corresponding launch configuration at (`3`) among
   - `BMP launch to main`, launch and stop the program at the start of the main function
   - `BMP launch to reset`, launch and stop the program at the very beginning of the program (where the PC=0)
   - `BMP attach`, connect (attach) to an epuck2 already running the program
@@ -19,6 +19,7 @@
       <img src="pictures/interface_vscode_epuck2/2.PNG" alt="drawing" width="800"/>
     </p>
   - ⚠ There are 6 launch configurations on the picture because the opened folder (**Workplace_EPuck2/Lib**) has configurations for testing the **e-puck2_main-processor** and **ST** libraries
+  - And finally launch the selected configuration by pressing the green ▷ (`4`)
 
 # 🌌 Usage of the debugger
 - It is possible to debug in many different ways once the debugger is connected to the EPuck2

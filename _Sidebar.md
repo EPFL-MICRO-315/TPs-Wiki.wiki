@@ -12,6 +12,8 @@
 - [Presenting the EPuck2](EPuck2-Presenting-the-EPuck2) 🔥
 - [Testing the EPuck2](EPuck2-Testing-the-EPuck2) 🔥
 - [Motor](EPuck2-Motor) 🔥
+
+**``⚠ From TP4``**
 - [Camera](EPuck2-Camera) 🔥
 - [Bluetooth](EPuck2-Bluetooth) 🔥
 
@@ -28,5 +30,6 @@
 - [PWM](STM32-PWM) 🔥
 
 # 🐸 ChibiOS
+**``⚠ From TP3``**
 - [Generalities about RTOS](ChibiOS-Generalities-about-RTOS) 🔥
 - [Presenting ChibiOS](ChibiOS-Presenting-ChibiOS) 🔥

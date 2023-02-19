@@ -3,7 +3,7 @@
 </p>
 
 # 💠 EPuck2's components
-- Below is a picture that summarizes the main components of the robot:
+- Below is a picture *(based on https://www.gctronic.com/doc/images/e-puck2-overview.png but modified - VSCode replacing Eclipse)* that summarizes the main components of the robot:
 <p align="left">
     <img src="pictures/presenting-epuck2/overview.png" width="800"/>
 </p>
@@ -18,7 +18,7 @@
 
 - Among those components, 4 are particuliary important:
   - `STM32F407`: main **MCU**
-  - `STM32F413`: **MCU** used as a programmer
+  - `STM32F413`: **MCU** used as a programmer/debugger
   - `ESP32`: **MCU** with Bluetooth and WIFI capabilities
   - `USB hub`: connect the USB ports of STM32F407 and STM32F413 (each 1) to the USB connector
 - In the context of this course, the code you will produce will be intended to run on the main mcu: the `STM32F407`
@@ -32,7 +32,7 @@
 - Through this port, it is possible to program/debug the main mcu STM32F407 using the **SWD** (Serial Wire Debug) protocol
 - The programmer's MCU STM32F413 runs among others the GDB server (the program used to program/debug)
 - It is this GDB server that manage the **SWD** protocol
-- The EPuck2's embedded programmer/debugger is actually derived from the Black Magic Probe, a debugging hardware platform that can be used over a variety of MCU
+- The EPuck2's embedded programmer/debugger is actually derived from [Black Magic Probe](https://black-magic.org/), a debugging hardware platform that can be used over a variety of MCU
 
 ## 🔌 USB Port Communication 2 - Serial Monitor
 - Through this port, it is possible to communicate via **UART** with either:
@@ -99,7 +99,7 @@
 - Run the task `List Epuck2 ports`
 
 ### Select the port
-- In *VSCode EPuck2*, open the file **.vscode/setting.jon**
+- In *VSCode EPuck2*, open the file **.vscode/settings.json**
 - Modify the **com_port** settings accordingly
     - Windows: `"com_port": "\\\\.\\COMx",`
     - Linux: `"com_port": "/dev/ttyACMx",`
