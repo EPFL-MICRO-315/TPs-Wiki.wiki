@@ -6,13 +6,11 @@
 - ⚠ the **lab groups** are the same as for the **mini-projet** groups
 
 # 🏫 GitHub Classroom
-- go to [github classroom - Join Classroom 2023](https://classroom.github.com/a/akLhtKgn) and sign in
-- select among the name list your name, ask for an assistant if you do not find your name 
-- do not pay attention to the created repository, this one will not be used
+- go to [github classroom - TPs 2023](https://classroom.github.com/a/bQXcK75Z) and sign in
+- select among the name list your name, ask for an assistant if you do not find your name
   <p float="left">
     <img src="pictures/git/1.PNG" alt="drawing" width="500"/>
   </p>
-- go to [GitHub classroom - TPs 2023](https://classroom.github.com/a/bQXcK75Z)
 - your team's name is: group-name1-name2
 - create a team if none of your group has already created it in GitHub classroom, otherwise join it
 - click on `Accept this assignment`
