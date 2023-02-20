@@ -136,7 +136,7 @@
   $ git add *
   $ git commit -m 'Marcus added the main function with arguments'
   ```
-- Let's go back to the my_branch branch and commit some changes by some hypothetical indiviudal named Luisa
+- Let's go back to the my_branch branch and commit some changes by some hypothetical individual named Luisa
   ```bash
   $ git checkout my_branch
   $ echo "int main() {}" >> src/text1.c
