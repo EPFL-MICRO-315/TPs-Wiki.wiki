@@ -141,7 +141,7 @@
   $ git checkout my_branch
   $ echo "int main() {}" >> src/text1.c
   $ git add *
-  $ git commit 'Luisa added the main function'
+  $ git commit -m 'Luisa added the main function'
   ```
 ## 👉 Merge the branches
 - It's now time to merge the changes made by Luisa with the changes made by Marcus in the master branch
