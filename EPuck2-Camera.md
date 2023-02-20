@@ -19,7 +19,7 @@
 - This configures the camera such that it stores 2 lines of the image (starting from the 10th line from top) taken from the camera, each line being **IMAGE\_BUFFER\_SIZE** long (which is 640 pixels for this TP)
 - We need to read at least two lines because of how the camera's library is written
 - Thus we ends up with an image of 640x2 pixel, however we only care about one line
-- The camera could take images of 640x480 pixels maximum but because of limited space in ram, this resolution can't be reacged (the library limits the size to a total of 19200 bytes)
+- The camera could take images of 640x480 pixels maximum but because of limited space in ram, this resolution can't be reached (the library limits the size to a total of 19200 bytes)
 - The images are in a **RGB565** format -> each pixel takes 2 bytes
 - Thus we can capture at maximum images of 9600 pixels
 - The DCMI functions are here to configure the driver on the MCU side when **po8030\_advanced\_config()** configures the camera
@@ -53,7 +53,7 @@
 - A lot of image formats exist. Here, we use the **RGB565** format
 - **RGB565** format: uses a 5 bits value for the red, a 6 bits value for the green and a 5 bits value for the blue
 - The total makes 16 bits, so each pixel is coded with a 16 bits information describing the intensity of each color
-- You can see on figure \ref{fig:rgb565} the binary representation of the RGB565 format
+- You can see on [figure 5](#figure-5) the binary representation of the RGB565 format
 
 >### Figure 5
 >- RGB565 binary representation
