@@ -22,6 +22,7 @@
 - [Setting up git for TPs](Git-Setting-up-git-for-TPs) 🔥
 - [Fetching Solutions](Git-Fetching-Solutions) 🔥
 - [Working in groups](Git-Working-in-groups) 🔥
+- [Asking for help](Git-Asking-for-help) 🔥
 
 # ⚡ STM32
 - [Presenting the STM32](STM32-Presenting-the-STM32) 🔥
