@@ -9,7 +9,7 @@ As far as possible, try to group your questions and ask them during the exercise
 
 To open an issue, click on issues under the TPs-Student repository : 
 <p align="center">
-    <img src="pictures/git/issues.png" width="100"/>
+    <img src="pictures/git/issues.png" width="300"/>
 </p>
 and click on the green button "New issue". 
 
