@@ -23,16 +23,16 @@
   - `USB hub`: connect the USB ports of STM32F407 and STM32F413 (each 1) to the USB connector
 - In the context of this course, the code you will produce will be intended to run on the main mcu: the `STM32F407`
 - What is connected to the USB Hub (say a computer) will see at most 3 different communication ports:
-    - 🔌 USB Port Communication 1 - GDB Server
-    - 🔌 USB Port Communication 2 - Serial Monitor
-    - 🔌 USB Port Communication 3 - STM32F407 [Optional]
+    - 🔌 [USB Port Communication 1 - GDB Server](EPuck2-Presenting-the-EPuck2#-usb-port-communication-1---gdb-server)
+    - 🔌 [USB Port Communication 2 - Serial Monitor](EPuck2-Presenting-the-EPuck2#-usb-port-communication-2---serial-monitor)
+    - 🔌 [USB Port Communication 3 - STM32F407 [Optional]](EPuck2-Presenting-the-EPuck2#-usb-port-communication-3---stm32f407-optional)
 - By Bluetooth it is also possible to have access up to 3 COM ports, in this course we will only be interested in UART one
 
 ## 🔌 USB Port Communication 1 - GDB Server
-- Through this port, it is possible to program/debug the main mcu STM32F407 using the **SWD** (Serial Wire Debug) protocol
+- Through this port, it is possible to program/debug the main mcu STM32F407 using the **SWD** ([Serial Wire Debug](https://en.wikipedia.org/wiki/JTAG#Similar_interface_standards)) protocol
 - The programmer's MCU STM32F413 runs among others the GDB server (the program used to program/debug)
 - It is this GDB server that manage the **SWD** protocol
-- The EPuck2's embedded programmer/debugger is actually derived from [Black Magic Probe](https://black-magic.org/), a debugging hardware platform that can be used over a variety of MCU
+- The EPuck2's embedded programmer/debugger is actually derived from BMP ([Black Magic Probe](https://black-magic.org/)), a debugging hardware platform that can be used over a variety of MCU
 
 ## 🔌 USB Port Communication 2 - Serial Monitor
 - Through this port, it is possible to communicate via **UART** with either:
@@ -61,7 +61,7 @@
 - One way is directly using the **USB** of the microcontroller and the other way uses the **UART3** which then goes through the programmer and the ESP32. The programmer converts it to a USB com port and the ESP32 converts it to a Bluetooth com port
 - Thus you have two distinct ways to communicate with a computer that you can use simultaneously and independently, namely the USB and the UART3
 
-## Behavior of the different com ports -- ChibiOS specific - TP3
+## Behavior of the different com ports -- ChibiOS specific - `TP3`
 - The USB protocol is much more complex than the Serial one (UART), it implements a complete flow control
 - The Serial could also have a flow control but it would have taken more than two pins for the communication
 - Thus when trying to communicate with the USB, if the USB cannot send the data (for example when the cable is not connected) **the ChibiOS thread in which the function is called is put into sleep until the sending is possible**
