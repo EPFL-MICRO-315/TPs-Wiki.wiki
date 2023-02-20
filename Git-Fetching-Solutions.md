@@ -20,25 +20,18 @@
   </p>
 
 # Compare your code with the solution
-- In the Source Control tab, click on the history button
+- In the Source Control tab, click on the `View Git Graph` button
   <p float="left">
     <img src="pictures/git/42.PNG" alt="drawing" width="900"/>
   </p>
-- Click on the `more` button at the HEAD of the branch (the latest commit)
-- Click on `Select this commit ...`  
+- Holding `Ctrl` or `Cmd` key, select the 2 branches to be compared
+    - e.g: **TP1_Solution** with **TP1_Exercise**
   <p float="left">
     <img src="pictures/git/5.PNG" alt="drawing" width="900"/>
   </p>
-- Select the branch Exercise (e.g TP1_Exercise)
-  <p float="left">
-    <img src="pictures/git/6.PNG" alt="drawing" width="900"/>
-  </p>
-- Click on the `more` button at the HEAD of the branch (the latest commit)
-- Click on `Compare with ...`
-  <p float="left">
-    <img src="pictures/git/7.PNG" alt="drawing" width="900"/>
-  </p>
-- Now go to the Explorer tab and compare using the `Compare Commits` tools
+- A list of files that are different across the 2 commits have been generated
+- You can now open and see the differences of any of these files
+- Below is what you might see when checking the differences in the **main.c** file
   <p float="left">
     <img src="pictures/git/8.PNG" alt="drawing" width="900"/>
   </p>

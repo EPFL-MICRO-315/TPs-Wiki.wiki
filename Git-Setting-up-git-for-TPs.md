@@ -5,7 +5,7 @@
 - ⚠ you should be in a group of two before going any further in this document!
 - ⚠ the **lab groups** are the same as for the **mini-projet** groups
 
-# 🏫 GitHub Classroom
+# 🏫 GitHub Classroom (This should have been done already : skip to "Steps to do on each computers")
 - go to [github classroom - TPs 2023](https://classroom.github.com/a/bQXcK75Z) and sign in
 - select among the name list your name, ask for an assistant if you do not find your name
   <p float="left">
