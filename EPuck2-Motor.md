@@ -1,4 +1,4 @@
-`⚠ wiki page used in TP2`
+⚠ `wiki page used in TP2`
 
 # Introduction to EPuck2 Motors
 - The e-puck2 robot is equipped with two stepper motors
