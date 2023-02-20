@@ -13,4 +13,5 @@ To open an issue, click on issues under the TPs-Student repository :
 </p>
 and click on the green button "New issue". 
 
+
 Please keep in mind that the main help comes during the exercise sessions on Thursdays. We do not guarantee any help outside of the normal hours, but we will obviously try to be as available as possible.
