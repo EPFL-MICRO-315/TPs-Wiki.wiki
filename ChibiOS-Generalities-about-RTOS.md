@@ -1,4 +1,4 @@
-`⚠ wiki page used in TP3`
+⚠ `wiki page used in TP3`
 
 # RTOS
 - A `Real Time Operating System (RTOS)` is a specialized operating system for real-time applications
