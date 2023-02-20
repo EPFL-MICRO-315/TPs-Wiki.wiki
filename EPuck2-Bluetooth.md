@@ -1,3 +1,5 @@
+`⚠ wiki page used in TP4`
+
 # Introduction
 This wiki page explains how to use the Bluetooth of the e-puck2
 

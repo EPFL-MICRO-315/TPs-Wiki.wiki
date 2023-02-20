@@ -1,3 +1,5 @@
+`⚠ wiki page used in TP4`
+
 # Camera
 - The camera used on the e-puck2 is a `PO8030D` (see datasheet at [http://projects.gctronic.com/E-Puck/docs/Camera/PO8030D.pdf](http://projects.gctronic.com/E-Puck/docs/Camera/PO8030D.pdf))
 - It is a 640x480 color camera which uses the DCMI port of the MCU and its angle of view is about 45 degrees

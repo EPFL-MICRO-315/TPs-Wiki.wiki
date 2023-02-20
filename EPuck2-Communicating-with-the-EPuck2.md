@@ -61,7 +61,7 @@
 - One way is directly using the **USB** of the microcontroller and the other way uses the **UART3** which then goes through the programmer and the ESP32. The programmer converts it to a USB com port and the ESP32 converts it to a Bluetooth com port
 - Thus you have two distinct ways to communicate with a computer that you can use simultaneously and independently, namely the USB and the UART3
 
-## Behavior of the different com ports -- ChibiOS specific
+## Behavior of the different com ports -- ChibiOS specific - TP3
 - The USB protocol is much more complex than the Serial one (UART), it implements a complete flow control
 - The Serial could also have a flow control but it would have taken more than two pins for the communication
 - Thus when trying to communicate with the USB, if the USB cannot send the data (for example when the cable is not connected) **the ChibiOS thread in which the function is called is put into sleep until the sending is possible**
