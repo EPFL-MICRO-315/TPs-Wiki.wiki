@@ -17,6 +17,8 @@
     <p float="left">
         <img src="pictures/git/workflow.svg" alt="drawing" width="800"/>
     </p>
+    
+    - inspired by [https://github.com/pushpankq/Git-Commands-](https://github.com/pushpankq/Git-Commands-)
 - **workplace**: files/folders directly accessible from your computer
 - **stagging area**: temporary place where are added modified files before beeing committed
 - **local repository**: local copy of the repository on your computer
