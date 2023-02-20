@@ -1,4 +1,4 @@
-- This wiki page is used in the TP3
+`⚠ wiki page used in TP3`
 
 # ChibiOS
 - ChibiOS is an open source embedded development environment including `ChibiOS/RT` real-time microkernel and `ChibiOS/HAL` hardware abstraction layer (**HAL**)
