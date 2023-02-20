@@ -5,13 +5,10 @@
 - ⚠ you should be in a group of two before going any further in this document!
 - ⚠ the **lab groups** are the same as for the **mini-projet** groups
 
-# 🏫 GitHub Classroom (This should have been done already : skip to "Steps to do on each computers")
-- go to [github classroom - TPs 2023](https://classroom.github.com/a/bQXcK75Z) and sign in
-- select among the name list your name, ask for an assistant if you do not find your name
-# 🏫 GitHub Classroom
+# 🏫 GitHub Classroom (This should have been done already : skip to [Steps to do on each computers](#-steps-to-do-on-each-computers)")
 - go to [github classroom - Join Classroom 2023](https://classroom.github.com/a/SKlplmz8) and sign in
 - select among the name list your name, ask for an assistant if you do not find your name 
-- do not pay attention to the created repository, this one will not be used
+- do not pay attention to the created repository: it will not be used and you have no access to it anyway
   <p float="left">
     <img src="pictures/git/1.PNG" alt="drawing" width="500"/>
   </p>
@@ -20,7 +17,7 @@
 - your team's name is: group-name1-name2
 - create a team if none of your group has already created it in GitHub classroom, otherwise join it
 - click on `Accept this assignment`
-- a repository under https://github.com/EPFL-MICRO-315/tps-2023-group-name1-name2 should have now be created
+- a repository under `https://github.com/EPFL-MICRO-315/tps-2023-group-name1-name2` should have now be created
 
 # 💻 Steps to do on each computers
 ## Part 1
@@ -30,7 +27,7 @@
       <img src="pictures/git/git_bash.PNG" alt="drawing" width="330"/>
     </p>
   - on Linux and MacOS, launch any terminal you prefer
-- Clone the repository GitHub classroom have created for you (https://github.com/EPFL-MICRO-315/tps-2023-group-name1-name2) in the Workplace
+- Clone the repository GitHub classroom have created for you (`https://github.com/EPFL-MICRO-315/tps-2023-group-name1-name2`) in the Workplace
   ```
   git clone https://github.com/EPFL-MICRO-315/tps-2023-group-name1-name2 TPs
   cd TPs
@@ -102,7 +99,7 @@
           merge = refs/heads/TP1_Exercise
   ```
   - This config file is one of the main git config files,
-  - It is local to your copy of the repository, thus a clone of https://github.com/EPFL-MICRO-315/tps-2023-group-name1-name2 won't contain the content .git/config
+  - It is local to your copy of the repository, thus a clone of `https://github.com/EPFL-MICRO-315/tps-2023-group-name1-name2` won't contain the content .git/config
   - That is why those steps must be performed on every computer to be used
   - This file tells us many things, in this case the branches **main** and **TP1_Exercise**'s are tracking **origin**
   - This means you don't have to specify the remote when performing a `git push main` or `git push TP1_Exercise` 
