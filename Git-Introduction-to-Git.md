@@ -221,7 +221,7 @@
   git clone https://github.com/<<username>>/GitIntro.git GitIntroCopy
   ```
 
-# Index
+# Git - Index
 - `git clone <url>`: Clone (download) a repository that already exists on GitHub, including all of the files, branches, and commits
 - `git status`: Always good to use, this command shows you what branch you're on, what files are in the working or staging directory, and any other important information
 - `git branch`: This shows the existing branches in your local repository
@@ -245,6 +245,14 @@ git branch <branch-name>: Create a branch from your current location
 - `git config –global user.email “<email>”`: set an email that will be associated with each history marker
 - `.gitignore`: a file specifying any file/folder to be ignored when staging modifications
 - `origin`: name given by default to the remote from which the repo was cloned.
+
+# POSIX Shell - Index
+- `mkdir <path>`: creates a new directory under **\<path\>**
+- `echo <string>`: print to the terminal the **\<string\>** text, this output (as any command line command) can be redirected to a file using `>` or `>>`
+    - `echo "hello world" > output`: overwrite the content of **output** file with string **hello world**
+    - `echo "hello world" >> output`: append to the end of **output** file the string **hello world**
+- `cat <path>`: print to the terminal the content of **\<path\>**, can be redirected as well
+- `ls -a`: display the content of the current directory, display also the hidden files/folders
 
 # 💡 Further readings
 - [git - the simple guide](https://rogerdudler.github.io/git-guide/)
