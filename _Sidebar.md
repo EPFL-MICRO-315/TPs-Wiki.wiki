@@ -9,11 +9,12 @@
 - [🐛 Debugging](IDE-%F0%9F%90%9B-Debugging) 🔥
 
 # 🐞 EPuck2
-- [Communicating with the EPuck2](EPuck2-Communicating-with-the-EPuck2) 🔥
+- [Presenting the EPuck2](EPuck2-Presenting-the-EPuck2) 🔥
+- [Communicating with the EPuck2](EPuck2-Communicating-with-the-EPuck2) 🔥 - `TP3`
 - [Testing the EPuck2](EPuck2-Testing-the-EPuck2) 🔥
-- [Motor](EPuck2-Motor) - TP2
-- [Camera](EPuck2-Camera) - TP4
-- [Bluetooth](EPuck2-Bluetooth) - TP4
+- [Motor](EPuck2-Motor) - `TP2`
+- [Camera](EPuck2-Camera) - `TP4`
+- [Bluetooth](EPuck2-Bluetooth) - `TP4`
 
 # 🐈 Git
 - [Introduction to Git](Git-Introduction-to-Git)
@@ -29,5 +30,5 @@
 - [PWM](STM32-PWM) 🔥
 
 # 🐸 ChibiOS
-- [Generalities about RTOS](ChibiOS-Generalities-about-RTOS) - TP3
-- [Presenting ChibiOS](ChibiOS-Presenting-ChibiOS) - TP3
+- [Generalities about RTOS](ChibiOS-Generalities-about-RTOS) - `TP3`
+- [Presenting ChibiOS](ChibiOS-Presenting-ChibiOS) - `TP3`

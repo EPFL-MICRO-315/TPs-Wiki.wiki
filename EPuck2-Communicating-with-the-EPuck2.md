@@ -1,27 +1,14 @@
-<p align="center">
-    <img src="pictures/e-puck2.png" width="500"/>
-</p>
-
-# 💠 EPuck2's components
-- Below is a picture *(based on https://www.gctronic.com/doc/images/e-puck2-overview.png but modified - VSCode replacing Eclipse)* that summarizes the main components of the robot:
-<p align="left">
-    <img src="pictures/presenting-epuck2/overview.png" width="800"/>
-</p>
-
 # 🖧 Communication related components
-- Below is the same picture but the component related to communication are highlighted.
-- The other picture summarizes connection and protocol connecting the communication related components:
+- The EPuck2's Block diagram with communication-related components highlighted
 <p align="left">
     <img src="pictures/presenting-epuck2/overview_communication.jpg" width="500"/>
+</p>
+
+- Structure of connections and protocols involving these communication-related components
+<p align="left">
     <img src="pictures/presenting-epuck2/detail_communication.png" width="500"/>
 </p>
 
-- Among those components, 4 are particuliary important:
-  - `STM32F407`: main **MCU**
-  - `STM32F413`: **MCU** used as a programmer/debugger
-  - `ESP32`: **MCU** with Bluetooth and WIFI capabilities
-  - `USB hub`: connect the USB ports of STM32F407 and STM32F413 (each 1) to the USB connector
-- In the context of this course, the code you will produce will be intended to run on the main mcu: the `STM32F407`
 - What is connected to the USB Hub (say a computer) will see at most 3 different communication ports:
     - 🔌 [USB Port Communication 1 - GDB Server](#-usb-port-communication-1---gdb-server)
     - 🔌 [USB Port Communication 2 - Serial Monitor](#-usb-port-communication-2---serial-monitor)
