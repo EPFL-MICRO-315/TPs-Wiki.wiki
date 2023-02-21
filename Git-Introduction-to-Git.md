@@ -45,8 +45,8 @@
   - on Linux and MacOS, launch any terminal you prefer
 - Let's start by creating a directory called GitIntro into the Workplace_EPuck2, then cd in it
   ```bash
-  $ mkdir GitIntro1
-  $ cd GitIntro1
+  $ mkdir GitIntro
+  $ cd GitIntro
   ```
 - Initiate a git repository by executing
   ```bash
