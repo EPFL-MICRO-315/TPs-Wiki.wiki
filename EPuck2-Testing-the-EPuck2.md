@@ -38,8 +38,8 @@
 - and press on the right blue arrow continue `|▶` or press `F5` to run the program
 
 - go back to explorer tab and run the task `Run EPuckMonitor`
-- connect to the com port corresponding to **`STM32F407`**. Check [here](EPuck2-Presenting-the-EPuck2#identify-the-ports)
-  
+- connect to the right COM port corresponding to **`STM32F407`**
+    - for more info, check this page [identify the ports](EPuck2-Communicating-with-the-EPuck2#identify-the-ports)
   <p align="left">
     <img src="pictures/testing-epuck2/9.PNG" width="800"/>
     <img src="pictures/testing-epuck2/8.PNG" width="800"/>
