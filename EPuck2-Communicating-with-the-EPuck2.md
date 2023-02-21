@@ -23,9 +23,9 @@
   - `USB hub`: connect the USB ports of STM32F407 and STM32F413 (each 1) to the USB connector
 - In the context of this course, the code you will produce will be intended to run on the main mcu: the `STM32F407`
 - What is connected to the USB Hub (say a computer) will see at most 3 different communication ports:
-    - 🔌 [USB Port Communication 1 - GDB Server](EPuck2-Presenting-the-EPuck2#-usb-port-communication-1---gdb-server)
-    - 🔌 [USB Port Communication 2 - Serial Monitor](EPuck2-Presenting-the-EPuck2#-usb-port-communication-2---serial-monitor)
-    - 🔌 [USB Port Communication 3 - STM32F407 [Optional]](EPuck2-Presenting-the-EPuck2#-usb-port-communication-3---stm32f407-optional)
+    - 🔌 [USB Port Communication 1 - GDB Server](#-usb-port-communication-1---gdb-server)
+    - 🔌 [USB Port Communication 2 - Serial Monitor](#-usb-port-communication-2---serial-monitor)
+    - 🔌 [USB Port Communication 3 - STM32F407 [Optional]](#-usb-port-communication-3---stm32f407-optional)
 - By Bluetooth it is also possible to have access up to 3 COM ports, in this course we will only be interested in UART one
 
 ## 🔌 USB Port Communication 1 - GDB Server
