@@ -1,3 +1,5 @@
+`⚠ wiki page used in TP1`
+
 # Introduction
 - This part explains how to set up the GitHub repository that you will BOTH be using during the labs
 - It is very important to use the git tool, it's highly recommended to read first [Introduction to Git](Git-Introduction-to-Git)

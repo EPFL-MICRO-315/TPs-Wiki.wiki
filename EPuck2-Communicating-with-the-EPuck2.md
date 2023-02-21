@@ -1,3 +1,5 @@
+`⚠ wiki page used in TP1 and TP3`
+
 # 🖧 Communication related components
 - The EPuck2's Block diagram with communication-related components highlighted
 <p align="left">

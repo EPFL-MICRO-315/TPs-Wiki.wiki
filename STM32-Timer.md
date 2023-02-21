@@ -1,3 +1,5 @@
+`⚠ wiki page used in TP1`
+
 # Timer configuration
 - This section will cover the set up of a timer interruption (**TIM7** will be used as an example)
 - A typical timer setup requires a start function to initialize the timer

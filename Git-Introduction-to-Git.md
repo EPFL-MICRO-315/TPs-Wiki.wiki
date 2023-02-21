@@ -1,3 +1,5 @@
+`⚠ wiki page used in TP1`
+
 # 🐈 Introduction
 - Git is a worldwide professional tool used to version control project, such tools are essential when working in group
 - this wiki pages intends to quickly introduce to the basics of git

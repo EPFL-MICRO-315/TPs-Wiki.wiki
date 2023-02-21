@@ -1,3 +1,5 @@
+`⚠ wiki page used in TP1`
+
 # GPIO configuration
 - In this example we configure pin 11 of port GPIOD, which is connected to LED7
 - To be able to use the GPIOD peripheral we need to enable its clock

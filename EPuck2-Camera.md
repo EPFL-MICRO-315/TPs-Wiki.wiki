@@ -1,4 +1,4 @@
-⚠ `wiki page used in TP4`
+`⚠ wiki page used in TP4`
 
 # Camera
 - The camera used on the e-puck2 is a `PO8030D` (see datasheet at [http://projects.gctronic.com/E-Puck/docs/Camera/PO8030D.pdf](http://projects.gctronic.com/E-Puck/docs/Camera/PO8030D.pdf))
