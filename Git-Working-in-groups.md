@@ -24,8 +24,8 @@ In a purely hypothetical context, suppose that:
 - student2's push trial will not succeed because of conflicts, in fact the file main.c have 2 conflicting histories
 
 ### 🔨 Resolution Idea
-- 💡 there are mutiple ways of solving thid conflict, for the sake of simplicity no fancy operations like rebase will be used, instrad we propose you a method using 2 operations: `fetch` and `merge`
-- the conflict resolution will be naturaly resolved from student2's computer
+- 💡 there are mutiple ways of solving this conflict, for the sake of simplicity no fancy operations like rebase will be used, instead we propose you a method using 2 operations: `fetch` and `merge`
+- the conflict resolution will be naturally resolved from student2's computer
 - fetch the student1's modification
   <p float="left">
       <img src="pictures/git/fetch-all.png" alt="drawing" width="400"/>
