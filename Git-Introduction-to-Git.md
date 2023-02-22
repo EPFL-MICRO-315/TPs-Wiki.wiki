@@ -59,8 +59,9 @@
   ```
 ## 👉 Your first commits
 - Let's create some files
-  ```
-  $ echo "hello world" > README.md #Creates a file named README.md with hello world written in it
+  ```bash
+  # Creates a file named README.md with hello world written in it
+  $ echo "hello world" > README.md 
   ```
 - Now, stagge and commit the changes to the **local repository**
   ```bash
@@ -79,6 +80,9 @@
           new file:   README.md
   ```
   ```bash
+  # Use right commit message form
+  # 'CommitMessage' instead "CommitMessage"
+  # This will avoid interpretation's problems by git!!
   $ git commit -m 'First commit!'
   ```
 - Let's create some more files and make another commit
@@ -94,35 +98,35 @@
   ```
 ## 👉 Rollback to a previous version
 - Let's now try to roll back to the latest commit
-  - First list the previous commits made in the current branch
-    ```bash
-    $ git log
-    ```
-    ```bash
-    commit 120ef6ab6c8aece6715c2103f35851471d02e26a (HEAD -> master)
-    Author: Marcus <marcus@epfl.ch>
-    Date:   Mon Sep 12 13:07:57 2022 +0200
+- First list the previous commits made in the current branch
+  ```bash
+  $ git log
+  ```
+  ```bash
+  commit 70680315a3116628e3c1ee48cd17682b1f8fb6c7 (HEAD -> master)
+  Author: Marcus <marcus@epfl.ch>
+  Date:   Mon Sep 12 13:07:57 2022 +0200
 
-        Created some files
+      Created some files
 
-    commit a46961f63b6db1ea19acaec283e7b850ff8941ee # the commit we want to roll back to
-    Author: Marcus <marcus@epfl.ch>
-    Date:   Mon Sep 12 13:03:05 2022 +0200
+  commit 0fb0af36998d734e94cc432a404ad72e09c639e6 # the commit we want to roll back to
+  Author: Marcus <marcus@epfl.ch>
+  Date:   Mon Sep 12 13:03:05 2022 +0200
 
-        First commit!
-    ```
-  - the long string after **commit** is the commit's unique ID, in this case a46961f63b6db1ea19acaec283e7b850ff8941ee (yours will be different)
-  - Roll back to the first commit
-    ```bash
-    $ git checkout a46961f63b6db1ea19acaec283e7b850ff8941ee
-    $ ls -a
-    $ cat README.md
-    ```
+      First commit!
+  ```
+  - the long string after **commit** is the commit's unique ID, in this case 0fb0af36998d734e94cc432a404ad72e09c639e6 (yours will be different)
+- Roll back to the first commit
+  ```bash
+  $ git checkout 0fb0af36998d734e94cc432a404ad72e09c639e6
+  $ ls -a
+  $ cat README.md
+  ```
   - You can see that the repo has now the same content it had when we did our first commit
-  - Go back to the latest commit (the tip of the branch)
-    ```
-    $ git checkout master
-    ```
+- Go back to the latest commit (the tip of the branch)
+  ```
+  $ git checkout master
+  ```
   - Verify with `ls` and `cat README.md`
 ## 👉 Another branch
 - Let's now create a branch
@@ -134,7 +138,7 @@
 - Let's go back to the master branch and commit some changes by some hypothetical indiviudal named Marcus
   ```bash
   $ git checkout master
-  $ echo "int main(char argc, char **argv) {}" >> src/text1.c
+  $ echo "void main(char argc, char **argv) {}" >> src/text1.c
   $ git add *
   $ git commit -m 'Marcus added the main function with arguments'
   ```
@@ -147,6 +151,8 @@
   ```
 ## 👉 Merge the branches
 - It's now time to merge the changes made by Luisa with the changes made by Marcus in the master branch
+
+    `⚠ That's IMPORTANT to be on the branch (checkout) where the merge must by applied BEFORE to merge!!`
   ```bash
   git checkout master
   git merge my_branch
@@ -156,27 +162,44 @@
   CONFLICT (content): Merge conflict in src/text1.c
   Automatic merge failed; fix conflicts and then commit the result.
   ```
-  - It's perfectly normal to have conflicts at this point, since Marcus and Luisa have modified the same file
-  - To solve this conflict, we will be using VSCode
-  - Open the file text1.c with VSCode
+  - It's perfectly normal to have conflicts at this point, since Marcus and Luisa (2 hypothetical individuals) have modified the same file
+- To solve this conflict, we will be using VSCode, giving us a real better view.
+- Launch VSCode_EPuck2, open the folder ***GitIntro*** and select the file ***text1.c***.
+
     <p float="left">
       <img src="pictures/git/git_merge1.PNG" alt="drawing" width="700"/>
     </p>
-  - Click on `Open in Merge Editor`
+
+  - As you can see:
+    - Markup `1` indicates that there is change in the folder src
+    - Markup `2` indicates that there is 1 "problem"
+    - Markup `3` confirms that there is 1 conflict
+- Click on `Resolve in Merge Editor`
+
     <p float="left">
       <img src="pictures/git/git_merge2.PNG" alt="drawing" width="700"/>
     </p>
-  - Check the box in `1` to add changes made by Luisa, and the box in `2` to add changes made by Marcus
-  - In the area `3`, you can add further modifications
-  - Click on `Accept Merge`
+
+  - As you can see:
+    - Markup `A` indicates that tab for the file `text1.c` is now in mode `Merging`, giving 3 "sub-tabs"
+    - Sub-tab `1` containing the incoming branch `my_branch` to merge
+    - Sub-tab `2` contanining the branch `master` where the merge must be applied
+    -Sub-tab `3` displaying the result of the merge, at this time everything except the conflict parts.
+- In our example the right code should be a mix between both: The type of main function should be `int` but the function should have arguments.
+- Then you can click on `Accept combination` above the conflictual code in sub-tab `1` or `2`
+- In the sub-tab `3`, you can see the actual result and you can add further modifications in order to obtain the right final code as below:
+
+    <p float="left">
+      <img src="pictures/git/git_merge2b.PNG" alt="drawing" width="700"/>
+    </p>
+- Click on `Complete Merge`
     <p float="left">
       <img src="pictures/git/git_merge3.PNG" alt="drawing" width="700"/>
     </p>
   - Click on `Commit`
-- The merge is now complete, let's see the repository history
+- The merge is now complete, let's see the result in repository graph
     <p float="left">
-      <img src="pictures/git/git_history1.PNG" alt="drawing" width="300"/>
-      <img src="pictures/git/git_history2.PNG" alt="drawing" width="440"/>
+      <img src="pictures/git/git_graph.PNG" alt="drawing" width="700"/>
     </p>
 
 # 🌍 Create a git repository on Github
