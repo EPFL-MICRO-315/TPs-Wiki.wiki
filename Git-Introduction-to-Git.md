@@ -182,21 +182,21 @@
 
   - As you can see:
     - Markup `A` indicates that tab for the file `text1.c` is now in mode `Merging`, giving 3 "sub-tabs"
-    - Sub-tab `1` containing the incoming branch `my_branch` to merge
-    - Sub-tab `2` contanining the branch `master` where the merge must be applied
-    -Sub-tab `3` displaying the result of the merge, at this time everything except the conflict parts.
+    - Sub-tab `1` containing the incoming branch to merge: `my_branch` 
+    - Sub-tab `2` contanining the branch where the merge must be applied: `master` 
+    - Sub-tab `3` displaying the result of the merge, at this time everything except the conflict parts.
 - In our example the right code should be a mix between both: The type of main function should be `int` but the function should have arguments.
-- Then you can click on `Accept combination` above the conflictual code in sub-tab `1` or `2`
+- Then you can click on `Accept Combination` above the conflictual code in sub-tab `1` or `2`
 - In the sub-tab `3`, you can see the actual result and you can add further modifications in order to obtain the right final code as below:
 
     <p float="left">
       <img src="pictures/git/git_merge2b.PNG" alt="drawing" width="700"/>
     </p>
-- Click on `Complete Merge`
+- Click on `Complete Merge` when the result of the merge is satisfactory 
     <p float="left">
       <img src="pictures/git/git_merge3.PNG" alt="drawing" width="700"/>
     </p>
-  - Click on `Commit`
+  - The result of the merge being a commit, it is possible to change its default message, then click on `Commit`
 - The merge is now complete, let's see the result in repository graph
     <p float="left">
       <img src="pictures/git/git_graph.PNG" alt="drawing" width="700"/>
