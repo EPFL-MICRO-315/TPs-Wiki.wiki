@@ -152,7 +152,7 @@
 ## 👉 Merge the branches
 - It's now time to merge the changes made by Luisa with the changes made by Marcus in the master branch
 
-    `⚠ That's IMPORTANT to be on the branch (checkout) where the merge must by applied BEFORE to merge!!`
+    ⚠ ***That's IMPORTANT to be on the branch (checkout) where the merge must by applied BEFORE to merge!!***
   ```bash
   git checkout master
   git merge my_branch
