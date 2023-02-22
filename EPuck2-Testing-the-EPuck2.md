@@ -6,7 +6,7 @@
   <img src="pictures/testing-epuck2/2.PNG" width="800"/>
 </p>
 
-At that point, you should make sure that the serial port for debugging is correctly set. Follow the instructions [here](EPuck2-Communicating-with-the-EPuck2#identify-the-ports)
+At that point, you should make sure that the serial port for debugging is correctly set. Follow the instructions of the page [Identify the ports](EPuck2-Communicating-with-the-EPuck2#identify-the-ports)
 
 # Demo program 1
 - open in VSCode EPuck2 the folder under Workplace_EPuck2/Lib
