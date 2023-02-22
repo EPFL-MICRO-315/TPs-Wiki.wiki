@@ -56,7 +56,7 @@
 - In the repository, there is a link to get started with TP1 !
 
 # 💻 Steps to do on each computers
-## Part 1
+## Part 1 - Clone your group repository
 - Launch a terminal in the `Workplace_EPuck2` directory
   - on Windows, launch git bash (and not cmd or PowerShell) with right click in the right directory
     <p float="left">
@@ -64,12 +64,12 @@
     </p>
   - on Linux and MacOS, launch any terminal you prefer
 - Clone the repository GitHub classroom have created for you (`https://github.com/EPFL-MICRO-315/tps-2023-group-name1-name2`) in the Workplace
-  ```
+  ```bash
   git clone https://github.com/EPFL-MICRO-315/tps-2023-group-name1-name2 TPs
   cd TPs
   ```
 - Let's check the already existing remote
-  ```
+  ```bash
   $ git remote -v
   origin        https://github.com/EPFL-MICRO-315/tps-2023-group-name1-name2 (fetch)
   origin        https://github.com/EPFL-MICRO-315/tps-2023-group-name1-name2 (push)
@@ -78,13 +78,13 @@
   - in this case, the remote named **origin** will be used by default when doing push/pull
   - 💡 A **remote** is a version of repository stored elsewhere, usually on a server 
 
-## Part 2
+## Part 2 - Link to the **Reference** repository
 - Specify another remote repository named reference, this new remote is where you will fetch the Solutions and Exercises of the TPs
-  ```
+  ```bash
   $ git remote add reference https://github.com/EPFL-MICRO-315/TPs-Student
   ```
 - Verify the new remotes
-  ```
+  ```bash
   $ git remote -v
   origin        https://github.com/EPFL-MICRO-315/tps-2023-group-name1-name2 (fetch)
   origin        https://github.com/EPFL-MICRO-315/tps-2023-group-name1-name2 (push)
@@ -92,13 +92,13 @@
   reference     https://github.com/EPFL-MICRO-315/TPs-Student (push)
   ```
 - Checkout to TP1_Exercise branch
-  ```
+  ```bash
   $ git checkout TP1_Exercise
   Switched to a new branch 'TP1_Exercise'
   branch 'TP1_Exercise' set up to track 'upstream/TP1_Exercise'.
   ````
 - and push the changes to your repo
-  ```
+  ```bash
   $ git push -u origin
   Enumerating objects: 38, done.
   Counting objects: 100% (38/38), done.
@@ -116,7 +116,7 @@
   branch 'TP1_Exercise' set up to track 'origin/TP1_Exercise'. <----- The branch now tracks origin as specified by git push -u origin !!
   ```
 - As a final check, verify the content of the file .git/config
-  ```
+  ```bash
   [core]
           repositoryformatversion = 0
           filemode = false
