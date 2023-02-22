@@ -145,4 +145,4 @@
 
 # 💡 Further readings
 - Congratulations, you have successfully set up your TPs' environment
-- You can now go back to [TP1 - Part 5](https://github.com/EPFL-MICRO-315/TPs-Student/tree/TP1_Exercise#part-5---stm32f4-microcontroller-and-gpio-configuration)
+- You can now go back to [TP1 - Part 5](https://github.com/EPFL-MICRO-315/TPs-Student/tree/TP1_Exercise#part-5---tutorial-for-programming-the-epuck2-robot)
