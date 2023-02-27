@@ -280,5 +280,5 @@ git branch <branch-name>: Create a branch from your current location
 # 💡 Further readings
 - [git - the simple guide](https://rogerdudler.github.io/git-guide/)
 - [git - guides](https://github.com/git-guides)
-- [git - git in VSCode](https://code.visualstudio.com/docs/ sourcecontrol/overview) ***`New`***
+- [git - git in VSCode](https://code.visualstudio.com/docs/sourcecontrol/overview)  ***`New`***
 
