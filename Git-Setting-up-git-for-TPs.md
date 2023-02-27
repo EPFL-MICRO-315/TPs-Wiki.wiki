@@ -63,7 +63,8 @@
       <img src="pictures/git/git_bash.PNG" alt="drawing" width="330"/>
     </p>
   - on Linux and MacOS, launch any terminal you prefer
-- Clone the repository GitHub classroom have created for you (`https://github.com/EPFL-MICRO-315/tps-2023-group-name1-name2`) in the Workplace
+- Clone the repository GitHub classroom have created for you in your Workplace
+ - ⚠ Replace `https://github.com/EPFL-MICRO-315/tps-2023-group-name1-name2` with your group repository name
   ```bash
   git clone https://github.com/EPFL-MICRO-315/tps-2023-group-name1-name2 TPs
   cd TPs
@@ -95,7 +96,7 @@
   ```bash
   $ git checkout TP1_Exercise
   Switched to a new branch 'TP1_Exercise'
-  branch 'TP1_Exercise' set up to track 'upstream/TP1_Exercise'.
+  branch 'TP1_Exercise' set up to track 'reference/TP1_Exercise'.
   ````
 - and push the changes to your repo
   ```bash
@@ -115,32 +116,49 @@
    * [new branch]      TP1_Exercise -> TP1_Exercise
   branch 'TP1_Exercise' set up to track 'origin/TP1_Exercise'. <----- The branch now tracks origin as specified by git push -u origin !!
   ```
-- As a final check, verify the content of the file .git/config
+- As a final check, you can verify that:
+
+  1) The list of branches
+
   ```bash
-  [core]
-          repositoryformatversion = 0
-          filemode = false
-          bare = false
-          logallrefupdates = true
-          symlinks = false
-          ignorecase = true
-  [remote "reference"]
-          url = https://github.com/EPFL-MICRO-315/TPs-Student
-          fetch = +refs/heads/*:refs/remotes/upstream/*
-  [branch "main"]
-          remote = origin
-          merge = refs/heads/main
-  [remote "origin"]
-          url = https://github.com/EPFL-MICRO-315/tps-2023-group-name1-name2
-          fetch = +refs/heads/*:refs/remotes/origin/*
-  [branch "TP1_Exercise"]
-          remote = origin
-          merge = refs/heads/TP1_Exercise
+    $ git branch --all
+    * TP1_Exercise
+      main
+      remotes/origin/HEAD -> origin/main
+      remotes/origin/TP1_Exercise
+      remotes/origin/main
+      remotes/reference/TP1_Exercise
+      remotes/reference/main
   ```
+  - allows to see that :
+  > -  There are well 2 branches (`main` and `TP1_Exercise`), `locally` and on the 2 remotes (`origin` and `reference`)
+  > - The actual branch, indicated by the `*` before, is well `TP1_Exercise`
+
+  2) The content of the git config of your project (except the core part):
+
+  ```bash
+  $ cat .git/
+    [core]
+            .
+            .
+            .
+    [remote "reference"]
+            url = https://github.com/EPFL-MICRO-315/TPs-Student
+            fetch = +refs/heads/*:refs/remotes/reference/*
+    [branch "main"]
+            remote = origin
+            merge = refs/heads/main
+    [remote "origin"]
+            url = https://github.com/EPFL-MICRO-315/tps-2023-group-name1-name2
+            fetch = +refs/heads/*:refs/remotes/origin/*
+    [branch "TP1_Exercise"]
+            remote = origin
+            merge = refs/heads/TP1_Exercise
+  ```
+  - tell you that the local branches `main` and `TP_Exercise` are well tracking `origin` remote "by default" and not the reference one. To do anything with `reference` (push/fetch/...) it will have to be specified 
   - This config file is one of the main git config files,
   - It is local to your copy of the repository, thus a clone of `https://github.com/EPFL-MICRO-315/tps-2023-group-name1-name2` won't contain the content .git/config
   - ⚠ That is why those steps must be performed on every computer to be used
-  - This file tells us many things, in this case the branches **main** and **TP1_Exercise**'s are tracking **origin**
   - This means you don't have to specify the remote when performing a `git push main` or `git push TP1_Exercise` 
 
 # 💡 Further readings
