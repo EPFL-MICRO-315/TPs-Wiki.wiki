@@ -8,7 +8,7 @@ The EPuck2 robot is not just a robot with many actuators and sensors; it also in
 
 To get a better detailled idea, see:
 - [EPuck2's block diagram](#-epuck2s-block-diagram)
-- [EPuck2's main features](#-epuc2s-main-features)
+- [EPuck2's main features](#-epuck2s-main-features)
 - [EPuck2's electronic diagram](datasheets/e-puck2_F4-SCH-BOM-IMP.pdf)
 
 # 💠 EPuck2's Block diagram
