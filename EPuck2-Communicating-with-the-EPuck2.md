@@ -15,7 +15,7 @@
     - 🔌 [USB Port Communication 1 - GDB Server](#-usb-port-communication-1---gdb-server)
     - 🔌 [USB Port Communication 2 - Serial Monitor](#-usb-port-communication-2---serial-monitor)
     - 🔌 [USB Port Communication 3 - STM32F407 [Optional]](#-usb-port-communication-3---stm32f407-optional)
-- By Bluetooth it is also possible to have access up to 3 COM ports, in this course we will only be interested in UART one
+- By Bluetooth it is also possible to have access up to 3 COM ports, in this course we will only be interested by UART one in `TP4`
 
 ## 🔌 USB Port Communication 1 - GDB Server
 - Through this port, it is possible to program/debug the main mcu STM32F407 using the **SWD** ([Serial Wire Debug](https://en.wikipedia.org/wiki/JTAG#Similar_interface_standards)) protocol
@@ -25,21 +25,21 @@
 
 ## 🔌 USB Port Communication 2 - Serial Monitor
 - Through this port, it is possible to communicate via **UART** with either:
-    - the **main MCU STM32F407**: the target used in the context of this course via its SD3 port
+    - the **main MCU STM32F407**: the target used in the context of this course via its SD3 (3rd serial data) port
     - the **ESP32**
     - the **CAN bus**
 - By default, the serial is linked to the main **MCU** `STM32F407`. A special gdb command is required to choose another target
 - 💡 More precisely, the **UART** is tunneled into the USB, the **programmer's MCU STM32F413** then de-encapsulates the packets and sends them to one of the three targets
-- `tunnel protocol`: a tunnel protocol is a communication protocol making use of encapsulation. Put in other words, a tunnel puts the data inside packets and, once arrived at the end of the tunnel, the original message is de-encapsulated from the packets.
+- A [`tunneling protocol`](https://en.wikipedia.org/wiki/Tunneling_protocol) is a communication protocol making use of encapsulation. Put in other words, a tunnel puts the data inside packets and, once arrived at the end of the tunnel, the original message is de-encapsulated from the packets.
 
 ## 🔌 USB Port Communication 3 - STM32F407 [Optional]
-- Through this port, it is possible to communicate directly with the **main MCU STM32F407** using the **USB** protocol via its SDU1 port
+- Through this port, it is possible to communicate directly with the **main MCU STM32F407** using the **USB** protocol via its SDU1 (1st Serial USB Driver) port
 - ⚠ This port will not show up if the STM32F407 is not programmed to do so. That requires the use of a software driver on the microcontroller for the USB port, hence being optional
 
 ### STM32F407 UART communication - Serial Monitor
 - Looking at the electrical documentation of the e-puck2 shows that the **UART3** is connected to the programmer and ESP32 (Bluetooth)
-- In order to see what the e-puck2 is writing to the serial port, you need to connect a terminal to the good USB / Bluetooth COM port of the programmer (there are only two: **GDB server** and **Serial Monitor**)
-- You can then use **Hterm**, **RealTerm** or any capable software to read the data from the e-puck2
+- In order to see what the e-puck2 is writing to the serial port, you need to connect a terminal to the good USB / Bluetooth COM port of the programmer (**Serial Monitor** but  NOT **GDB server**)
+- You can then use [**Hterm**](https://www.der-hammer.info/pages/terminal.html), [**RealTerm**](https://realterm.sourceforge.io/), [***CoolTerm***](http://freeware.the-meiers.org/), ***SerialTools*** (on Apple Store) or any capable software to read the data from the e-puck2
 - You must specify
     - com port
     - enable the DTR signal (otherwise you won't be receiving anything)
@@ -47,11 +47,11 @@
 
 ## Conclusion on communication with the e-puck2
 - The e-puck2 has quite complex interconnections between its components. What interests us here is to understand the 2 different ways you can communicate with the microcontroller such that you are able to use them in your code to transmit data to the computer
-- One way is directly using the **USB** of the microcontroller and the other way uses the **UART3** which then goes through the programmer and the ESP32. The programmer converts it to a USB com port and the ESP32 converts it to a Bluetooth com port
-- Thus you have two distinct ways to communicate with a computer that you can use simultaneously and independently, namely the USB and the UART3
+- One way is directly using the **USB** of the microcontroller (SDU1) and the other way uses the **UART** (SD3) which then goes through the programmer and/or the ESP32. The programmer converts it to a USB com port and the ESP32 converts it to a Bluetooth com port
+- Thus you have two distinct ways to communicate with a computer that you can use simultaneously and independently, namely the USB (SDU1) and the UART (SD3)
 
 ## Behavior of the different com ports -- ChibiOS specific - `TP3`
-- The USB protocol is much more complex than the Serial one (UART), it implements a complete flow control
+- The USB protocol (SDU1) is much more complex than the Serial one (UART or SD3), it implements a complete flow control
 - The Serial could also have a flow control but it would have taken more than two pins for the communication
 - Thus when trying to communicate with the USB, if the USB cannot send the data (for example when the cable is not connected) **the ChibiOS thread in which the function is called is put into sleep until the sending is possible**
 - This behavior doesn't apply to the UART because it simply sends the data, without taking care if someone on the other side is listening or not
