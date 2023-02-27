@@ -17,7 +17,7 @@
 - The different buses are transparently mapped into the memory address space
 - For example FLASH starts at 0x08000000, SRAM memory starts at 0x20000000 and peripheral buses AHBx and APBx start at 0x4000000
 - At the address 0x00000000 is the interrupt vector table which is mapped either to SRAM or FLASH depending on the boot configuration
-- `REMOVE?`After reset, the peripheral clocks are disabled. First, we have to configure the clock and then enable the clock corresponding to the peripheral we would like to configure
+- After reset, the peripheral clocks are disabled. First, we have to configure the clock and then enable the clock corresponding to the peripheral we would like to configure
 
 # Bitwise operations
 - Reminder on bit manipulation in C
