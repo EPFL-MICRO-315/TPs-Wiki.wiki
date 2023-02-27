@@ -137,7 +137,7 @@
   2) The content of the git config of your project (except the core part):
 
   ```bash
-  $ cat .git/
+  $ cat .git/config
     [core]
             .
             .
