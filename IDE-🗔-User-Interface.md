@@ -52,3 +52,6 @@ When you open VSCode EPuck2 for the first time, nothing is shown in the file exp
 <p float="left">
     <img src="pictures/interface_vscode_epuck2/extension_version.PNG" alt="drawing" width="900"/>
 </p>
+
+# 💡 Further readings
+- [VSCode documentation](https://code.visualstudio.com/docs) ***`New`***
