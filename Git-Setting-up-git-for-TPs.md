@@ -98,7 +98,7 @@
   Switched to a new branch 'TP1_Exercise'
   branch 'TP1_Exercise' set up to track 'reference/TP1_Exercise'.
   ````
-- and push the changes to your repo
+- and push the changes (new `TP1_Exercise` branch, tracking `reference` repo for the moment) to your repo (`origin`), specifying that the changes must track `origin` now (`-u`)
   ```bash
   $ git push -u origin
   Enumerating objects: 38, done.
