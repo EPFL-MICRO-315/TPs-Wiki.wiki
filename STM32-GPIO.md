@@ -59,7 +59,7 @@
   RCC->AHB1ENR |= RCC_AHB1ENR_GPIODEN;
   ```
 
-## GPIO Peripheral
+# GPIO Peripheral
 - A General-purpose I/O (GPIO) port has up to 16 I/O pins which can be configured individually
 - The figure below shows the basic GPIO structure for one port bit
 - Study the schema to get an understanding of the peripheral functions
@@ -71,8 +71,14 @@
   - **OTYPER**: Output type (push-pull or open-drain)
   - **PUPDR**: pull type (pull-up, pull-down or floating)
   - **OSPEEDR**: output speed (4 levels)
-- ⚠⚠ WARNING 1: If you configure the wrong GPIO as output you can damage the robot! So double check before running your code that the configurations are correctly done
-- ⚠⚠ WARNING 2: Remove the battery while manipulating GPIOs to avoid damaging the stepper motors
+***
+## ⚠ **WARNING** ⚠
+   1) If you configure the wrong GPIO as output you can damage the robot!  
+   So double check that the configurations are correctly done before running your code
+   2) GPIOs managing the drivers of the motors (A3901) must be use with caution.  Consult [EPuck2 Motor](EPuck2-Motor) for more details.
+
+***
+
 - Go through chapter 8.4 *GPIO registers* on page 283 of the Reference Manual to find out which bits to set to configure a GPIO pin as open-drain output
 - Below is the code to configure LED7 - GPIOD 11 as an open-drain output
   ```c
@@ -95,7 +101,7 @@
   LED7_PORT->OSPEEDR |= (3 << (LED7_PIN * 2));
   ```
 
-## GPIO data access
+# GPIO data access
 - There are 3 registers to access the GPIO input and output data:
   - **GPIO->IDR** Input data register: allows reading GPIO input state and
   - **GPIO->ODR** Output data register: allows writing GPIO output state

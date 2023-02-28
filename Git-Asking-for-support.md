@@ -1,17 +1,20 @@
 ## During the TP
-You can ask for help by using the Google form on the moodle page. Don't forget to add a informative description of your problem so you can have the best available helper possible.
+You can ask for help by using the Google form on the moodle page. Don't forget to add an informative description of your problem so you can have the best available helper possible.
 
 ## If you struggle in between sessions (especially during the miniprojet)
 As far as possible, try to group your questions and ask them during the exercise sessions. However, we know the semester/project can sometimes be a bit stressful and if you feel like you cannot wait until Thursday for help, you can consider doing the following : 
-- Open an issue on the TPs-Student repository
-- Do not forget to provide a link to your git repository
-- Please specify which commit/branch is concerned
+- Firstly commit everything necessary to be able to check/test/understand your problem, in the excatly same state, why not on a dedicated branch created just before these commits. Else indicate the UID of the commit that we must consider 
+- Open an issue on the concerned repository:
+    - Preferably on your `origin` repository (tps-2023-group-name1-name2), especially if the problem is really specific to your code and need to be tested
+    - Else on the `TPs-Student` repository, especially if it concerns more the content of `TPx_Exercise` or `TPx_Solution`, making sense to share it with all groups, or if it concerns the wiki documentation
+    - Or finally one of these repositories, `Create_VSCode_e-puck2` for the installer or `Lib_VSCode_e-puck2` for the library if it concerns these subjects.
+- Do not forget to provide in the issue the link to the exact commit
 
-To open an issue, click on issues under the TPs-Student repository : 
+To open one issue, select the most concerned repository ([full list here](https://github.com/orgs/EPFL-MICRO-315/repositories)) then select the tab `Issues` under the selected repository, `TPs-Student` on this example: 
 <p align="center">
     <img src="pictures/git/issues.png" width="300"/>
 </p>
-and click on the green button "New issue". 
 
+and click on the green button `New issue`.
 
 Please keep in mind that the main help comes during the exercise sessions on Thursdays. We do not guarantee any help outside of the normal hours, but we will obviously try to be as available as possible.

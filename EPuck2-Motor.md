@@ -27,6 +27,24 @@
     <p float="left">
       <img src="pictures/epuck2-motors/states.png" alt="drawing" width="700"/>
     </p>
+***
+## ⚠ **WARNING** ⚠
+  Avoid staying too long in a state that powers the coils of the motors or else they will heat very strongly and this can even destroy material.  
+  - So be careful when handling GPIOs managing the drivers of the motors.  
+  - On the [state machine figure](#figure-2) it misses the state **`0000`** where the 2 coils are not supplied at all. This is the state in which the motor must be when it is stopped so as not to consume and especially not to heat.
+***
+## ⚠ **APPLY** ⚠
+- It is really **IMPORTANT** to test your motor management code by simulating the states of the state machine with the 4 Red LEDs (`1-Front`, `3-Right`, `5-Back` and `7-Left`).
+- Start by changing the states at very low frequency (≤1Hz) so you can visually see and validate the main part of your code without powering the motor; then without risk.
+- When your code seems ok, ***before to replace the LED's GPIOs with those interacting with motor driver:***
+
+⚠ *Don't forget that driver motor GPIOs have a different configuration (***external pull-down*** and ***positiv logic***) and work ***exactly*** like `FRONT_LED` or `BODY_LED`*
+
+- Then test your state machine by replacing 2 of the 4 previous Red LEDs with these 2 new LEDs. You will know better how to configure the GPIOs of the motors
+- Again if your code seems ok, replace all the LED's GPIOs with those interacting with motor driver
+- Finally do the same with the second motor.
+***
+
 ### 💡 Tips and Tricks
 - The 4-bit value in the [state machine figure](#figure-2) indicates the values you have to put in the 4 binary signals that control the windings of the stepper motor
 - To make the motors turn, these signals have to change in a cyclical way according to the FSM (Finite state machine)
@@ -35,4 +53,3 @@
   - the interval of timer interrupt must be set accordingly to the desired speed of each wheel
 - There must be a step counter allowing the robot to move for a given number of steps
 - Do not consider trapezoidal speed profiles but just rectangular (on-off) speed profiless
-- ⚠ On the [state machine figure](#figure-2) it misses the state **`0000`** where the 2 coils are not supplied at all. This is the state in which the motor must be when it is stopped so as not to consume and especially not to heat; indeed, it should be avoided to remain in the 4 active states for too long
