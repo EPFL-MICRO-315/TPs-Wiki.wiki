@@ -98,8 +98,8 @@
 
   ```bash
     $ git branch --all
-      TP1_Exercise
-    * main
+      main
+    * TP1_Exercise
       remotes/origin/HEAD -> origin/main
       remotes/origin/TP1_Exercise
       remotes/origin/main
@@ -107,8 +107,14 @@
       remotes/reference/main
   ```
   - allows to see that :
-  > -  There are well 2 branches (`main` and `TP1_Exercise`), `locally` and on the 2 remotes (`origin` and `reference`)
-  > - The actual branch, indicated by the `*` before, is well `main`
+    > - There are well 2 branches (`main` and `TP1_Exercise`), **locally** and on the 2 remotes (`origin` and `reference`)
+    > - The actual branch, indicated by the `*` before, is well `TP1_Exercice`
+    > - ⚠ If you don't have locally the branch `TP1_Exercice` or the actual branch is `main` then do this command
+    >   ```bash
+    >   # Switch to the tp1's solution
+    >   git checkout TP1_Solution
+    >   ``` 
+
 
   2) The content of the git config of your project (except the core part):
 
@@ -131,11 +137,12 @@
               remote = origin
               merge = refs/heads/TP1_Exercise
   ```
-  - tell you that the local branches `main` and `TP_Exercise` are well tracking `origin` remote "by default" and not the `reference` one. To do anything with `reference` (push/fetch/...) it will have to be specified 
+  - tell you that the local branches `main` and `TP1_Exercise` are well tracking `origin` remote "by default" and not `reference` one.
+  - This means you don't have to specify the remote when performing any git command (pull/fetch/...) when `origin` is implied.
+  - On the contrary to do anything with `reference` remote it will have to be specified 
   - This config file is one of the main git config files
-  - It is local to your copy of the repository, thus a clone of `https://github.com/EPFL-MICRO-315/tps-2023-group-name1-name2` won't contain the content .git/config
+  - In fact all the `.git` folder is dedicated to your local repository (on **your computer**), added during the clone operation. Furthermore `.git` folder is not at all included in a remote repository but is part of management of your **local repository**, the **staging aera** too, the parent folder being the **Workplace** or **Workspace** as described in the [Git Workflow](Git-Introduction-to-Git#workflow)
   - ⚠ That is why those steps must be performed on every computer to be used
-  - This means you don't have to specify the remote when performing a `git push main` or `git push TP1_Exercise` 
 
 # 💡 Further readings
 - Congratulations, you have successfully set up your TPs' environment
