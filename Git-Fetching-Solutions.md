@@ -10,19 +10,19 @@ We are going to see in this page how to fetch TPs and their solutions from the r
 - Click [here](Git-Setting-up-git-for-TPs) if it's not done yet
 
 # 👉 Steps to follow
-- First, fetch from all the remotes
+- First, fetch from all the remotes in order to recover all new available branches
   <p float="left">
       <img src="pictures/git/2.PNG" alt="drawing" width="900"/>
   </p>
 
-- Checkout to the new branch (reference/TP2_Exercise or reference/TP1_Solution)
+- Checkout to the new branch that you would like have locally, here that is `TP2_Exercise`.
   <p float="left">
     <img src="pictures/git/git_change_upstream/checkout.png" alt="drawing" width="900"/>
     <img src="pictures/git/git_change_upstream/checkoutbranch.png" alt="drawing" width="900"/>
   </p>
 
-- You then need to add that new branch to your own repo (remote origin). To do so you need to push that branch to origin : 
-  - Go the git graph
+- You then need to add that new branch to your own `origin` remote repo. To do so you need to push that branch to `origin` with `upstream` enabled : 
+  - Go to the git graph
     <p float="left">
       <img src="pictures/git/git_change_upstream/gitgraph.png" alt="drawing" width="900"/>
     </p>
@@ -30,17 +30,16 @@ We are going to see in this page how to fetch TPs and their solutions from the r
     <p float="left">
       <img src="pictures/git/git_change_upstream/push.png" alt="drawing" width="900"/>
     </p>
-  - Select the remote to push the branch to as **origin** and tick **set upstream**:
+  - Select **origin** as remote and tick **set upstream** in order to define that this local branch will track `origin` and not the actual `reference` remote:
     <p float="left">
       <img src="pictures/git/git_change_upstream/pushsetupstream.png" alt="drawing" width="900"/>
     </p>
-  - You can now click 'Yes, push' and check that origin was added as a remote of your branch. Ticking set-upstream made it the main one, so any modification you make from now on will be pushed to that branch !
+  - You can now click 'Yes, push'.
     <p float="left">
       <img src="pictures/git/git_change_upstream/pushverify.png" alt="drawing" width="900"/>
     </p>
 
-This example shows the steps for TP2_Exercise but those are the same for the solutions.
-
+This example shows the steps for TP2_Exercise but those will be the same for `TPx_Exercise`, `TPx_Solution` or any other branch that you can receive from `reference` repo.
 
 # Compare your code with the solution
 - In the Source Control tab, click on the `View Git Graph` button
@@ -54,7 +53,7 @@ This example shows the steps for TP2_Exercise but those are the same for the sol
   </p>
 - A list of files that are different across the 2 commits have been generated
 - You can now open and see the differences of any of these files
-- Below is what you might see when checking the differences in the **main.c** file
+- Below is what you might see when checking the differences in the **main.c** file and apparently the left panel contains the oldest version of the 2 files.
   <p float="left">
     <img src="pictures/git/8.PNG" alt="drawing" width="900"/>
   </p>
