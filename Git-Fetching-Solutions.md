@@ -16,6 +16,8 @@ We are going to see in this page how to fetch TPs and their solutions from the r
   </p>
 
 - Checkout to the new branch that you would like have locally, here that is `TP2_Exercise`.
+
+- ⚠ BEFORE to checkout anything, you must have no pending modifications (stagged files or modified tracked files). Else you must either commit, discard or stash them !!
   <p float="left">
     <img src="pictures/git/git_change_upstream/checkout.png" alt="drawing" width="900"/>
     <img src="pictures/git/git_change_upstream/checkoutbranch.png" alt="drawing" width="900"/>
@@ -26,7 +28,7 @@ We are going to see in this page how to fetch TPs and their solutions from the r
     <p float="left">
       <img src="pictures/git/git_change_upstream/gitgraph.png" alt="drawing" width="900"/>
     </p>
-  - You can see your new branch here, right-click on it and select 'push branch'
+  - You can see your new branch here, right-click on it and select `push branch`
     <p float="left">
       <img src="pictures/git/git_change_upstream/push.png" alt="drawing" width="900"/>
     </p>
@@ -34,7 +36,7 @@ We are going to see in this page how to fetch TPs and their solutions from the r
     <p float="left">
       <img src="pictures/git/git_change_upstream/pushsetupstream.png" alt="drawing" width="900"/>
     </p>
-  - You can now click 'Yes, push'.
+  - You can now click `Yes, push`.
     <p float="left">
       <img src="pictures/git/git_change_upstream/pushverify.png" alt="drawing" width="900"/>
     </p>
