@@ -69,8 +69,6 @@
   $ git add *.md
   # Print the changes to be committed
   $ git status
-  ```
-  ```bash
   On branch master
 
   No commits yet
@@ -207,7 +205,7 @@
 - Own a Github account
 
 ## 👉 Create a repository
-- On https://github.com/, click on `New`
+- Log in with your account on https://github.com/, select `Repositories`tab and click on `New`
   <p float="left">
     <img src="pictures/git/new_repo_1.PNG" alt="drawing" width="550"/>
   </p>
