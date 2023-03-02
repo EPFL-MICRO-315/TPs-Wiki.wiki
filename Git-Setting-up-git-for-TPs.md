@@ -92,6 +92,10 @@
   reference     https://github.com/EPFL-MICRO-315/TPs-Student (fetch)
   reference     https://github.com/EPFL-MICRO-315/TPs-Student (push)
   ```
+- Fetch all available branches' index from new remote
+  ```bash
+  $ git fetch reference
+  ```
 - As a final check, you can verify that:
 
   1) The list of branches
