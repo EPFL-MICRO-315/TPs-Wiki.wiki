@@ -111,8 +111,8 @@
     > - The actual branch, indicated by the `*` before, is well `TP1_Exercice`
     > - ⚠ If you don't have locally the branch `TP1_Exercice` or the actual branch is `main` then do this command
     >   ```bash
-    >   # Switch to the tp1's solution
-    >   git checkout TP1_Solution
+    >   # Switch to the tp1's exercise
+    >   git checkout TP1_Exercice
     >   ``` 
 
 
