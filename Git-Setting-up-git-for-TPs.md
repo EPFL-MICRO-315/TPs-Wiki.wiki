@@ -108,11 +108,11 @@
   ```
   - allows to see that :
     > - There are well 2 branches (`main` and `TP1_Exercise`), **locally** and on the 2 remotes (`origin` and `reference`)
-    > - The actual branch, indicated by the `*` before, is well `TP1_Exercice`
-    > - ⚠ If you don't have locally the branch `TP1_Exercice` or the actual branch is `main` then do this command
+    > - The actual branch, indicated by the `*` before, is well `TP1_Exercise`
+    > - ⚠ If you don't have locally the branch `TP1_Exercise` or the actual branch is `main` then do this command
     >   ```bash
     >   # Switch to the tp1's exercise
-    >   git checkout TP1_Exercice
+    >   git checkout TP1_Exercise
     >   ``` 
 
 
