@@ -15,15 +15,15 @@ We are going to see in this page how to fetch TPs and their solutions from the r
       <img src="pictures/git/2.PNG" alt="drawing" width="900"/>
   </p>
 
-- Checkout to the new branch that you would like have locally, here that is `TP2_Exercise`.
-
 - ⚠ BEFORE to checkout anything, you must have no pending modifications (stagged files or modified tracked files). Else you must either commit, discard or stash them !!
   <p float="left">
     <img src="pictures/git/git_change_upstream/checkout.png" alt="drawing" width="900"/>
     <img src="pictures/git/git_change_upstream/checkoutbranch.png" alt="drawing" width="900"/>
   </p>
 
-- You then need to add that new branch to your own `origin` remote repo. To do so you need to push that branch to `origin` with `upstream` enabled : 
+- Checkout to the new branch that you would like have locally, here that is `TP2_Exercise`.
+
+- You then need ***ASAP*** to add that new branch to your own `origin` remote repo. To do so you need to push that branch ***ONLY*** to `origin` remote with `upstream` enabled: 
   - Go to the git graph
     <p float="left">
       <img src="pictures/git/git_change_upstream/gitgraph.png" alt="drawing" width="900"/>
