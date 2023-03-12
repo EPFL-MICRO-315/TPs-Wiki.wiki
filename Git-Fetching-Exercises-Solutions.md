@@ -1,29 +1,26 @@
 # 🐈 Introduction
-- the labs solution will be released 1 week after you started working on the corresponding exercise
-- thus, you won't have a local of the solutions when you first clone your repository during the week of the first lab
-- to do so, you will have to regularly fetch the reference repository https://github.com/MICRO-315/TPs-Student/ to download the Solutions or the new Exercises.
+- We are going to see in this page how to fetch TPs Exercises and their Solutions from the reference repository
+    - the labs solution will be released 1 week after you started working on the corresponding exercise
+    - thus, you won't have a local of the solutions (neither of the exercises but the first one) when you first clone your repository during the week of the first lab
+    - to do so, you will have to regularly fetch the reference repository https://github.com/MICRO-315/TPs-Student/ to download the Solutions or the new Exercises.
 
-We are going to see in this page how to fetch TPs and their solutions from the reference repository.
 
 # ⚠ Pre-requist
-- You must first be sure to have added the remote reference to your local repository
-- Click [here](Git-Setting-up-git-for-TPs) if it's not done yet
+- You must first be sure to have added the `remote reference` to your local repository
+- Read the [wiki page to set up git for TPs](Git-Setting-up-git-for-TPs) if it's not done yet
 
 # 👉 Steps to follow
-- First, fetch from all the remotes in order to recover all new available branches
+- First, `Fetch From All Remotes` in order to recover all new available branches
   <p float="left">
       <img src="pictures/git/2.PNG" alt="drawing" width="900"/>
   </p>
-
-- ⚠ BEFORE to checkout anything, you must have no pending modifications (stagged files or modified tracked files). Else you must either commit, discard or stash them !!
+- ⚠ BEFORE to checkout anything, you must have no **pending modifications** (stagged files or modified tracked files). Otherwise you must either `commit`, `discard` or `stash` them
   <p float="left">
     <img src="pictures/git/git_change_upstream/checkout.png" alt="drawing" width="900"/>
     <img src="pictures/git/git_change_upstream/checkoutbranch.png" alt="drawing" width="900"/>
   </p>
-
-- Checkout to the new branch that you would like have locally, here that is `TP2_Exercise`.
-
-- You then need ***ASAP*** to add that new branch to your own `origin` remote repo. To do so you need to push that branch ***ONLY*** to `origin` remote with `upstream` enabled: 
+- Checkout to the new branch that you would like have locally, here that is `TP2_Exercise`
+- ⚠ Add ***ASAP*** the new branch to your own `origin` remote repo: push that branch ***ONLY*** to `origin` remote with `upstream` enabled: 
   - Go to the git graph
     <p float="left">
       <img src="pictures/git/git_change_upstream/gitgraph.png" alt="drawing" width="900"/>
@@ -32,11 +29,11 @@ We are going to see in this page how to fetch TPs and their solutions from the r
     <p float="left">
       <img src="pictures/git/git_change_upstream/push.png" alt="drawing" width="900"/>
     </p>
-  - Select **origin** as remote and tick **set upstream** in order to define that this local branch will track `origin` and not the actual `reference` remote:
+  - Select `origin` and unselect `reference` as remote and tick `set upstream` in order to define that this local branch will track `origin` instead of `reference`:
     <p float="left">
       <img src="pictures/git/git_change_upstream/pushsetupstream.png" alt="drawing" width="900"/>
     </p>
-  - You can now click `Yes, push`.
+  - Click on `Yes, push`
     <p float="left">
       <img src="pictures/git/git_change_upstream/pushverify.png" alt="drawing" width="900"/>
     </p>
@@ -55,7 +52,7 @@ This example shows the steps for TP2_Exercise but those will be the same for `TP
   </p>
 - A list of files that are different across the 2 commits have been generated
 - You can now open and see the differences of any of these files
-- Below is what you might see when checking the differences in the **main.c** file and apparently the left panel contains the oldest version of the 2 files.
+- Below is what you might see when checking the differences in the **main.c** file and apparently the left panel contains the oldest version of the 2 files
   <p float="left">
     <img src="pictures/git/8.PNG" alt="drawing" width="900"/>
   </p>

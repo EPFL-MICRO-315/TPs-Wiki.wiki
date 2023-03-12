@@ -20,7 +20,7 @@
 # 🐈 Git
 - [Introduction to Git](Git-Introduction-to-Git) - `TP1`
 - [Setting up git for TPs](Git-Setting-up-git-for-TPs) - `TP1`
-- [Fetching Solutions](Git-Fetching-Solutions)
+- [Fetching Exercises and Solutions](Git-Fetching-Exercises-Solutions)
 - [Working in groups](Git-Working-in-groups)
 - [Asking for help](Git-Asking-for-support)
 
