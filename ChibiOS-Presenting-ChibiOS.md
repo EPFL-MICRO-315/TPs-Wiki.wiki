@@ -107,5 +107,4 @@ To define a thread, we must declare its working area and the thread itself
     - To increase or lower the priority, one must write **NORMALPRIO + x**
     - tune **x** to give more or less priority to this thread
 - 💡 The last argument (**NULL**) is an argument of our choice we can give to the thread when instanciated
-- 💡 You can find other examples of thread creation on the website of ChibiOS: [This link IS NOT ANYMORE valid. It will be updated ASAP](http://www.chibios.org/dokuwiki/doku.php?id=chibios:howtos:createthread)
 - 💡 A detailed explanation of multithreading in ChibiOS/RT at [https://www.playembedded.org/blog/explanation-multithreading-chibios/](https://www.playembedded.org/blog/explanation-multithreading-chibios/)
