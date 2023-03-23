@@ -77,3 +77,11 @@ When you first launch the IDE VSCode EPuck2, the windows firewall will alert you
 
 # 💡 Further readings
 - [IDE - Tools](IDE-%F0%9F%9B%A0-Tools)
+
+# ⚠⚠⚠⚠ QUICK FIX for missing Library ⚠⚠⚠⚠
+1. make sure to have Git Bash as default profile
+    - `Ctrl + Shift + P`, Type **Select Default Profile**, Select **Git Bash**
+2. Delete the **Lib** folder under the **Workplace** folder
+3. open a **Git Bash** command line in the **Workplace** (the folder that contained the Lib folder before Lib was deleted)
+4. execute the command: ```git clone --recurse-submodules https://github.com/EPFL-MICRO-315/Lib_VSCode_e-puck2.git Lib```
+
