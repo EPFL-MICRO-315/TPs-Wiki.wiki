@@ -82,6 +82,7 @@ When you first launch the IDE VSCode EPuck2, the windows firewall will alert you
 1. make sure to have Git Bash as default profile
     - `Ctrl + Shift + P`, Type **Select Default Profile**, Select **Git Bash**
 2. Delete the **Lib** folder under the **Workplace** folder
-3. open a **Git Bash** command line in the **Workplace** (the folder that contained the Lib folder before Lib was deleted)
-4. execute the command: ```git clone --recurse-submodules https://github.com/EPFL-MICRO-315/Lib_VSCode_e-puck2.git Lib```
+3. Delete inside **TPs** folder the broken link **e-puck2_main-processor**
+4. open a **Git Bash** command line in the **Workplace** (the folder that contained the Lib folder before Lib was deleted)
+5. execute in it the command: ```git clone --recurse-submodules https://github.com/EPFL-MICRO-315/Lib_VSCode_e-puck2.git Lib```
 
