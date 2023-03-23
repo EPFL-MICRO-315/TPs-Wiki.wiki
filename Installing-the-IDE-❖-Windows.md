@@ -85,4 +85,4 @@ When you first launch the IDE VSCode EPuck2, the windows firewall will alert you
 3. Delete inside **TPs** folder the broken link **e-puck2_main-processor**
 4. open a **Git Bash** command line in the **Workplace** (the folder that contained the Lib folder before Lib was deleted)
 5. execute in it the command: ```git clone --recurse-submodules https://github.com/EPFL-MICRO-315/Lib_VSCode_e-puck2.git Lib```
-
+6. execute the task in VSCode **TP4 Link library epuck2 main processor to workspace**
