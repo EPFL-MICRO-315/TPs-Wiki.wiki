@@ -64,6 +64,16 @@ This wiki page explains how to use the Bluetooth of the e-puck2
 >>/dev/cu.e-puck2_03958-GDB        /dev/cu.e-puck2_04111-UART
 >```
 
+## On Linux
+- The serial port need to be manually configured in order for it to be accessible
+- Prerequist: the package containing rfcomm command must be installed if not already:
+    - Ubuntu / Debian : `bluez`
+    - Fedora : `bluez-deprecated`
+- Steps to follow:
+    1. Get the EPuck2 MAC address
+    2. Bind the MAC address to a non existing rfcomm file: ```sudo rfcomm bind /dev/rfcomm1 10:00:E8:52:BF:32``` (⚠ replace 10:00:E8:52:BF:32 with your epuck2's MAC address)
+    3. (optional) you might need to grant read rights: ```sudo chmod 666 /dev/rfcomm1```
+
 # 💡 Blue led indicator
 - The blue led located near the USB connector has a special role
 - It is ON if the bluetooth is connected
