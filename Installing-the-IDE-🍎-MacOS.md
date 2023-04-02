@@ -30,7 +30,7 @@
 </p>
 
 # 👉 Step 4
-- by default, the workplace folder is located at `/Users/NomUtilisateur/Documents/Workplace_VSCode_EPuck2`, it is however possible type another path if needed
+- by default, the workplace folder is located at `/Users/UserName/Documents/Workplace_VSCode_EPuck2`, it is however possible type another path if needed
 - if the install script encounters no errors, the output should look something the pictures below
 <p float="left">
     <img src="pictures/macos/6.png" alt="drawing" width="640"/>
