@@ -57,7 +57,8 @@ When you first launch the IDE VSCode EPuck2, the windows firewall will alert you
     <img src="pictures/windows/first_start.PNG" alt="drawing" width="700"/>
 </p>
 
-# ⚠ DFU-Util - Will be introduced in detail later then you can skip this section for the moment
+# ⚠ DFU-Util - Adapt the Driver
+Will be introduced in detail later then you can skip this section for the moment
 - In the case you have to program the main processor using the DFU mode, you might need to install a driver for the STM32 BOOTLOADER
 - You can see whether or not a driver is installed for the STM32 BOOTLOADER by opening the device manager and searching for **STM32 BOOTLOADER**
 - ⚠ the epuck2 must be connected and booted in the main processor DFU mode

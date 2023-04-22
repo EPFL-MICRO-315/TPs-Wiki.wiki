@@ -15,7 +15,7 @@
 - Let's now do a quick tour of the IDE
 
 ## **1. 📁 File explorer**
-When you open VSCode EPuck2 for the first time, nothing is shown in the file explorer. In order to investigate a bit that tab, you can open the Lib folder that is located in the workspace. If you need help, you can check [here](EPuck2-Testing-the-EPuck2#open-the-lib-folder) how to do it.
+When you open VSCode EPuck2 for the first time, nothing is shown in the file explorer. In order to investigate a bit that tab, you can open the Lib folder that is located in the workspace. If you need help, you can check [here](EPuck2-Testing-the-EPuck2#test-environment) how to do it.
 - The content of the Lib folder can be divided in 3 parts:
   1. .vscode/ : stores all the workspace's specific settings used by VSCode EPuck2
       - c_cpp_properties.json : set include path and definition required by Intellisense
