@@ -30,6 +30,10 @@
 - [Timer](STM32-Timer) - `TP1`
 - [PWM](STM32-PWM) - `TP2`
 
+# 🐍 Pyenv
+- [Undersanding the basics of Pyenv](basic-of-pyenv) - `TP1`
+- [Problems you might encounter with python executions](problems-pyenv)
+
 # 🐸 ChibiOS
 - [Generalities about RTOS](ChibiOS-Generalities-about-RTOS) - `TP3`
 - [Presenting ChibiOS](ChibiOS-Presenting-ChibiOS) - `TP3`
