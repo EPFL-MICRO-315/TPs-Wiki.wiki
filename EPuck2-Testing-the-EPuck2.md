@@ -1,4 +1,4 @@
-`⚠ wiki page used in TP1`
+`⚠ wiki page used in TP Intro`
 
 # Introduction
 

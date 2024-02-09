@@ -1,4 +1,4 @@
-`⚠ wiki page used in TP1`
+`⚠ wiki page used in TP Intro`
 
 # EPuck2's Presentation
 The EPuck2 robot is not just a robot with many actuators and sensors; it also incorporates a USB Hub, a programmer and multiple internal interconnections offering a really interesting compact system.

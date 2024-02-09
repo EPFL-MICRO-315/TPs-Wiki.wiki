@@ -8,7 +8,7 @@ First, we will ensure higher priority is given to conda by looking at the PATH e
 tr ':' '\n' <<< $PATH
 ``` 
 This will print the `$PATH` variable, and you should find both `/Users/username/opt/anaconda3/condabin` and `/Users/username/.pyenv/plugins/pyenv-virtualenv/shims`,
- `/Users/username/.pyenv/shims`and `/Users/username/.pyenv/bin`. If `/Users/username/opt/anaconda3/condabin` is before the three others, nothing needs to be done. If not, open your shell booting script in the `$HOME/` folder, typically the `.zshrc` file if you are using zsh (MacOS). In the latter, copy the three following lines, cut them and paste them **before the conda part**.
+ `/Users/username/.pyenv/shims`and `/Users/username/.pyenv/bin`. If `/Users/username/opt/anaconda3/condabin` is before the three others, nothing needs to be done. If not, open your shell booting script in the `$HOME/` folder, typically the `~/.zshrc` file if you are using zsh (MacOS) or `~/.bashrc` if you are using bash. In the latter, copy the three following lines, cut them and paste them **before the conda part**.
 
 ```shell
 # pyenv:   To be pasted before the conda stuff
