@@ -32,7 +32,7 @@
 
 # 🐍 Pyenv
 - [Undersanding the basics of Pyenv](basic-of-pyenv) - `TP1`
-- [Problems you might encounter with python executions](problems-pyenv)
+- [Py-problems you might encounter](problems-pyenv)
 
 # 🐸 ChibiOS
 - [Generalities about RTOS](ChibiOS-Generalities-about-RTOS) - `TP3`
