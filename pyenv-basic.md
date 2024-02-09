@@ -2,4 +2,4 @@ Pyenv is a tool that enables the use of multiple python versions onto a single c
 
 
 ## Issues with pyenv
-If you're encountering issues with the pyennv installation on your machine, please check if your issue is explained on [this page](problems-pyenv), else contact us directly by email.
+If you're encountering issues with the pyennv installation on your machine, please check if your issue is explained on [this page](pyenv-problems), else contact us directly by email.
