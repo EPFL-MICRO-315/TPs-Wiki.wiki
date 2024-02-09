@@ -10,16 +10,16 @@
 - [🐛 Debugging](IDE-%F0%9F%90%9B-Debugging)
 
 # 🐞 EPuck2
-- [Presenting the EPuck2](EPuck2-Presenting-the-EPuck2) - `TP1`
+- [Presenting the EPuck2](EPuck2-Presenting-the-EPuck2) - `TPIntro and TP1`
 - [Communicating with the EPuck2](EPuck2-Communicating-with-the-EPuck2) - `TP1 and TP3`
-- [Testing the EPuck2](EPuck2-Testing-the-EPuck2) - `TP1`
+- [Testing the EPuck2](EPuck2-Testing-the-EPuck2) - `TPIntro`
 - [Motor](EPuck2-Motor) - `TP2`
 - [Camera](EPuck2-Camera) - `TP4`
 - [Bluetooth](EPuck2-Bluetooth) - `TP4`
 
 # 🐈 Git
-- [Introduction to Git](Git-Introduction-to-Git) - `TP1`
-- [Setting up git for TPs](Git-Setting-up-git-for-TPs) - `TP1`
+- [Introduction to Git](Git-Introduction-to-Git) - `TPIntro`
+- [Setting up git for TPs](Git-Setting-up-git-for-TPs) - `TPIntro`
 - [Fetching Exercises and Solutions](Git-Fetching-Exercises-Solutions)
 - [Working in groups](Git-Working-in-groups)
 - [Asking for help](Git-Asking-for-support)
@@ -31,7 +31,7 @@
 - [PWM](STM32-PWM) - `TP2`
 
 # 🐍 Pyenv
-- [Undersanding the basics of Pyenv](basic-of-pyenv) - `TP1`
+- [Undersanding the basics of Pyenv](basic-of-pyenv) - `TPIntro`
 - [Py-problems you might encounter](problems-pyenv)
 
 # 🐸 ChibiOS
