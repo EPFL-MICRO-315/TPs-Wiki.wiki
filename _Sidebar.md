@@ -31,7 +31,7 @@
 - [PWM](STM32-PWM) - `TP2`
 
 # 🐍 Pyenv
-- [Undersanding the basics of Pyenv](pyenv-basic) - `TPIntro`
+- [Basics of Pyenv](pyenv-basic) - `TPIntro`
 - [Py-problems you might encounter](pyenv-problems)
 
 # 🐸 ChibiOS
