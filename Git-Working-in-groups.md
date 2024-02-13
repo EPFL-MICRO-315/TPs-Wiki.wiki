@@ -6,7 +6,7 @@
 
 # 💡 Recommendation for the TPs
 - do not create more branches than the set 
-  - main
+  - TPIntro_Exercise
   - TP1_Exercise
   - TP1_Solution
   - TP2_Exercise

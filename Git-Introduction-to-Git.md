@@ -1,4 +1,4 @@
-`⚠ wiki page used in TP1`
+`⚠ wiki page used in TPIntro`
 
 # 🐈 Introduction
 - Git is a worldwide professional tool used to version control project, such tools are essential when working in group
@@ -33,7 +33,8 @@
 
 # 🔌 Initiate a git repository locally
 ## ⚠ Pre-requist
-- Install [EPuck2 IDE](https://github.com/EPFL-MICRO-315/TPs-Student/tree/TP1_Exercise#part-1---integrated-development-environment-ide)
+- For students participating in TPs: Install [EPuck2 IDE](https://github.com/EPFL-MICRO-315/TPs-Student/tree/TPIntro_Exercise#part-1---integrated-development-environment-ide)
+- Else consult `Installing the IDE` coresponding to your OS in the Wiki Sidebar
 
 ## 👉 Create the directory and initiate Git
 - In this section, you will mostly use git through the git cli (command line interface) which will teach you the most basic of git operations
