@@ -21,9 +21,12 @@
 - [Introduction to Git](Git-Introduction-to-Git) - `TPIntro`
 - [Working in groups](Git-Working-in-groups)
 - [Asking for help](Git-Asking-for-support)
+
 Usable only for students participating in TPs:
 - [Setting up git for TPs](https://github.com/EPFL-MICRO-315/TPs-PrivateWiki/wiki/Git-Setting-up-git-for-TPs) - `TPIntro`
 - [Fetching Exercises and Solutions](https://github.com/EPFL-MICRO-315/TPs-PrivateWiki/wiki/Git-Fetching-Exercises-Solutions)
+- [Update from `reference`](https://github.com/EPFL-MICRO-315/TPs-PrivateWiki/wiki/Git-Update-from-reference)
+- [End of mini project](https://github.com/EPFL-MICRO-315/TPs-PrivateWiki/wiki/Git-End-Of-MiniProject)
 
 # ⚡ STM32
 - [Presenting the STM32](STM32-Presenting-the-STM32) - `TP1`
