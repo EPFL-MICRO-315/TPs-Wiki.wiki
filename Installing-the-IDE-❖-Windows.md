@@ -57,6 +57,11 @@ When you first launch the IDE VSCode EPuck2, the windows firewall will alert you
     <img src="pictures/windows/first_start.PNG" alt="drawing" width="700"/>
 </p>
 
+Change the default shell of the terminal to `Git Bash` by performing as follows:
+- Open the command palette with `Ctrl + Shift + P` (`Cmd + Shift + P` on MacOS);
+- Execute the `Terminal: Select Default Profile` command;
+- Select `Git Bash`.
+
 # ⚠ DFU-Util - Adapt the Driver
 Will be introduced in detail later then you can skip this section for the moment
 - In the case you have to program the main processor using the DFU mode, you might need to install a driver for the STM32 BOOTLOADER
@@ -80,10 +85,9 @@ Will be introduced in detail later then you can skip this section for the moment
 - [IDE - Tools](IDE-%F0%9F%9B%A0-Tools)
 
 # ⚠⚠⚠⚠ QUICK FIX for missing Library ⚠⚠⚠⚠
-1. make sure to have Git Bash as default profile
-    - `Ctrl + Shift + P`, Type **Select Default Profile**, Select **Git Bash**
-2. Delete the **Lib** folder under the **Workplace** folder
-3. Delete inside **TPs** folder the broken link **e-puck2_main-processor**
-4. open a **Git Bash** command line in the **Workplace** (the folder that contained the Lib folder before Lib was deleted)
-5. execute in it the command: ```git clone --recurse-submodules https://github.com/EPFL-MICRO-315/Lib_VSCode_e-puck2.git Lib```
-6. execute the task in VSCode **TP4 Link library epuck2 main processor to workspace**
+1. Ensure you have Git Bash as default profile for terminal, as explained in [first launch of the IDE](#⚠-first-launch-of-the-ide);
+2. Delete the **Lib** folder under the **Workplace** folder;
+3. Delete the broken link **e-puck2_main-processor** inside the `TPs` folder;
+4. Open a **Git Bash** command line in the **Workplace** (the folder that contained the Lib folder before Lib was deleted);
+5. Execute the command: `git clone --recurse-submodules https://github.com/EPFL-MICRO-315/Lib_VSCode_e-puck2.git Lib`;
+6. Execute the task in VSCode **Link library epuck2 main processor to workspace**.
