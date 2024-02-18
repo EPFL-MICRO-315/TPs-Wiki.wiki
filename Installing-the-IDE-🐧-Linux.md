@@ -1,3 +1,8 @@
+# ⚠ WARNING ⚠
+>***This page was for 2023 TPs.***
+
+>***The new tools for 2024 are still in development then thank you to wait until this page will be updated and this warning removed!***
+___
 # Information
 - the currently only supported Linux distribution is Ubuntu
 - ⚠ if you wish to install VSCode EPuck2 on another distribution than Ubuntu, you might need to change some portions of the install script:

@@ -1,3 +1,8 @@
+# ⚠ WARNING ⚠
+>***This page was for 2023 TPs.***
+
+>***The new tools for 2024 are still in development then thank you to wait until this page will be updated and this warning removed!***
+___
 # 👉 Step 1
 - download the .zip of the setup program: https://github.com/EPFL-MICRO-315/Create_VSCode_e-puck2/archive/refs/tags/RefTag.zip
 - extract the .zip (??)
