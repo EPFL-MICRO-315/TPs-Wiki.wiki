@@ -1,50 +1,58 @@
 # Information
-- the currently only supported Linux distribution is Ubuntu
+- the installer is officialy supporting the following Linux distribution: **Ubuntu**, **Fedora** (tested on Ubuntu 22.04 and Fedora 39)
 - ⚠ if you wish to install VSCode EPuck2 on another distribution than Ubuntu, you might need to change some portions of the install script:
     - In case your distro uses another package manager (ex: pacman)
         - make sure to change the `apt-get install` to `pacman -S`
         - check for package availability
     - if the command `useradd $USER dialout` is not available, search for equivalence
         - ex (Archlinux): `sudo usermod -aG uucp $USER`
-# 👉 Step 1
-- download the .zip of the setup program: https://github.com/EPFL-MICRO-315/Create_VSCode_e-puck2/archive/refs/tags/RefTag.zip
-- extract the .zip
-- launch a terminal under Create_VSCode_e-puck2-main/Linux
-- type `chmod 700 install.sh` to make the script runnable
-- launch the install script with `./install.sh`
-<p float="left">
-    <img src="pictures/linux/1.png" alt="drawing" width="750"/>
-</p>
+# 👉 Launching the installer
+1. download the .zip of the setup program: https://github.com/EPFL-MICRO-315/Create_VSCode_e-puck2/archive/refs/tags/RefTag.zip
+2. extract the **.zip** 
+3. launch a terminal under **Create_VSCode_e-puck2**
+4. run the command `./linux.sh install`
+    - ⚠ it might take a while before the graphical installer is launched
+    - ⚠ the terminal might prompt for the user password
 
-# 👉 Step 2
-- type *`y`* and **`enter`** to proceed the installation of IDE VSCode_EPuck2
-- it's not necessary to re-install the utility softwares, however if you encounter some issue with them, type *`y`* and **`enter`** during the next installation
-- type *`y`* and **`enter`** git-credential-manager
-- 💡 it's highly recommended to type *`y`* if you are not sure whether or not Git Credential Manager is installed
-<p float="left">
-    <img src="pictures/linux/2.png" alt="drawing" width="750"/>
-</p>
+    <p float="left">
+        <img src="pictures/linux/lauching.png" alt="drawing" width="500"/>
+    </p>
 
-# 👉 Step 3
-- the IDE is by default installed under `/Users/NomUtilisateur/Applications/`, it is however possible type another path if needed
-- if the install script encounters no error, the output should look something the pictures below
-<p float="left">
-    <img src="pictures/linux/3.png" alt="drawing" width="750"/>
-    <img src="pictures/linux/4.png" alt="drawing" width="750"/>
-</p>
+# 👉 Graphical Installer 
+1. set the **install path** and **workplace path**
+    - ⚠ no spaces are allowed in the paths
+    - by default, the **install path** is under `/Users/username/.local/bin/`
+    - by default, the **workplace path** is under `/Users/username/Documents/`
+    <p float="left">
+        <img src="pictures/linux/paths.png" alt="drawing" width="500"/>
+    </p>
 
-# 👉 Step 4
-- by default, the workplace folder is located at `/Users/NomUtilisateur/Documents/Workplace_EPuck2`, it is however possible type another path if needed
-- if the install script encounters no error, the output should look something the pictures below
-<p float="left">
-    <img src="pictures/linux/5.png" alt="drawing" width="750"/>
-</p>
+2. change advanced installer settings
+    - ⚠ **ADVANCED user only**
+    - ⚠ do not change unless you know what you are doing
+    <p float="left">
+        <img src="pictures/linux/options.png" alt="drawing" width="500"/>
+    </p>
 
-Congratulations ! The IDE VSCode EPuck2 has been successfully installed 🥇
+3. proceed with the installation
+    <p float="left">
+        <img src="pictures/linux/proceed.png" alt="drawing" width="500"/>
+    </p>
 
-# ⚠ Info
-- The install.sh script has been tested on Ubuntu 22.04.01
-- it should however work without issue on other Linux's distribution
+4. wait for the installation to complete (we suggest you to grab a cup of coffee ☕ / maté 🧉)
+    - ⚠ **Look for any error** (warnings can be ignored)
+    <p float="left">
+        <img src="pictures/linux/progress1.png" alt="drawing" width="500"/>
+    </p>
+    <p float="left">
+        <img src="pictures/linux/progress2.png" alt="drawing" width="500"/>
+    </p>
+    <p float="left">
+        <img src="pictures/linux/progress3.png" alt="drawing" width="500"/>
+    </p>
+
+
+5. Congratulations ! The IDE VSCode EPuck2 has been successfully installed 🥇, you can exit the installer
 
 # 💡 Further readings
 - [IDE - Tools](IDE-%F0%9F%9B%A0-Tools)
