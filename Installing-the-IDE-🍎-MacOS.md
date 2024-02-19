@@ -1,47 +1,61 @@
-# ⚠ WARNING ⚠
->***This page was for 2023 TPs.***
+# Information
+- The installer was tested on MacOS Sonoma 14.0;
+- If you are using custom zsh configurations, it is advised to temporarily turn them off for the purpose of the installation. To do this, open the `.zshrc` file in a text editor (located in `/Users/username/`) and comment out the `export ZSH="$HOME/.custom_zsh_name"` line.
 
->***The new tools for 2024 are still in development then thank you to wait until this page will be updated and this warning removed!***
-___
-# 👉 Step 1
+# 👉 Launching the installer
 - download the .zip of the setup program: https://github.com/EPFL-MICRO-315/Create_VSCode_e-puck2/archive/refs/tags/RefTag.zip
-- extract the .zip (??)
-- launch a terminal under Create_VSCode_e-puck2-main/MacOS
-- type `chmod 700 install.sh` to make the script runnable
-- launch the install script with `./install.sh`
+- extract the .zip if necessary
+- launch a terminal under Create_VSCode_e-puck2-RefTag
+- launch the install script with `./macos.sh install`
 <p float="left">
     <img src="pictures/macos/1.png" alt="drawing" width="640"/>
 </p>
-
-# 👉 Step 2
-- type *`y`* and **`enter`** to proceed the installation of IDE VSCode_EPuck2
-- it's not necessary to re-install the utility softwares, however if you encounter some issue with them, type *`y`* and **`enter`** during the next installation
-- type *`y`* and **`enter`** git-credential-manager
-- 💡 it's highly recommended to type *`y`* if you are not sure whether or not Git Credential Manager is installed
 <p float="left">
     <img src="pictures/macos/2.png" alt="drawing" width="640"/>
+</p>
+
+A graphical installer should appear. Click on `Next >`
+<p float="left">
     <img src="pictures/macos/3.png" alt="drawing" width="640"/>
 </p>
 
-# 👉 Step 3
-- the IDE is by default installed under `/Users/NomUtilisateur/Applications/`, it is however possible type another path if needed
-<p float="left">
-    <img src="pictures/macos/4.png" alt="drawing" width="640"/>
-</p>
 
-- if the install script encounters no errors, the output should look something the pictures below
-<p>
-    <img src="pictures/macos/5.png" alt="drawing" width="640"/>
-</p>
+# 👉 Graphical Installer 
+1. set the **install path** and **workplace path**
+    - ⚠ no spaces are allowed in the paths
+    - by default, the **install path** is under `/Users/username/Applications/`
+    - by default, the **workplace path** is under `/Users/username/Documents/`
+    <p float="left">
+        <img src="pictures/macos/4.png" alt="drawing" width="500"/>
+    </p>
 
-# 👉 Step 4
-- by default, the workplace folder is located at `/Users/UserName/Documents/Workplace_VSCode_EPuck2`, it is however possible type another path if needed
-- if the install script encounters no errors, the output should look something the pictures below
-<p float="left">
-    <img src="pictures/macos/6.png" alt="drawing" width="640"/>
-</p>
+2. change advanced installer settings
+    - ⚠ **ADVANCED users only**
+    - ⚠ do not change unless you know what you are doing
+    <p float="left">
+        <img src="pictures/macos/5.png" alt="drawing" width="500"/>
+    </p>
 
-Congratulations ! The IDE VSCode EPuck2 has been successfully installed 🥇
+3. proceed with the installation
+    <p float="left">
+        <img src="pictures/macos/6.png" alt="drawing" width="500"/>
+    </p>
+
+4. wait for the installation to complete (we suggest you to grab a cup of coffee ☕ / maté 🧉)
+    - ⚠ **Look for any error** (warnings can be ignored)
+    <p float="left">
+        <img src="pictures/macos/7.png" alt="drawing" width="500"/>
+    </p>
+    <p float="left">
+        <img src="pictures/macos/8.png" alt="drawing" width="500"/>
+    </p>
+    <p float="left">
+        <img src="pictures/macos/9.png" alt="drawing" width="500"/>
+    </p>
+
+5. Once the progress bar is completed, you can clikc on `Finish`. Congratulations ! The IDE VSCode EPuck2 has been successfully installed 🥇
+
+6. If needed, reactivate your custom zsh configuration in the `.zshrc` file
 
 # 💡 Further readings
 - [IDE - Tools](IDE-%F0%9F%9B%A0-Tools)
