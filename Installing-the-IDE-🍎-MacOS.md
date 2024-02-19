@@ -42,7 +42,8 @@ A graphical installer should appear. Click on `Next >`
     </p>
 
 4. wait for the installation to complete (we suggest you to grab a cup of coffee ☕ / maté 🧉)
-    - ⚠ **Look for any error** (warnings can be ignored)
+    - ⚠ **Look out for any error** (warnings can be ignored)
+    - ⚠ **Keep an eye on the terminal** as it is likely to ask for a session password
     <p float="left">
         <img src="pictures/macos/7.png" alt="drawing" width="500"/>
     </p>
