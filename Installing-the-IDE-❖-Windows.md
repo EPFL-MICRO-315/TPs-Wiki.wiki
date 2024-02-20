@@ -156,13 +156,7 @@ until a graphical installer should appear. Click on `Next >`
     - ⚠ **Look out for any error** (warnings can be ignored)
     - ⚠ **Keep an eye on the terminal** as it is likely to ask for a session password
     <p float="left">
-        <img src="pictures/macos/7.png" alt="drawing" width="500"/>
-    </p>
-    <p float="left">
-        <img src="pictures/macos/8.png" alt="drawing" width="500"/>
-    </p>
-    <p float="left">
-        <img src="pictures/macos/9.png" alt="drawing" width="500"/>
+        <img src="pictures/windows/InProgress.PNG" alt="drawing" width="500"/>
     </p>
 
 5. Once the progress bar is completed, you can click on `Finish`. Congratulations ! The IDE VSCode EPuck2 has been successfully installed 🥇
