@@ -1,21 +1,18 @@
 # Information
-- The installer was tested on Windows Pro 10 and 11;
+- The installer was tested on Windows Pro 10 and 11
 - Under Windows, the installer is the most complicated, using 3 parts, facilitating code development and maintenance, and essentially the user experience:
-    1. The **windows.bat** script allows to manage Group Polices: It will save and modify the PowerShell Policy in order to be able to launch Powershell scripts.
-    At the end it will restore the original Policy.
+    1. The **windows.bat** script allows to manage Group Polices: It will save and modify the PowerShell Policy in order to be able to launch Powershell scripts
+    At the end it will restore the original Policy
     It will launch 2 PowerShell scripts:
-    2. 2 Powershell scripts:
-        1. Downloaded **install-pyenv-win.ps1** script allows to install/update [PyEnv](https://github.com/pyenv-win/pyenv-win).
-        2. The internal **DoNotLaunchDirectly.ps1** script does these steps:
-        - Download Python 3.11.2
-        - Simulate **e-puck2** virtual Python environment (See [PyEnv basic](pyen-basic.md) for more details) dedicated for the TPs.
-        - Install many Python packages
-    3. And finally these 2 first parts allows to launch the graphic E-pcuk2 dev installer (Python scripts using QT)
+    2. Powershell scripts:
+        1. The script **install-pyenv-win.ps1** allowing the installation of [PyEnv](https://github.com/pyenv-win/pyenv-win)
+        2. The script **DoNotLaunchDirectly.ps1**, creating the **e-puck2** virtual Python 3.11.2 environment (See [PyEnv basic](pyen-basic.md) for more details) dedicated to the TPs
+    3. Graphical installer, setting up the E-puck2 IDE
 
 # 👉 Launching the installer
 - download the .zip of the setup program [here](https://github.com/EPFL-MICRO-315/Create_VSCode_e-puck2/archive/refs/tags/RefTag.zip)
 - extract the .zip (\<right-click\> - extract)
-- launch **with the Administrator rights** the **Create_VSCode_e-puck2-RefTag/windows.bat** script. The simplest way is to do a \<Right-click\> on this batch in the Windows Explorer then **Run as administrator**
+- launch **with the Administrator rights** the **Create_VSCode_e-puck2-RefTag/windows.bat** script. The simplest way is to do a \<Right-click\> on this batch in the Windows Explorer and **Run as administrator**
     <p float="left">
         <img src="pictures/windows/launch_as_admin.PNG" alt="drawing" width="300"/>
     </p>
