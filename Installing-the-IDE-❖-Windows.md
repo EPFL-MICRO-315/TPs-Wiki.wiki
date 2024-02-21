@@ -6,7 +6,7 @@
     It will launch 2 PowerShell scripts:
     2. Powershell scripts:
         1. The script **install-pyenv-win.ps1** allowing the installation of [PyEnv](https://github.com/pyenv-win/pyenv-win)
-        2. The script **DoNotLaunchDirectly.ps1**, creating the **e-puck2** virtual Python 3.11.2 environment (See [PyEnv basic](pyen-basic.md) for more details) dedicated to the TPs
+        2. The script **DoNotLaunchDirectly.ps1**, creating the **e-puck2** virtual Python 3.11.2 environment dedicated to the TPs
     3. Graphical installer, setting up the E-puck2 IDE
 
 # 👉 Launching the installer
