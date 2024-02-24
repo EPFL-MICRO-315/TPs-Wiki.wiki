@@ -46,22 +46,22 @@ Installation folder
  └── ...
 ```
 
-# 👷 Working folder Workplace_EPuck2
+# 👷 Working folder EPuck2_Workplace
 ## 📚 Libraries
-- The folder **Workplace_EPuck2/Lib** is meant to store every library used during the labs.
+- The folder **EPuck2_Workplace/Lib** is meant to store every library used during the labs.
 - However the port of GNU GCC, binutil and newlib C library for the ARM processor are stored under **InstallPath/EPuck2_Utils/arm_gcc_toolchain**.
 - The build system is a simple Makefile
 ## 🥼 Labs
-- Labs files and the mini-project will be stored under **Workplace_EPuck2/TPs**.
+- Labs files and the mini-project will be stored under **EPuck2_Workplace/TPs**.
 - One must checkout branches to switch between TP1_Exercise, TP1_Solution, ...
   - e.g:
     ```bash
     # Switch to the tp1's solution
     git checkout TP1_Solution
     ``` 
-- The **Workplace_EPuck2** folder's structure is the following:
+- The **EPuck2_Workplace** folder's structure is the following:
 ```
-Workplace_EPuck2
+EPuck2_Workplace
  │
  ├── Lib
  │   ├── e-puck2_main-processor         : Library used for TPs based on ChibiOS RTOS
