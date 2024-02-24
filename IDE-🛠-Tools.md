@@ -18,14 +18,16 @@
 Installation folder
  │
  ├── ...
- ├── EPuck2Tools
+ ├── EPuck2_Utils
  │   ├── Utils
  │   │   ├── STM32F407.svd	        : File required by gdb debugger in order to
  │   │   │                                interact with STM32F406's peripheral registers
  │   │   ├── e-puck2_main-processor.bin	: Binary of EPuck2 demo program
  │   │   ├── dfu-util.exe		: Programmer in DFU mode
  │   │   └── zadig-2.3.exe              : Tool installing usb drivers
- │   └── gcc-arm-none-eabi-7-2017-q4-major
+ │   ├── gnutools
+ │   ├── Monitor
+ │   └── arm_gcc_toolchain
  │       ├── ...
  │       ├── bin
  │       │   │
@@ -35,7 +37,7 @@ Installation folder
  │       │   ├── arm-none-eabi-gdb.exe	: Debugger
  │       │   └── ...
  │       └── ...
- ├── VSCode_EPuck2
+ ├── EPuck2_VSCode
  │   ├── ...
  │   ├── data
  │   │   ├── extensions			: Contains VSCode's extensions
@@ -47,7 +49,7 @@ Installation folder
 # 👷 Working folder Workplace_EPuck2
 ## 📚 Libraries
 - The folder **Workplace_EPuck2/Lib** is meant to store every library used during the labs.
-- However the port of GNU GCC, binutil and newlib C library for the ARM processor are stored under **InstallPath/EPuck2Tools/gcc-arm-none-eabi-7-2017-q4-major**.
+- However the port of GNU GCC, binutil and newlib C library for the ARM processor are stored under **InstallPath/EPuck2_Utils/arm_gcc_toolchain**.
 - The build system is a simple Makefile
 ## 🥼 Labs
 - Labs files and the mini-project will be stored under **Workplace_EPuck2/TPs**.
