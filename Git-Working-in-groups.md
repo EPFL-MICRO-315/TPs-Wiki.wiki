@@ -50,7 +50,7 @@ Supposing your group has dispatched the work among student1 and student2 by task
 - It makes sense in this case to create a branch for student1 and another for student2 respectively named `student1` and `student2`
 - There would still be a main branch named `main`
 - Once student1 is happy with his version, he merge his modifications with the branch `main`:
-  ```bash
-  $ git checkout main
-  $ git merge student1
-  ```
+  <div class="box">output console:<pre> 
+  git checkout main
+  git merge student1
+  </pre></div>
