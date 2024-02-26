@@ -46,62 +46,81 @@
   - on Linux and MacOS, launch any terminal you prefer
 - Let's start by creating a directory called GitIntro into the Workplace_EPuck2, then cd in it
   ```bash
-  $ mkdir GitIntro
-  $ cd GitIntro
+  mkdir GitIntro
+  cd GitIntro
+
   ```
-- Initiate a git repository by executing
+- Initiate a git repository:  by executing
   ```bash
-  $ git init
+  git init
+  
   ```
-  - This command creates a hidden folder named .git/ containing all the informations/history of the repository
+  - This command creates a hidden folder named .git/ containing all the informations/history of the repository. That's the local repository.
+
   ```bash
-  $ ls -a
+  ls -a
+
+  ```
+
+  <div class="box">output console:<pre> 
   ./  ../  .git/
-  ```
+  </pre></div>
+
 ## 👉 Your first commits
 - Let's create some files
   ```bash
-  # Creates a file named README.md with hello world written in it
-  $ echo "hello world" > README.md 
+  # Creates a file named README.md with hello world written in it
+  echo "hello world" > README.md
+
   ```
 - Now, stagge and commit the changes to the **local repository**
   ```bash
   # Add all the files and folder modified in the current directory and subdirectories ending with .md
-  $ git add *.md
+  git add *.md
   # Print the changes to be committed
-  $ git status
+  git status
+
+  ```
+
+  <div class="box">output console:<pre> 
   On branch master
-
+  
   No commits yet
-
+  
   Changes to be committed:
     (use "git rm --cached <file>..." to unstage)
           new file:   README.md
-  ```
+  </pre></div>
+
   ```bash
   # Use right commit message form
   # 'CommitMessage' instead "CommitMessage"
   # This will avoid interpretation's problems by git!!
-  $ git commit -m 'First commit!'
+  git commit -m 'First commit!'
+
   ```
 - Let's create some more files and make another commit
   ```bash
-  $ mkdir src
+  mkdir src
   # README.md will contains goodbye world
-  $ echo "goodbye world" > README.md
-  $ echo "//here is a text line" > src/text1.c
-  $ echo "//here is another text line" > src/text2.c
+  echo "goodbye world" > README.md
+  echo "//here is a text line" > src/text1.c
+  echo "//here is another text line" > src/text2.c
   # To add every file and folder modified in the current directory and subdirectories
-  $ git add *
-  $ git commit -m 'Created some files'
+  git add *
+  git commit -m 'Created some files'
+
   ```
+
 ## 👉 Rollback to a previous version
 - Let's now try to roll back to the latest commit
 - First list the previous commits made in the current branch
   ```bash
-  $ git log
+  git log
+
   ```
-  ```bash
+
+  <div class="box">output console:<pre> 
   commit 70680315a3116628e3c1ee48cd17682b1f8fb6c7 (HEAD -> master)
   Author: Marcus <marcus@epfl.ch>
   Date:   Mon Sep 12 13:07:57 2022 +0200
@@ -113,41 +132,50 @@
   Date:   Mon Sep 12 13:03:05 2022 +0200
 
       First commit!
-  ```
+  </pre></div>
+
   - the long string after **commit** is the commit's unique ID, in this case 0fb0af36998d734e94cc432a404ad72e09c639e6 (yours will be different)
 - Roll back to the first commit
+
   ```bash
-  $ git checkout 0fb0af36998d734e94cc432a404ad72e09c639e6
-  $ ls -a
-  $ cat README.md
+  git checkout 0fb0af36998d734e94cc432a404ad72e09c639e6
+  ls -a
+  cat README.md
+
   ```
   - You can see that the repo has now the same content it had when we did our first commit
 - Go back to the latest commit (the tip of the branch)
   ```
-  $ git checkout master
+  git checkout master
+
   ```
   - Verify with `ls` and `cat README.md`
+
 ## 👉 Another branch
 - Let's now create a branch
   ```bash  
    # Creates a new branch called "my_branch" and switches to it
-   $ git checkout -b my_branch
+  git checkout -b my_branch
+
   ```
   - You cans see with `ls` and `cat README.md` that this branch has the same content (files and folder) of the previous branch you were in before.
 - Let's go back to the master branch and commit some changes by some hypothetical indiviudal named Marcus
   ```bash
-  $ git checkout master
-  $ echo "void main(char argc, char **argv) {}" >> src/text1.c
-  $ git add *
-  $ git commit -m 'Marcus added the main function with arguments'
+  git checkout master
+  echo "void main(char argc, char **argv) {}" >> src/text1.c
+  git add *
+  git commit -m 'Marcus added the main function with arguments'
+
   ```
 - Let's go back to the my_branch branch and commit some changes by some hypothetical individual named Luisa
   ```bash
-  $ git checkout my_branch
-  $ echo "int main() {}" >> src/text1.c
-  $ git add *
-  $ git commit -m 'Luisa added the main function'
+  git checkout my_branch
+  echo "int main() {}" >> src/text1.c
+  git add *
+  git commit -m 'Luisa added the main function'
+
   ```
+
 ## 👉 Merge the branches
 - It's now time to merge the changes made by Luisa with the changes made by Marcus in the master branch
 
@@ -155,12 +183,15 @@
   ```bash
   git checkout master
   git merge my_branch
-  ```
-  ```bash
+
+  ````
+
+  <div class="box">output console:<pre> 
   Auto-merging src/text1.c
   CONFLICT (content): Merge conflict in src/text1.c
   Automatic merge failed; fix conflicts and then commit the result.
-  ```
+  </pre></div>
+
   - It's perfectly normal to have conflicts at this point, since Marcus and Luisa (2 hypothetical individuals) have modified the same file
 - To solve this conflict, we will be using VSCode, giving us a real better view.
 - Launch VSCode_EPuck2, open the folder ***GitIntro*** and select the file ***text1.c***.
