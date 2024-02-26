@@ -73,7 +73,7 @@
 - Identify the USB Serial Devices related to the e-puck2
     - 💡 unplug then plug again the USB cable to find by discriminating the serial ports of the e-puck2
 - Identify the ID of the port attributed to the e-puck2 devices: **GDB Server**, **Serial Monitor** or **e-puck2 STM32F407**
-    - 💡 open the properties and look for the property **Bus reported device description** under **Details**
+    - 💡 open the properties and look for the property **Bus reported device description** (**Description du bus signalée** en français) under **Details**
 <p align="left">
     <img src="pictures/presenting-epuck2/DeviceManager.png" width="800"/>
 </p>
