@@ -46,10 +46,10 @@ When you open VSCode EPuck2 for the first time, nothing is shown in the file exp
     <img src="pictures/interface_vscode_epuck2/extensions.PNG" alt="drawing" width="200"/>
 </p>
 
-### ⚠ Warning
-- The **Cortex-Debug** extension should **NOT** be updated to a version more recent than the 1.4.4.
-- In the case the extension version is not 1.4.4, you must change it by selecting the right one:
-<p float="left">
+>[!WARNING]
+>- The **Cortex-Debug** extension should **NOT** be updated to a version more recent than the 1.4.4.
+>- In the case the extension version is not 1.4.4, you must change it by selecting the right one:
+    <p float="left">
     <img src="pictures/interface_vscode_epuck2/extension_version.PNG" alt="drawing" width="900"/>
 </p>
 
