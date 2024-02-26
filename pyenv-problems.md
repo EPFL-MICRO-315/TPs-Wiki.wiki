@@ -17,11 +17,12 @@ export PATH="$PYENV_ROOT/bin:$PATH"
 eval "$(pyenv init --path)"
 ```
 
-Lastly, disable the base environment of conda. By doing this, conda will require a manual activation/deactivation of an environment before exposing a `python` executable.
+Lastly, disable the base environment of conda in a shell (bash, zsh, etc.). By doing this, conda will require a manual activation/deactivation of an environment before exposing a `python` executable.
 
 ```shell
-# disable init of env "base"
+# Execute the following command in a shell to disable the init of env "base"
 conda config --set auto_activate_base false
+
 ```
 
 If you activate any conda environmnt, you should still be able to see the right python version:
