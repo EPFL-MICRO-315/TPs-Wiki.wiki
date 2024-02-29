@@ -5,6 +5,7 @@
 You will find in this section the necessary to be able to test your robot and the work environment.
 
 Here are the various points concerning this subject:
+
 1. [Test Environment](#test-environment)
 2. [Demo program with ST Library](#demo-program-1)
 3. [Demo program with e-puck2_main-processor Library](#demo-program-2) communicating with `EPuckMonitor` application on the computer
@@ -72,7 +73,7 @@ This program allows to test the `e-puck2_main-processor` library
 - Now you are ready to test all the hardware features of your EPuck2 robot and the `e-puck2_main-processor` library too
 
 # DFU programming of F407
-The STM32F407 microcontroller (Later called F407) can be programmed through the programmer as is done in the 2 previous demonstrations; this is normally also the case during all TPs.
+The STM32F407 microcontroller (later called F407) can be programmed through the programmer as is done in the 2 previous demonstrations; this is normally also the case during all TPs.
 
 However, there are situations where this is not possible and the only alternative is to go through what is called DFU mode or [Device Firmware Upgrade (consult Wikipedia)](https://en.wikipedia.org/wiki/USB#Device_Firmware_Upgrade_mechanism).
 
@@ -90,14 +91,38 @@ If this problem persists after having:
 - retry to program
 
 then you must:
+
+#### 1) Boot in DFU mode
 - robot USB connected with the computer
 - turn off the robot
-- Press and hold the F407 Bootloader button
+- hold down the F407 Bootloader button
+  <p align="left">
+    <img src="pictures/testing-epuck2/F407-BootLoader-Button.jpg" width="300"/>
+  </p>
 - turn on the robot
 - you can now release the F407 Bootloader button
 - check that there is well a new device named `STM32 Bootloader`
->👉 Reminder: Under Windows this device can need to have his driver adapted. Consult [DFU-util - Adapt the Driver under Windows](Installing-the-IDE-%E2%9D%96-Windows#-dfu-util---adapt-the-driver)
 
+>[!WARNING] ONLY for Windows
+>You can see whether or not a driver is installed for the STM32 BOOTLOADER by opening the device manager and searching for **STM32 BOOTLOADER**
+>
+>⚠ The epuck2 must be connected and [booted in DFU mode](#1-boot-in-dfu-mode) to be able to check that.
+>
+><p float="left">
+>    <img src="pictures/windows/driver_issue.PNG" alt="drawing" width="700"/>
+></p>
+>
+>If there is a yellow warning you have to:
+>- go to your `InstallPath/EPuck2_Utils/Utils`
+>- run `zadig-2.3.exe`
+>- check that **STM32 BOOTLOADER** is selected
+>- select **libusbK (....)**
+>- click on `Reinstall Driver`
+><p float="left">
+>  <img src="pictures/windows/zadig.PNG" alt="drawing" width="700"/>
+></p>
+
+#### 2) Program by DFU
 - run the task `DFU EPuck-2-Main_Processor` in the group `User`
   <p align="left">
     <img src="pictures/testing-epuck2/DFU-SuccessfullyDone.png" width="800"/>

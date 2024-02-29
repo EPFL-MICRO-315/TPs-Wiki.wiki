@@ -158,6 +158,15 @@ until a graphical installer should appear. Click on `Next >`
 
 5. Once the progress bar is completed, you can click on `Finish`. Congratulations ! The IDE VSCode EPuck2 has been successfully installed 🥇
 
+
+
+# ⚠ First launch of the IDE
+When you first launch the IDE VSCode EPuck2, the windows firewall will alert you about some functionalities that has been blocked
+- click on **`cancel`**
+<p float="left">
+    <img src="pictures/windows/first_start.PNG" alt="drawing" width="700"/>
+</p>
+
 # 💡 Further readings
 - [IDE - Tools](IDE-%F0%9F%9B%A0-Tools)
 
