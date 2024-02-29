@@ -56,7 +56,7 @@ Enter **Yes** in order to accept to launch this batch in Administrator.
 </p>
 
 # 👉 Step 4
-- by default, the workplace folder is located at `C:/Users/`***UserName***`/Documents/Workplace_EPuck2`, it is however possible type another path if needed
+- by default, the workplace folder is located at `C:/Users/`***UserName***`/Documents/EPuck2_Workplace`, it is however possible type another path if needed
 - type *`y`* and **`enter`** to have shortcuts on the desktop and start menu
 - if the install script encounters no errors, the output should look something the pictures below
 <p float="left">

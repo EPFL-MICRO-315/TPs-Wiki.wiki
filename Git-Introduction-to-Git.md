@@ -38,13 +38,13 @@
 
 ## 👉 Create the directory and initiate Git
 - In this section, you will mostly use git through the git cli (command line interface) which will teach you the most basic of git operations
-- Launch a terminal in the Workplace_EPuck2 directory
+- Launch a terminal in the EPuck2_Workplace directory
   - on Windows, launch git bash (and not cmd or powershell) with right click in the right directory
     <p float="left">
       <img src="pictures/git/git_bash.PNG" alt="drawing" width="330"/>
     </p>
   - on Linux and MacOS, launch any terminal you prefer
-- Let's start by creating a directory called GitIntro into the Workplace_EPuck2, then cd in it
+- Let's start by creating a directory called GitIntro into the EPuck2_Workplace, then cd in it
   ```bash
   mkdir GitIntro
   cd GitIntro
@@ -246,7 +246,7 @@
     <img src="pictures/git/new_repo_3.PNG" alt="drawing" width="550"/>
   </p>
 ## 👉 Add a remote
-- Launch a terminal in the Workplace_EPuck2/GitIntro directory
+- Launch a terminal in the EPuck2_Workplace/GitIntro directory
   - on Windows, launch git bash (and not cmd or powershell) with right click in the right directory
     <p float="left">
       <img src="pictures/git/git_bash.PNG" alt="drawing" width="330"/>

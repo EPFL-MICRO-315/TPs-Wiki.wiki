@@ -6,7 +6,7 @@
     <p float="left">
       <img src="pictures/interface_vscode_epuck2/1.PNG" alt="drawing" width="800"/>
     </p>
-  - ⚠ There are 2 make and clean tasks on the picture because the opened folder (**Workplace_EPuck2/Lib**) has tasks for testing the **e-puck2_main-processor** and **ST** libraries
+  - ⚠ There are 2 make and clean tasks on the picture because the opened folder (**EPuck2_Workplace/Lib**) has tasks for testing the **e-puck2_main-processor** and **ST** libraries
 
 # 🚀 Launch debugging
 - First you must specify the port to which the gdb-server is connected, click [here](EPuck2-Communicating-with-the-EPuck2#identify-the-ports) for more info
@@ -18,7 +18,7 @@
     <p float="left">
       <img src="pictures/interface_vscode_epuck2/2.PNG" alt="drawing" width="800"/>
     </p>
-  - ⚠ There are 6 launch configurations on the picture because the opened folder (**Workplace_EPuck2/Lib**) has configurations for testing the **e-puck2_main-processor** and **ST** libraries
+  - ⚠ There are 6 launch configurations on the picture because the opened folder (**EPuck2_Workplace/Lib**) has configurations for testing the **e-puck2_main-processor** and **ST** libraries
   - And finally launch the selected configuration by pressing the green ▷ (`4`)
 
 # 🌌 Usage of the debugger

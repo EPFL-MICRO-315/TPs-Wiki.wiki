@@ -15,7 +15,7 @@ Here are the various points concerning this subject:
 Use the test environment in order to test your robot and the Library properly without being dependent or impacted by your code. The reference softwares and the tasks to perform these tests are in the `Lib` folder.
 
 - run `VSCode_EPuck2` application
-- open the folder `Lib`located in `Workplace_EPuck2`
+- open the folder `Lib`located in `EPuck2_Workplace`
 >👉 Reminder: The Library folder MUST be named `Lib`
 
 <p align="left">
