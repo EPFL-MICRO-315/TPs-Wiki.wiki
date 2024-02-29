@@ -15,17 +15,17 @@ Here are the various points concerning this subject:
 Use the test environment in order to test your robot and the Library properly without being dependent or impacted by your code. The reference softwares and the tasks to perform these tests are in the `Lib` folder.
 
 - run `VSCode_EPuck2` application
-- open the folder `Lib`located in `EPuck2_Workplace`
->👉 Reminder: The Library folder MUST be named `Lib`
+- open the folder `Lib` located in `EPuck2_Workplace`
+  > 👉 Reminder: The Library folder MUST be named `Lib`
 
-<p align="left">
-  <img src="pictures/testing-epuck2/1.PNG" width="800"/>
-  <img src="pictures/testing-epuck2/2.PNG" width="800"/>
-</p>
+  <p align="left">
+    <img src="pictures/testing-epuck2/1.PNG" width="800"/>
+    <img src="pictures/testing-epuck2/2.PNG" width="800"/>
+  </p>
 
 At that point, you should make sure that the serial port for debugging is correctly set in the `.vscode/settings.json`. Follow the instructions of the page [Identify the ports](EPuck2-Communicating-with-the-EPuck2#identify-the-ports).
 
-# Demo program 1
+### 1. Demo program 1
 This program allows to test the `ST libary`
 
 - in the group `Project ST` run the task `Make`
@@ -43,21 +43,24 @@ This program allows to test the `ST libary`
 - run the program by pressing `Continue` (the blue `|▶`) OR press `F5`
 - 4 Red LEDs on the EPuck2 robot should now be blinking
 
-# Demo program 2
+### Demo program 2
 This program allows to test the `e-puck2_main-processor` library
 - in the group `Project e-puck2_main-processor` run the task `Make`
+
   <p align="left">
     <img src="pictures/testing-epuck2/5.PNG" width="800"/>
   </p>
 
 - go in the `Run and Debug` tab
-- select `BMP e-puck2_main-processor launch to main` in the launch configuration choice box
+- select but not run now `BMP e-puck2_main-processor launch to main` in the launch configuration choice box
+
   <p align="left">
     <img src="pictures/testing-epuck2/6.PNG" width="800"/>
   </p>
 
-- make sure the EPuck's selector position is on `8` before to run the program
-  <p align="center">
+- make sure the EPuck's selector is on position `8` before to run the program
+
+  <p align="left">
     <img src="pictures/testing-epuck2/Epuck2-Selector.jpg" width="200"/>
   </p>
 
@@ -66,18 +69,22 @@ This program allows to test the `e-puck2_main-processor` library
 - go back to `Explorer` tab and run the task `Run EPuckMonitor` from the group `User`
 - connect to the right COM port corresponding to **`STM32F407`**
     - for more info, check this page [identify the ports](EPuck2-Communicating-with-the-EPuck2#identify-the-ports)
+
   <p align="left">
     <img src="pictures/testing-epuck2/9.PNG" width="800"/>
     <img src="pictures/testing-epuck2/8.PNG" width="800"/>
   </p>
+
 - Now you are ready to test all the hardware features of your EPuck2 robot and the `e-puck2_main-processor` library too
 
 # DFU programming of F407
+
 The STM32F407 microcontroller (later called F407) can be programmed through the programmer as is done in the 2 previous demonstrations; this is normally also the case during all TPs.
 
 However, there are situations where this is not possible and the only alternative is to go through what is called DFU mode or [Device Firmware Upgrade (consult Wikipedia)](https://en.wikipedia.org/wiki/USB#Device_Firmware_Upgrade_mechanism).
 
 This can sometimes happen when the last programmed code is running hazy and the programmer can no longer properly control the F407. In this case the following message is displayed in the DEBUG CONSOLE output:
+
   <p align="left">
     <img src="pictures/testing-epuck2/AttachingToRemoteTargetFailed.png" width="800"/>
   </p>
@@ -93,37 +100,46 @@ If this problem persists after having:
 then you must:
 
 #### 1) Boot in DFU mode
+
 - robot USB connected with the computer
 - turn off the robot
 - hold down the F407 Bootloader button
+
   <p align="left">
     <img src="pictures/testing-epuck2/F407-BootLoader-Button.jpg" width="300"/>
   </p>
+
 - turn on the robot
 - you can now release the F407 Bootloader button
 - check that there is well a new device named `STM32 Bootloader`
 
->[!WARNING] ONLY for Windows
->You can see whether or not a driver is installed for the STM32 BOOTLOADER by opening the device manager and searching for **STM32 BOOTLOADER**
+>[!WARNING]
 >
->⚠ The epuck2 must be connected and [booted in DFU mode](#1-boot-in-dfu-mode) to be able to check that.
+> ONLY for Windows
 >
-><p float="left">
->    <img src="pictures/windows/driver_issue.PNG" alt="drawing" width="700"/>
-></p>
+> You can see whether or not a driver is installed for the STM32 BOOTLOADER by opening the device manager and searching for **STM32 BOOTLOADER**
 >
->If there is a yellow warning you have to:
->- go to your `InstallPath/EPuck2_Utils/Utils`
->- run `zadig-2.3.exe`
->- check that **STM32 BOOTLOADER** is selected
->- select **libusbK (....)**
->- click on `Reinstall Driver`
-><p float="left">
->  <img src="pictures/windows/zadig.PNG" alt="drawing" width="700"/>
-></p>
+> ⚠ The epuck2 must be connected and [booted in DFU mode](#1-boot-in-dfu-mode) to be able to check that.
+>
+> <p float="left">
+>   <img src="pictures/windows/driver_issue.PNG" alt="drawing" width="700"/>
+> </p>
+>
+> If there is a yellow warning you have to:
+> - go to your `InstallPath/EPuck2_Utils/Utils`
+> - run `zadig-2.3.exe`
+> - check that **STM32 BOOTLOADER** is selected
+> - select **libusbK (....)**
+> - click on `Install Driver`
+>
+> <p float="left">
+>   <img src="pictures/windows/zadig.PNG" alt="drawing" width="700"/>
+> </p>
 
 #### 2) Program by DFU
-- run the task `DFU EPuck-2-Main_Processor` in the group `User`
+
+- run the user task `DFU EPuck-2-Main_Processor`
+
   <p align="left">
     <img src="pictures/testing-epuck2/DFU-SuccessfullyDone.png" width="800"/>
   </p>
