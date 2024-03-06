@@ -294,8 +294,8 @@ git branch <branch-name>: Create a branch from your current location
 - `git diff --staged`: diff of what is staged but not yet committed
 - `git merge <branch>`: merge the specified branch’s history into the current one
 - `git reset –-hard <commit>`: clear staging area, rewrite working tree from specified commit
-- `git config –global user.name “<username>”`: set a name that is identifiable for credit when review version history
-- `git config –global user.email “<email>”`: set an email that will be associated with each history marker
+- `git config -–global user.name “<username>”`: set a name that is identifiable for credit when review version history
+- `git config -–global user.email “<email>”`: set an email that will be associated with each history marker
 - `.gitignore`: a file specifying any file/folder to be ignored when staging modifications
 - `origin`: name given by default to the remote from which the repo was cloned.
 
