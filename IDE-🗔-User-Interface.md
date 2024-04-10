@@ -60,7 +60,9 @@ When you open VSCode EPuck2 for the first time, nothing is shown in the file exp
 3. The extension will ask for you to sign-in with your Github account
 
 ## Usage 💡
-- Copilot works out of the box, tutorial here: [Get to know GitHub Copilot in VS Code and be productive](https://www.youtube.com/watch?v=jXp5D5ZnxGM) 
+Here is a short video showing how to use this exciting tool!
+[![Get to know GitHub Copilot in VS Code and be productive](https://img.youtube.com/vi/jXp5D5ZnxGM/0.jpg)](https://www.youtube.com/watch?v=jXp5D5ZnxGM)
+
 
 # 💡 Further readings
 - [VSCode documentation](https://code.visualstudio.com/docs) ***`New`***
