@@ -16,6 +16,7 @@
 - [Motor](EPuck2-Motor) - `TP2`
 - [Camera](EPuck2-Camera) - `TP4`
 - [Bluetooth](EPuck2-Bluetooth) - `TP4`
+- [Microphones](EPuck2-Microphones) -`TP5`
 
 # 🐈 Git
 - [Introduction to Git](Git-Introduction-to-Git) - `TPIntro`
