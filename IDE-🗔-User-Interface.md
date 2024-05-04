@@ -53,5 +53,16 @@ When you open VSCode EPuck2 for the first time, nothing is shown in the file exp
     <img src="pictures/interface_vscode_epuck2/extension_version.PNG" alt="drawing" width="900"/>
 </p>
 
+# Github Copilot 🔍
+## 👉 Installation
+1. Claim the Student Developper Pack: [https://education.github.com/pack](https://education.github.com/pack)
+2. Install the VSCode extensions `Github Copilot` and `Github Copilot Chat` within the `EPuck2 VSCode IDE`
+3. The extension will ask for you to sign-in with your Github account
+
+## Usage 💡
+Here is a short video showing how to use this exciting tool!
+[![Get to know GitHub Copilot in VS Code and be productive](https://img.youtube.com/vi/jXp5D5ZnxGM/0.jpg)](https://www.youtube.com/watch?v=jXp5D5ZnxGM)
+
+
 # 💡 Further readings
 - [VSCode documentation](https://code.visualstudio.com/docs) ***`New`***
