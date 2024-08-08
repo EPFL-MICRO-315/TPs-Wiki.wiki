@@ -8,7 +8,7 @@ Normally, you have your repository locally on your computer, but not necessarily
 >Moreover, once removed from the EPFL-MICRO-315 organization, you will lose access to all private repositories, including:
 >
 >- [EPFL-Micro-315/TPs-Student](https://github.com/EPFL-MICRO-315/TPs-Student): your `reference` remote;
->- [EPFL-Micro-315/TPs-PrivateWiki](https://github.com/EPFL-MICRO-315/TPs-Student/wiki): the private part of the wiki for the course. You will then need to use the wiki via https://github.com/EPFL-MICRO-315/TPs-Wiki.
+>- [EPFL-Micro-315/TPs-Student/Wiki](https://github.com/EPFL-MICRO-315/TPs-Student/wiki): the private part of the wiki for the course. You will then need to use the public wiki via https://github.com/EPFL-MICRO-315/TPs-Wiki/wiki.
 
 >[!IMPORTANT]
 >If you want to sync up your work nicely or keep a trace of the labs for future reference, we encourage you to do a backup **before 30th June**. To do this, the following steps need to be taken:
