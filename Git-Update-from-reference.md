@@ -8,14 +8,14 @@ If you follow the TP instructions by browsing the README.md file of the relevant
 In fact, all this is just the common situation in any code development and version management for which Git provides real help. It’s exactly the same problem that appears when at least two people work together and each person does their own work and then share the work through a common repository.
 
 In both cases you should check regularly:
-- On your `origin` remote if there have been any changes from your partner;
-- Sometime if you are interested (or curious) or **when we ask you**, on the [`reference`](https://github.com/MICRO-315/TPs-Student) remote if there have been any changes to fetch
+- On your `origin` remote if there have been any changes from your partner.
+- Sometime if you are interested (or curious) or **when we ask you**, on the [`reference`](https://github.com/MICRO-315/TPs-Student) remote if there have been any changes to fetch.
 
 In both cases, you should apply the right merge and it will be up to you to decide what you agree to take.
 
 # ⚠ Pre-requisit
 
-You must first be sure to have added the remote `reference` to your local repository. Click [here](Git-Setting-up-git-for-TPs) should it not be the case.
+You must first be sure to have added the remote `reference` to your local repository. Check [Setting up git for TPs](Git-Setting-up-git-for-TPs) if it's not the case.
 
 # 👉 Fetch from all remotes
 Get in the habit of taking often a `fetch from all the remotes` in order to recover **all new available** branches ***with their updated position***, `branches being alive !!`
@@ -24,4 +24,4 @@ Get in the habit of taking often a `fetch from all the remotes` in order to reco
       <img src="pictures/git/2.PNG" alt="drawing" width="900"/>
   </p>
 
-As already explained in [Fetching Exercises and Solutions](Git-Fetching-Exercises-Solutions), this operation, equivalent to the command `git fetch --all`, does not change the code of your Worspace, nor adds the new branches locally or on your repository but it allows you to see if any modification was done on any remotes and if it was relevant to take it in account quickly. From `reference` remote it could be important if there are changes on the same branch you are working on locally. Perhaps you must quicly apply these modifications.
+As already explained in [Fetching Exercises and Solutions](Git-Fetching-Exercises-Solutions), this operation, equivalent to the command `git fetch --all`, does not change the code of your Worspace, nor adds the new branches locally or on your repository but it allows you to see if any modification was done on any remotes and if it was relevant to take it in account quickly. From `reference` remote it could be important if there are changes on the same branch you are working on locally. Perhaps you must quickly apply these modifications.

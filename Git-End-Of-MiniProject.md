@@ -7,7 +7,7 @@ Normally, you have your repository locally on your computer, but not necessarily
 >
 >Moreover, once removed from the EPFL-MICRO-315 organization, you will lose access to all private repositories, including:
 >
->- [EPFL-Micro-315/TPs-Student](https://github.com/EPFL-MICRO-315/TPs-Student): your `reference` remote;
+>- [EPFL-Micro-315/TPs-Student](https://github.com/EPFL-MICRO-315/TPs-Student): your `reference` remote.
 >- [EPFL-Micro-315/TPs-Student/Wiki](https://github.com/EPFL-MICRO-315/TPs-Student/wiki): the private part of the wiki for the course. You will then need to use the public wiki via https://github.com/EPFL-MICRO-315/TPs-Wiki/wiki.
 
 >[!IMPORTANT]
@@ -26,14 +26,15 @@ git fetch reference
 git pull reference
 
 ```
-- create an empty GitHub repository on your profile, and save your work there. From your TPs folder:
+- remove the link with the reference repository and rename the link with the origin repository, as both of them will be not anymore reachable. From your TPs folder:
 ```shell
 git remote remove reference
 git remote rename origin old_origin
 
 ```
 
-- Replace `your_username` and `your_repository_name`
+- create a new `your_repository_name` GitHub repository on your profile (from github.com/your_username in a browser), and save your work there. Replace `your_username` and `your_repository_name`. From your TPs folder:
+
 <div class="box"><pre>
 git remote add origin https://github.com/your_username/your_repository_name.git 
 </pre></div>
