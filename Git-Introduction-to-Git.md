@@ -33,7 +33,7 @@
 
 # 🔌 Initiate a git repository locally
 ## ⚠ Pre-requist
-- For students participating in TPs: Install [EPuck2 IDE](https://github.com/EPFL-MICRO-315/TPs-Student/tree/TPIntro_Exercise#part-1---integrated-development-environment-ide)
+- For students participating in TPs: Install [EPuck2 IDE](https://github.com/EPFL-MICRO-315/TPs-Student/tree/TPIntro_Exercise#part-2---integrated-development-environment-ide)
 - Else consult `Installing the IDE` coresponding to your OS in the Wiki Sidebar
 
 ## 👉 Create the directory and initiate Git
