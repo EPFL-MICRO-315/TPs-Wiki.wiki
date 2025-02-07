@@ -31,31 +31,32 @@
 - a **remote** is a repository hosted on a server, in opposite with the **local repository** hosted on your computer (thus only accessible by you)
 - it is possible to have multiple **remotes** linked to one **local repository**, giving the ability to push/pull/fetch to/from a specific repository
 
-# 🔌 Initiate a git repository locally
-## ⚠ Pre-requist
-- For students participating in TPs: Install [EPuck2 IDE](https://github.com/EPFL-MICRO-315/TPs-Student/tree/TPIntro_Exercise#part-1---integrated-development-environment-ide)
-- Else consult `Installing the IDE` coresponding to your OS in the Wiki Sidebar
+# 📂 In practice: local git repositories (CLI)
 
-## 👉 Create the directory and initiate Git
-- In this section, you will mostly use git through the git cli (command line interface) which will teach you the most basic of git operations
+## ⚠ Pre-requisit
+While this section majoritarly makes use of git through Command Line Interface (CLI), some git commands are completed in VSCode. 
+- For students participating in the labs of MICRO-315: Install [EPuck2 IDE](https://github.com/EPFL-MICRO-315/TPs-Student/tree/TPIntro_Exercise?tab=readme-ov-file#part-1---installation-of-tools-required-for-the-labs-and-mini-project);
+- Else consult `Installing the IDE` coresponding to your OS in the Wiki Sidebar.
+
+## 👉 Initialising a git directory
 - Launch a terminal in the EPuck2_Workplace directory
   - on Windows, launch git bash (and not cmd or powershell) with right click in the right directory
     <p float="left">
       <img src="pictures/git/git_bash.PNG" alt="drawing" width="330"/>
     </p>
   - on Linux and MacOS, launch any terminal you prefer
-- Let's start by creating a directory called GitIntro into the EPuck2_Workplace, then cd in it
+- If needed, create a new directory into the EPuck2_Workplace, then move into it
   ```bash
   mkdir GitIntro
   cd GitIntro
 
   ```
-- Initiate a git repository:  by executing
+- Initiate a git repository:
   ```bash
   git init
   
   ```
-  - This command creates a hidden folder named .git/ containing all the informations/history of the repository. That's the local repository.
+  - This command creates a hidden folder named .git/ containing all the informations/history of the repository that git needs or uses to handle its versioning control.
 
   ```bash
   ls -a
@@ -66,17 +67,26 @@
   ./  ../  .git/
   </pre></div>
 
-## 👉 Your first commits
-- Let's create some files
+## 👉 Commits
+- Assume you have created some files, for example:
   ```bash
   # Creates a file named README.md with hello world written in it
   echo "hello world" > README.md
+  # Creates a file named text1.c in a folder names src, and writes "//here is a text line" in the file
+  echo "//here is a text line" > src/text1.c
 
   ```
-- Now, stagge and commit the changes to the **local repository**
+- Check the current status of your git repository
   ```bash
-  # Add all the files and folder modified in the current directory and subdirectories ending with .md
+
+  git status
+  ```
+- In preparation of the commit, stage all the files that you would like to include in your commit
+  ```bash
+  # To add all the files and folder modified in the current directory and subdirectories ending with .md
   git add *.md
+  # To add every file and folder modified in the current directory and subdirectories
+  git add *
   # Print the changes to be committed
   git status
 
@@ -90,30 +100,18 @@
   Changes to be committed:
     (use "git rm --cached <file>..." to unstage)
           new file:   README.md
+          new file:   src/text1.c
   </pre></div>
 
-  ```bash
-  # Use right commit message form
-  # 'CommitMessage' instead "CommitMessage"
-  # This will avoid interpretation's problems by git!!
-  git commit -m 'First commit!'
 
-  ```
-- Let's create some more files and make another commit
+- Once you are content with the staged files/modifications, commit those to the **local repository**
+
   ```bash
-  mkdir src
-  # README.md will contains goodbye world
-  echo "goodbye world" > README.md
-  echo "//here is a text line" > src/text1.c
-  echo "//here is another text line" > src/text2.c
-  # To add every file and folder modified in the current directory and subdirectories
-  git add *
-  git commit -m 'Created some files'
+  git commit -m 'Commit message, appears anywhere the commits are listed'
 
   ```
 
-## 👉 Rollback to a previous version
-- Let's now try to roll back to the latest commit
+## 👉 Checking out between commits
 - First list the previous commits made in the current branch
   ```bash
   git log
@@ -134,41 +132,50 @@
       First commit!
   </pre></div>
 
-  - the long string after **commit** is the commit's unique ID, in this case 0fb0af36998d734e94cc432a404ad72e09c639e6 (yours will be different)
-- Roll back to the first commit
+  - the long string after **commit** is the commit's unique ID/hash, in this case 0fb0af36998d734e94cc432a404ad72e09c639e6 (yours will be different)
+- To roll back to a given commit
 
   ```bash
   git checkout 0fb0af36998d734e94cc432a404ad72e09c639e6
   ls -a
-  cat README.md
 
   ```
-  - You can see that the repo has now the same content it had when we did our first commit
-- Go back to the latest commit (the tip of the branch)
+  - The repository will now have the same content it had at the time of the commit
+- To return to the latest commit on branch master (the tip of the branch)
   ```
   git checkout master
 
   ```
-  - Verify with `ls` and `cat README.md`
 
-## 👉 Another branch
-- Let's now create a branch
+## 👉 Branches
+- To create a branch
   ```bash  
-   # Creates a new branch called "my_branch" and switches to it
+  # Creates a new branch called "my_branch" and switches to it
   git checkout -b my_branch
 
   ```
-  - You cans see with `ls` and `cat README.md` that this branch has the same content (files and folder) of the previous branch you were in before.
-- Let's go back to the master branch and commit some changes by some hypothetical indiviudal named Marcus
+    - You can see with `ls` that this branch has the same content (files and folder) of the branch you were in before
+
+- To switch between branches
+  ```bash  
+  # Switches to the branch master, if it exists.
+  # The checkout command is very general as it can also be used to checkout to specific commits
+  git checkout master
+  # Switches to the branch master, if it exists.
+  # The switch command is specific to branches and can be used for better clarity.
+  git switch master
+
+  ```
+
+## 👉 Merging branches
+- Suppose you have the following changes between two branches:
+
   ```bash
   git checkout master
   echo "void main(char argc, char **argv) {}" >> src/text1.c
   git add *
   git commit -m 'Marcus added the main function with arguments'
 
-  ```
-- Let's go back to the my_branch branch and commit some changes by some hypothetical individual named Luisa
-  ```bash
   git checkout my_branch
   echo "int main() {}" >> src/text1.c
   git add *
@@ -176,76 +183,78 @@
 
   ```
 
-## 👉 Merge the branches
-- It's now time to merge the changes made by Luisa with the changes made by Marcus in the master branch
+- To merge the changes made by Luisa with the changes made by Marcus in the master branch:
 
-    ⚠ ***That's IMPORTANT to be on the branch (checkout) where the merge must by applied BEFORE to merge!!***
+    ⚠ ***It is IMPORTANT to be on the branch where the merge must by applied BEFORE merging!!***
   ```bash
-  git checkout master
+  git checkout master # Because we want the result to be on master
   git merge my_branch
 
   ````
-
+- Either your merge will be completed, or you might have conflicts:
   <div class="box">output console:<pre> 
   Auto-merging src/text1.c
   CONFLICT (content): Merge conflict in src/text1.c
   Automatic merge failed; fix conflicts and then commit the result.
   </pre></div>
 
-  - It's perfectly normal to have conflicts at this point, since Marcus and Luisa (2 hypothetical individuals) have modified the same file
-- To solve this conflict, we will be using VSCode, giving us a real better view.
-- Launch VSCode_EPuck2, open the folder ***GitIntro*** and select the file ***text1.c***.
+  - It's perfectly normal to have conflicts when the same file has been modified differently on the two branches
+- Solving merge conflicts can be done easily through VSCode, as it offers a much better view over the files
+- Launch VSCode_EPuck2, open your git folder, and you should see "!" marks next to some of your files or foders
 
     <p float="left">
       <img src="pictures/git/git_merge1.PNG" alt="drawing" width="700"/>
     </p>
 
   - As you can see:
-    - Markup `1` indicates that there is change in the folder src
-    - Markup `2` indicates that there is 1 "problem"
-    - Markup `3` confirms that there is 1 conflict
+    - Markup `1` indicates that there is change in the folder src;
+    - Markup `2` indicates that there is 1 "problem";
+    - Markup `3` confirms that there is 1 conflict.
 - Click on `Resolve in Merge Editor`
 
     <p float="left">
       <img src="pictures/git/git_merge2.PNG" alt="drawing" width="700"/>
     </p>
 
-  - As you can see:
-    - Markup `A` indicates that tab for the file `text1.c` is now in mode `Merging`, giving 3 "sub-tabs"
-    - Sub-tab `1` containing the incoming branch to merge: `my_branch` 
-    - Sub-tab `2` contanining the branch where the merge must be applied: `master` 
-    - Sub-tab `3` displaying the result of the merge, at this time everything except the conflict parts.
-- In our example the right code should be a mix between both: The type of main function should be `int` but the function should have arguments.
-- Then you can click on `Accept Combination` above the conflictual code in sub-tab `1` or `2`
-- In the sub-tab `3`, you can see the actual result and you can add further modifications in order to obtain the right final code as below:
+  - Markup `A` indicates that the file `text1.c` is now in mode `Merging`, now displaying 3 "sub-tabs":
+  - Sub-tab `1` contains the incoming branch to merge: `my_branch` in our case; 
+  - Sub-tab `2` contains the branch where the merge must be applied: `master` in our case;
+  - Sub-tab `3` displays the result of the merge, at this time everythin except the conflictual sections of the code.
+- In our example the right code should be a mix between both: The type of main function should be `int` but the function should have arguments. To mix both changes, click `Accept Combination` above the conflictual code in sub-tab `1` or `2`. If you want to confirm changes from one or the other branch, click on `Accept Current` or `Acept Incoming`;
+- The sub-tab `3` displays the actual result, and it accepts manual modifications for you to obtain the right final code as below:
 
     <p float="left">
       <img src="pictures/git/git_merge2b.PNG" alt="drawing" width="700"/>
     </p>
-- Click on `Complete Merge` when the result of the merge is satisfactory 
+- Once the result is satisfactory, the `Complete Merge` button can be pressed to validate the changes; 
     <p float="left">
       <img src="pictures/git/git_merge3.PNG" alt="drawing" width="700"/>
     </p>
-  - The result of the merge being a commit, it is possible to change its default message, then click on `Commit`
-- The merge is now complete, let's see the result in repository graph
+
+  - The result of the merge being a commit, it is possible to change its default message;
+  - Finally, clicking `Commit` will locally commit the merge.
+- Once the merge is comitted, it appears in the repository git graph:
     <p float="left">
       <img src="pictures/git/git_graph.PNG" alt="drawing" width="700"/>
     </p>
 
-# 🌍 Create a git repository on Github
-## ⚠ Pre-requist
+# 🌍 In practice: GitHub repositories
+## ⚠ Pre-requisit
 - Own a Github account
 
-## 👉 Create a repository
-- Log in with your account on https://github.com/, select `Repositories`tab and click on `New`
+## 👉 Creating a GitHub repository
+- Once logged in on https://github.com/, repositories can be created eiher from your profile or from an organization by clicking the `Repositories`tab then clikcing `New`;
   <p float="left">
     <img src="pictures/git/new_repo_1.PNG" alt="drawing" width="550"/>
   </p>
-- Choose a name for your repository and click on `Create repository` 
   <p float="left">
     <img src="pictures/git/new_repo_3.PNG" alt="drawing" width="550"/>
   </p>
-## 👉 Add a remote
+
+- You need to provide a repository name, visibility and preconfigurations such as a .gitignore template, README file and license.
+
+## 👉 Adding a GitHub repository as a remote to a local git directory
+When working on a local git project, you may want to share your code with others for collaboration. To do this, you need to link your local git directory with a ```remote``` GitHub repository. To do this:
 - Launch a terminal in the EPuck2_Workplace/GitIntro directory
   - on Windows, launch git bash (and not cmd or powershell) with right click in the right directory
     <p float="left">
@@ -259,18 +268,16 @@
   # Push all branches to the remote origin
   git push -u origin --all
   ```
-- Verify the content of GitIntro is now on github
+- The GitHub repository should now contain the content of your local git directory:
   <p float="left">
     <img src="pictures/git/repo_github.PNG" alt="drawing" width="550"/>
   </p>
 
   - 💡 `1` Here you can select and manage branches
-  - 💡 `2` Here you can see the content of the selected branch or commit
-- You can now clone your repository wherever you want
+  - 💡 `2` Here you can see the content of the selected branch/commit
+- The git project can now be clone wherever you want by using the command:
   ```bash
-  # Go to the WorkplaceEPuck2
-  cd ../
-  # Clone the repository into GitIntroCopy folder
+  # Clone the repository into a new folder called GitIntroCopy
   git clone https://github.com/<<username>>/GitIntro.git GitIntroCopy
   ```
 
@@ -308,7 +315,7 @@ git branch <branch-name>: Create a branch from your current location
 - `ls -a`: display the content of the current directory, display also the hidden files/folders
 
 # 💡 Further readings
+- [git - git in VSCode](https://code.visualstudio.com/docs/sourcecontrol/overview) ***` Highly recommended !`***
 - [git - the simple guide](https://rogerdudler.github.io/git-guide/)
 - [git - guides](https://github.com/git-guides)
-- [git - git in VSCode](https://code.visualstudio.com/docs/sourcecontrol/overview)  ***`New`***
 

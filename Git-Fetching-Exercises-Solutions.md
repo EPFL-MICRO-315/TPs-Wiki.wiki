@@ -1,15 +1,17 @@
 # 🐈 Introduction
-This page introduces how to fetch the lab exercises and their corresponding solutions from the reference repository on GitHub.
-  - the lab solution will be released 1 week after you started working on the corresponding exercise.
-  - thus, you won't have a local of the solutions (neither of the exercises but the first one) when you first clone your repository during the week of the introduction lab.
-  - to acquire the new exercises and/or solutions, you will have to regularly fetch the reference repository https://github.com/MICRO-315/TPs-Student/ to download the solutions or the new exercises.
+This page explains how to fetch the lab exercises and their corresponding solutions from the reference repository on GitHub. This is typically done through fetching a new remote branch and pulling its content locally. Few notes:
+  - The lab solutions will be released 1 week after you started working on the corresponding exercise;
+  - On week 1, you won't have a local copy of the solutions nor the exercises when you first clone your repository;
+  - To acquire the new exercises and/or solutions, you will have to regularly fetch the reference repository https://github.com/MICRO-315/TPs-Student/ to download the solutions or the new exercises, as explained in this wiki.
 
 
 # ⚠ Pre-requisit
-You must first be sure to have added the remote `reference` to your local repository. Click [here](Git-Setting-up-git-for-TPs) should it not be the case.
+Make sure you have followed the procedure of [setting up git for the labs](https://github.com/EPFL-MICRO-315/TPs-Student/wiki/Git-Setting-up-git-for-TPs). You should now have a local git directory and added the remote `reference` to your local repository.
 
-# 👉 Steps to follow
-- First, `Fetch From All Remotes` in order to fetch all new available branches;
+This wiki uses the git extension of VSCode to handle git commands more easily. Make sure you're comfortable with [basic git methodology](Git-Introduction-to-Git) and its [handling in VSCode](https://code.visualstudio.com/docs/sourcecontrol/overview).
+
+# 👉 Fetching and pulling remote branches
+- First, `Fetch From All Remotes` in order to fetch all new available branches on all remotes (in your case there should be two remotes: origin and reference);
   <p float="left">
       <img src="pictures/git/2.PNG" alt="drawing" width="900"/>
   </p>
@@ -18,8 +20,8 @@ You must first be sure to have added the remote `reference` to your local reposi
     <img src="pictures/git/git_change_upstream/checkout.png" alt="drawing" width="900"/>
     <img src="pictures/git/git_change_upstream/checkoutbranch.png" alt="drawing" width="900"/>
   </p>
-- Checkout to the new branch that you would like have locally, here `TP2_Exercise` for the sake of illustration;
-- ⚠ Add **ASAP** the new branch to your own `origin` remote repo: push that branch **ONLY** to `origin` remote with `upstream` enabled: 
+- Checkout to the new branch that you would like have locally, here `TP2_Exercise` for the sake of illustration. If it is the first time you checkout on this branch, git will ask you to name the local branch: we recommend to leave it as is.
+- ⚠ Now that you have the branch locally, add it **ASAP** to your own `origin` remote repository: push that branch **ONLY** to `origin` remote with `upstream` enabled: 
   - Go to the git graph
     <p float="left">
       <img src="pictures/git/git_change_upstream/gitgraph.png" alt="drawing" width="900"/>
@@ -36,22 +38,24 @@ You must first be sure to have added the remote `reference` to your local reposi
     <p float="left">
       <img src="pictures/git/git_change_upstream/pushverify.png" alt="drawing" width="900"/>
     </p>
+  - Doing this is important to avoid having two different branches on your remote from the two group members.
 
-This example shows the steps for TP2_Exercise but those will be the same for `TPx_Exercise`, `TPx_Solution` or any other branch that you can fetch from `reference` repo.
+This example shows the steps for TP2_Exercise but those will be the same for `TPx_Exercise`, `TPx_Solution` or any other branch that you can fetch from `reference` GitHub repository.
 
-# Compare your code with the solution
+# Comparing your code with the solution
+You can compare your code with the one in the solution through VSCode's compare tool.
 - In the Source Control tab, click on the `View Git Graph` button;
   <p float="left">
     <img src="pictures/git/42.PNG" alt="drawing" width="900"/>
   </p>
-- Holding `Ctrl` or `Cmd` key, select the 2 branches to be compared. You must select the commit title, on the right hand-side of the branch's box;
+- Hold `Ctrl` (Windows) or `Cmd` (UNIX) key and click on the 2 branches to be compared. ⚠ You must select the commit title, on the right hand-side of the branch's box;
     - e.g: **TP1_Solution** with **TP1_Exercise**
   <p float="left">
     <img src="pictures/git/5.PNG" alt="drawing" width="900"/>
   </p>
 - A list of files that are different across the 2 commits are generated;
-- You can now open and see the differences between any of these files just by clicking on them;
-- Below is what you might see when checking the differences in the **main.c** file, and apparently the left panel contains the oldest version of the 2 files.
+- You can open and see the differences between any of these files just by clicking on them;
+- Below is what you might see when checking the differences in the **main.c** file.
   <p float="left">
     <img src="pictures/git/8.PNG" alt="drawing" width="900"/>
   </p>
