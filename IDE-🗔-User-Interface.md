@@ -1,29 +1,39 @@
 # 🔰 **First start**
-- On the first start, VSCode EPuck2 should something likes this:
+On the first start, VSCode EPuck2 should lock something likes this:
 <p float="left">
     <img src="pictures/interface_vscode_epuck2/first_start.PNG" alt="drawing" width="900"/>
 </p>
 
-- On the left is a bar containing 5 tabs :
-  1. File explorer tab
-  2. Search tab
-  3. Source control (Git) tab
-  4. Run and debug tab
-  5. Extensions tab
-  6. Information bar
-  7. Editing area
-- Let's now do a quick tour of the IDE
+On the left is a bar containing 5 tabs:
+
+  1. **`File explorer tab`**
+  2. **`Search tab`**
+  3. **`Source control (Git) tab`**
+  4. **`Run and debug tab`**
+  5. **`Extensions tab`**
+
+On the bottom is an:
+
+  6. **`Information bar`**
+
+And finally in the center is:
+
+  7. **`Editing area`**
+
+Let's now do a quick tour of the IDE
 
 ## **1. 📁 File explorer**
 When you open VSCode EPuck2 for the first time, nothing is shown in the file explorer. In order to investigate a bit that tab, you can open the Lib folder that is located in the workspace. If you need help, you can check [here](EPuck2-Testing-the-EPuck2#test-environment) how to do it.
-- The content of the Lib folder can be divided in 3 parts:
-  1. .vscode/ : stores all the workspace's specific settings used by VSCode EPuck2
-      - c_cpp_properties.json : set include path and definition required by Intellisense
-      - launch.json : properties for debug
-      - settings.json : the only settings you should modify, used to set the programmer/debugger COM port of the EPuck2 (GDB-Server)
-      - tasks.json : properties to launch compilation
-  2. e-puck2_main-processor/ : stores ChibiOS library, click 👉 [here](ChibiOS-Presenting-ChibiOS) for more info about ChibiOS (this is going to be useful from TP3 onwards, and you will have an introduction during the course)
-  3. ST/ : stores the ST HAL library, click 👉 [here](STM32-Presenting-the-STM32) for more info about STM32 (this is useful now !)
+
+The content of the Lib folder can be divided in 3 parts:
+  1. **`.vscode/`** : Stores all the workspace's specific settings used by VSCode EPuck2
+
+      - **`c_cpp_properties.json`** : set include path and definition required by Intellisense
+      - **`launch.json`** : properties for debug
+      - **`settings.json`** : the only settings you should modify, used to set the programmer/debugger COM port of the EPuck2 (GDB-Server)
+      - **`tasks.json`** : properties to launch compilation
+  2. **`e-puck2_main-processor/`** : stores ChibiOS library, click 👉 [here](ChibiOS-Presenting-ChibiOS) for more info about ChibiOS. This is going to be useful from TP3 onwards, and you will have an introduction during the course.
+  3. **`ST/`** : stores the ST HAL library, click 👉 [here](STM32-Presenting-the-STM32) for more info about STM32, **useful now!**
 
 ## **2. 🔍 Search and replace**
 - Just a classical search and replace but with workspace global capabilities

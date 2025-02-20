@@ -6,7 +6,7 @@
 - download the .zip of the setup program: https://github.com/EPFL-MICRO-315/Create_VSCode_e-puck2/archive/refs/tags/RefTag.zip
 - extract the .zip if necessary
 - launch a terminal under Create_VSCode_e-puck2-RefTag
-- launch the install script with `./macos.sh install`
+- launch the install script with `./macos.sh install`. The script will tell you what will be installed and which new directories are created. Please respond to the message asking if you agree to continue.
 <p float="left">
     <img src="pictures/macos/1.png" alt="drawing" width="640"/>
 </p>
