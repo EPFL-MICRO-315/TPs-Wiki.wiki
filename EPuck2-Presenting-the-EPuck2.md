@@ -43,5 +43,7 @@ To get a better detailled idea, see:
     - Communications
 - A detailed description can be found [here]( https://www.gctronic.com/doc/index.php/e-puck2#Meaning_of_the_LEDs)
 
+# 💠 EPuck2 un/boxing
+- In order to keep the material available, please check this [video](https://moodle.epfl.ch/pluginfile.php/3422880/mod_resource/content/1/e-puck2_box.mov)
 
 
