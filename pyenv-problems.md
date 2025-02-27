@@ -2,6 +2,8 @@
 
 If you're also using `conda` on your computer, chances are that you will be running into problems as both `conda` (whether installed through `miniconda` or `anaconda`) and `pyenv` might be trying to set the global `python` version and environment. The fix proposed here sets the priority on `conda` when a `conda environment` is activated, else we let `pyenv` choose the `python` version and environment.
 
+### MaxOS and Linux
+
 First, we will ensure higher priority is given to conda by looking at the PATH environment variable. In a command line interface, enter:
 
 ```shell
@@ -40,3 +42,35 @@ $ where python
 ```
 
 >[!NOTE]: If the ```where``` command does not work, use ```whereis``` instead.
+
+The behaviour of conda changed in the following way: it will not expose a python executable by default, but rather only when asked with ```conda activate envName```. Once an environment is activated, your shell will use conda's python in priority (over pyenv on system pythons), but remember to deactivate conda environments (```conda deactivate```) when you want to use pyenv environments (such as in the labs of MICRO-315).
+
+### Windows
+Open the environment variables window:
+
+<p align="left">
+    <img src="pictures/pyenv/envVariables1.PNG" width="400"/>
+</p>
+
+Then click on ```Variables d'environnement…```:
+
+<p align="left">
+    <img src="pictures/pyenv/envVariables2.PNG" width="400"/>
+</p>
+
+Find the PATH  System Variable, select it then click ```Modifier…```:
+
+<p align="left">
+    <img src="pictures/pyenv/SystemPath.PNG" width="400"/>
+</p>
+
+Transfer any conda related paths to your User Variable ```Path``` by copying it and adding it to your User ```Path```. On the latter variable, you can slide them all the way to the top. Once done, remove all mentions of conda in your System ```Path``` Variable.
+
+Then, open powershell and type in the following command:
+
+```Shell
+conda config --set auto_activate_base false
+
+```
+
+The behaviour of conda changed in the following way: it will not expose a python executable by default, but rather only when asked with ```conda activate envName```. Once an environment is activated, your shell will use conda's python in priority (over pyenv on system pythons), but remember to deactivate conda environments (```conda deactivate```) when you want to use pyenv environments (such as in the labs of MICRO-315).
