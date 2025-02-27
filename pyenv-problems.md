@@ -28,13 +28,15 @@ conda config --set auto_activate_base false
 If you activate any conda environmnt, you should still be able to see the right python version:
 
 ```shell
-$ whereis python
+$ where python
 /Users/username/.pyenv/shims/python # pyenv has the hand over python
 $ conda activate test # activate a conda environment
-$ whereis python
+$ where python
 /Users/username/opt/anaconda3/envs/test/bin/python # conda has the hand over python
 /Users/username/.pyenv/shims/python
 $ conda deactivate
-$ whereis python
+$ where python
 /Users/cyrilmonette/.pyenv/shims/python # pyenv has the hand again
 ```
+
+>[!NOTE]: If the ```where``` command does not work, use ```whereis``` instead.
