@@ -45,5 +45,6 @@ To get a better detailled idea, see:
 
 # 💠 EPuck2 un/boxing
 - In order to keep the material available, please check this [video](https://moodle.epfl.ch/pluginfile.php/3422880/mod_resource/content/1/e-puck2_box.mov)
-
-
+    <p align="left">
+    <img src="pictures/presenting-epuck2/boxing_e-puck2.png" width="600"/>
+    </p>
