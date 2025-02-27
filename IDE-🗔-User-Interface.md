@@ -53,7 +53,7 @@ The content of the Lib folder can be divided in 3 parts:
 ## **5. 🔌 Extensions**
 This tab, as the name suggests, is the place where you can manage extensions. In your case, there should be 5 extensions already installed.
 <p float="left">
-    <img src="pictures/interface_vscode_epuck2/extensions.PNG" alt="drawing" width="200"/>
+    <img src="pictures/interface_vscode_epuck2/extensions.PNG" alt="drawing" width="300"/>
 </p>
 
 >[!WARNING]
