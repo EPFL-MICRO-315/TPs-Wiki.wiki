@@ -315,7 +315,7 @@ git branch <branch-name>: Create a branch from your current location
 - `ls -a`: display the content of the current directory, display also the hidden files/folders
 
 # 💡 Further readings
-- [git - git in VSCode](https://code.visualstudio.com/docs/sourcecontrol/overview) ***` Highly recommended !`***
+- [git - git in VSCode](https://code.visualstudio.com/docs/sourcecontrol/overview)
 - [git - the simple guide](https://rogerdudler.github.io/git-guide/)
 - [git - guides](https://github.com/git-guides)
 
