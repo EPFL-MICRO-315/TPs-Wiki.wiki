@@ -44,7 +44,7 @@ To get a better detailled idea, see:
 - A detailed description can be found [here]( https://www.gctronic.com/doc/index.php/e-puck2#Meaning_of_the_LEDs)
 
 # 💠 EPuck2 un/boxing
-- In order to keep the material available, please check this [video](https://moodle.epfl.ch/pluginfile.php/3422880/mod_resource/content/1/e-puck2_box.mov)
+In order to keep the material in a good state and robust to potential falls, you can check out the right way of (un)boxing the EPuck-2 robot through this [video](https://moodle.epfl.ch/pluginfile.php/3422880/mod_resource/content/1/e-puck2_box.mov).
     <p align="left">
     <img src="pictures/presenting-epuck2/boxing_e-puck2.png" width="600"/>
     </p>
