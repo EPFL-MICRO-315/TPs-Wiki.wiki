@@ -2,9 +2,7 @@
 
 # Introduction
 
-You will find in this section the necessary to be able to test your robot and the work environment.
-
-Here are the various points concerning this subject:
+This section explains how to test your robot and the work environment. This is covered in the following way:
 
 1. [Test Environment](#test-environment)
 2. [Demo program with ST Library](#demo-program-1)
@@ -25,57 +23,59 @@ Use the test environment in order to test your robot and the Library properly wi
 
 At that point, you should make sure that the serial port for debugging is correctly set in the `.vscode/settings.json`. Follow the instructions of the page [Identify the ports](EPuck2-Communicating-with-the-EPuck2#identify-the-ports).
 
-### 1. Demo program 1
-This program allows to test the `ST libary`
+# Demo program 1
+This program allows to test the `ST` libary.
 
-- in the group `Project ST` run the task `Make`
+- Open the Lib folder with EPuck2 VSCode;
+- In the `Project ST` tab of task runner, run the task `Make`;
   <p align="left">
     <img src="pictures/testing-epuck2/3.PNG" width="800"/>
   </p>
 
-- go in the **Run and Debug** tab
-- select `BMP ST launch to main` in the launch configuration choice box
+- Go in the **Run and Debug** tab;
+- Select `BMP ST launch to main` in the launch configuration choice box;
   <p align="left">
     <img src="pictures/testing-epuck2/4.PNG" width="800"/>
   </p>
 
-- launch the selected configuration by pressing `Start Debugging` (the green ▷) OR press `F5`  
-- run the program by pressing `Continue` (the blue `|▶`) OR press `F5`
-- 4 Red LEDs on the EPuck2 robot should now be blinking
+- Launch the selected configuration by pressing `Start Debugging` (the green ▷) OR press `F5`;
+- Run the program by pressing `Continue` (the blue `|▶`) OR press `F5`;
+- 4 Red LEDs on the EPuck2 robot should now be blinking.
 
-### Demo program 2
-This program allows to test the `e-puck2_main-processor` library
-- in the group `Project e-puck2_main-processor` run the task `Make`
+# Demo program 2
+This program allows to test the `e-puck2_main-processor` library.
 
+- Open the Lib folder with EPuck2 VSCode;
+- In the `Project e-puck2_main-processor` tab of task runner, run the task `Make`;
   <p align="left">
     <img src="pictures/testing-epuck2/5.PNG" width="800"/>
   </p>
 
-- go in the `Run and Debug` tab
-- select but not run now `BMP e-puck2_main-processor launch to main` in the launch configuration choice box
+- Go in the `Run and Debug` tab;
+- Select but not run now `BMP e-puck2_main-processor launch to main` in the launch configuration choice box;
 
   <p align="left">
     <img src="pictures/testing-epuck2/6.PNG" width="800"/>
   </p>
 
-- make sure the EPuck's selector is on position `8` before to run the program
+- Make sure the EPuck's selector is on position `8` before running the program;
 
   <p align="left">
     <img src="pictures/testing-epuck2/Epuck2-Selector.jpg" width="200"/>
   </p>
 
-- launch the selected configuration by pressing `Start Debugging` (the green ▷) OR press `F5`  
-- run the program by pressing `Continue` (the blue `|▶`) OR press `F5`
-- go back to `Explorer` tab and run the task `Run EPuckMonitor` from the group `User`
-- connect to the right COM port corresponding to **`STM32F407`**
-    - for more info, check this page [identify the ports](EPuck2-Communicating-with-the-EPuck2#identify-the-ports)
+- Launch the selected configuration by pressing `Start Debugging` (the green ▷) OR press `F5`;
+- Run the program by pressing `Continue` (the blue `|▶`) OR press `F5`;
+- Go back to `Explorer` tab and run the task `Run EPuckMonitor` from the group `User`;
+- Connect to the right COM port corresponding to **`STM32F407`**
+    - 💡 Help to [identify COM ports](EPuck2-Communicating-with-the-EPuck2#identify-the-ports)
 
   <p align="left">
     <img src="pictures/testing-epuck2/9.PNG" width="800"/>
     <img src="pictures/testing-epuck2/8.PNG" width="800"/>
   </p>
 
-- Now you are ready to test all the hardware features of your EPuck2 robot and the `e-puck2_main-processor` library too
+- Now you are ready to test all the hardware features of your EPuck2 robot and the `e-puck2_main-processor` library too.
 
 # DFU programming of F407
 
