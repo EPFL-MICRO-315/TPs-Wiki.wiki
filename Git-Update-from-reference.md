@@ -18,7 +18,7 @@ In both cases, you should apply the right merge and it will be up to you to deci
 Ensure that the remote `reference` was added to your local repository. Check [Setting up git for TPs](Git-Setting-up-git-for-TPs) should it not be the case.
 
 <p float="left">
-  <img src="pictures/git/TPs-Student.PNG" alt="drawing" width="900"/>
+  <img src="pictures/git/TPs-Student.png" alt="drawing" width="900"/>
 </p>
 
 # 👉 Fetch from all remotes
