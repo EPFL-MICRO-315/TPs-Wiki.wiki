@@ -6,7 +6,7 @@ This page explains how to fetch the lab exercises and their corresponding soluti
   - The setup you should already have on your machine is as follows, with fetching access on TPs-Student and fetching/pushing access to the tps-et-miniprojet-group-xxx-yyy repository. If this is not the case, make sure you have [set up your local git repository](https://github.com/EPFL-MICRO-315/TPs-Student/wiki/Git-Setting-up-git-for-TPs) correctly.
 
 <p float="left">
-  <img src="pictures/git/TPs-Student.png" alt="drawing" width="600"/>
+  <img src="pictures/git/TPs-Student.png" alt="drawing" width="500"/>
 </p>
 
 
