@@ -1,8 +1,13 @@
 # 🐈 Introduction
 This page explains how to fetch the lab exercises and their corresponding solutions from the reference repository on GitHub. This is typically done through fetching a new remote branch and pulling its content locally. Few notes:
-  - The lab solutions will be released 1 week after you started working on the corresponding exercise;
-  - On week 1, you won't have a local copy of the solutions nor the exercises when you first clone your repository;
-  - To acquire the new exercises and/or solutions, you will have to regularly fetch the reference repository https://github.com/MICRO-315/TPs-Student/ to download the solutions or the new exercises, as explained in this wiki.
+  - The lab solutions will be released the week after you started working on the corresponding exercise;
+  - On week 1, you will not have a local copy of the solutions nor the exercises when you first clone your repository;
+  - To acquire the new exercises and/or solutions, you will have to regularly fetch the reference repository https://github.com/MICRO-315/TPs-Student/ to download the solutions or the new exercises, as explained in this wiki;
+  - The setup you should already have on your machine is as follows, with fetching access on TPs-Student and fetching/pushing access to the tps-et-miniprojet-group-xxx-yyy repository. If this is not the case, make sure you have [set up your local git repository](https://github.com/EPFL-MICRO-315/TPs-Student/wiki/Git-Setting-up-git-for-TPs) correctly.
+
+<p float="left">
+  <img src="pictures/git/TPs-Student.png" alt="drawing" width="600"/>
+</p>
 
 
 # ⚠ Pre-requisit
