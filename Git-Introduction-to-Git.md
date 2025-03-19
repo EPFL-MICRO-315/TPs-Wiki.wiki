@@ -18,7 +18,9 @@ Below you can find the typical workflow when using git.
         <img src="pictures/git/workflow.svg" alt="drawing" width="800"/>
     </p>
     
-    - inspired by [https://github.com/pushpankq/Git-Commands-](https://github.com/pushpankq/Git-Commands-)
+Inspired by [https://github.com/pushpankq/Git-Commands-](https://github.com/pushpankq/Git-Commands-)
+
+
 - **Workplace**: files/folders directly accessible from your computer
 - **Stagging area**: temporary place where are added modified files before beeing committed
 - **Local repository**: local copy of the repository on your computer
