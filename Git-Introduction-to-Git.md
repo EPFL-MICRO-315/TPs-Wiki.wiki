@@ -1,42 +1,43 @@
 `⚠ wiki page used in TPIntro`
 
 # 🐈 Introduction
-- Git is a worldwide professional tool used to version control project, such tools are essential when working in group
-- this wiki pages intends to quickly introduce to the basics of git
+Git is a worldwide professional tool used to version control projects. Such tools are essential when working in groups, as all members might have their local modifications and merging code inputs is an essential part in shaping software. This wiki page intends to introduce the fundamentals of git.
 
 # 🔭 Some theory
 ## Commit history
-- each person have its own **branch** where he can work independently
-- a **commit** is a snapshot of the code
-- a **branching** is the process of creating a new independent branch from another by copying its content
-- a **merge** is a fusion of 2 branches (e.g: fusion of the work of Bob and Alice)
+- In git, code is managed though a succession of **commits** (snapshot of the code) where the differences between commits if tracked;
+- By creating a **branch**, code can diverge in two different directions without influencing each other; 
+- A **merge** is the fusion of 2 branches (e.g: fusion of the work of Bob and Alice)
     <p float="left">
         <img src="pictures/git/commit-history.svg" alt="drawing" width="800"/>
     </p>
 
 ## Workflow
-- below you can find the typical workflow when using git
+Below you can find the typical workflow when using git.
     <p float="left">
         <img src="pictures/git/workflow.svg" alt="drawing" width="800"/>
     </p>
     
     - inspired by [https://github.com/pushpankq/Git-Commands-](https://github.com/pushpankq/Git-Commands-)
-- **workplace**: files/folders directly accessible from your computer
-- **stagging area**: temporary place where are added modified files before beeing committed
-- **local repository**: local copy of the repository on your computer
-- **remote repository**: repository on a server (e.g: Github, Gitlab, etc)
-- 💡 if you don't fully understand this part, don't worry the practical parts will help to clarify
+- **Workplace**: files/folders directly accessible from your computer
+- **Stagging area**: temporary place where are added modified files before beeing committed
+- **Local repository**: local copy of the repository on your computer
+- **Remote repository**: repository on a server (e.g: Github, Gitlab, etc)
+- 💡 If you don't fully understand this part, don't worry the practical parts will help to clarify these concepts.
 
 ## Remote
-- a **remote** is a repository hosted on a server, in opposite with the **local repository** hosted on your computer (thus only accessible by you)
-- it is possible to have multiple **remotes** linked to one **local repository**, giving the ability to push/pull/fetch to/from a specific repository
+- A **remote** is a repository hosted on a server, in opposite with the **local repository** hosted on your computer (thus only accessible by you);
+- It is possible to have multiple **remotes** linked to one **local repository**, giving the ability to push/pull/fetch to/from a variety of repositories.
 
 # 📂 In practice: local git repositories (CLI)
 
+Here below is a video covering this part of the wiki (local git repositories).
+
+[<img src="https://img.youtube.com/vi/prT0FkvAxwo/maxresdefault.jpg" width="60%">](https://www.youtube.com/watch?v=prT0FkvAxwo "Fundamentals of git (command line)")
 ## ⚠ Pre-requisit
-While this section majoritarly makes use of git through Command Line Interface (CLI), some git commands are completed in VSCode. 
-- For students participating in the labs of MICRO-315: Install [EPuck2 IDE](https://github.com/EPFL-MICRO-315/TPs-Student/tree/TPIntro_Exercise?tab=readme-ov-file#part-1---installation-of-tools-required-for-the-labs-and-mini-project);
-- Else consult `Installing the IDE` coresponding to your OS in the Wiki Sidebar.
+While this section mainly makes use of git through Command Line Interface (CLI), some git commands are completed in VSCode. 
+
+For students participating in the labs of MICRO-315: Install [EPuck2 IDE](https://github.com/EPFL-MICRO-315/TPs-Student/tree/TPIntro_Exercise?tab=readme-ov-file#part-1---installation-of-tools-required-for-the-labs-and-mini-project), and read through `Installing the IDE` coresponding to your OS in the Wiki Sidebar.
 
 ## 👉 Initialising a git directory
 - Launch a terminal in the EPuck2_Workplace directory
