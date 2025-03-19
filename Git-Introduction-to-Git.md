@@ -29,13 +29,19 @@ Inspired by [https://github.com/pushpankq/Git-Commands-](https://github.com/push
 
 ## Remote
 - A **remote** is a repository hosted on a server, in opposite with the **local repository** hosted on your computer (thus only accessible by you);
-- It is possible to have multiple **remotes** linked to one **local repository**, giving the ability to push/pull/fetch to/from a variety of repositories.
+- It is possible to have multiple **remotes** linked to a single **local repository**, so pushing/pulling/fetching can be done to/from a variety of cloud repositories.
 
-# 📂 In practice: local git repositories (CLI)
+# 📂 In practice: git repositories
 
-Here below is a video covering this part of the wiki (local git repositories).
+Here below a video that sums up this part of the wiki with a command-line approach:
 
 [<img src="https://img.youtube.com/vi/prT0FkvAxwo/maxresdefault.jpg" width="60%">](https://www.youtube.com/watch?v=prT0FkvAxwo "Fundamentals of git (command line)")
+
+And a video that covers git and GitHub remotes through VSCode:
+
+[<img src="https://img.youtube.com/vi/ik-ub7Ptqwk/maxresdefault.jpg" width="60%">](https://www.youtube.com/watch?v=ik-ub7Ptqwk "Fundamentals of git (command line)")
+
+
 ## ⚠ Pre-requisit
 While this section mainly makes use of git through Command Line Interface (CLI), some git commands are completed in VSCode. 
 
