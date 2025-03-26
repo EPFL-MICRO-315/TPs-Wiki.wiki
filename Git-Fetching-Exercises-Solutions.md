@@ -9,6 +9,9 @@ This page explains how to fetch the lab exercises and their corresponding soluti
   <img src="pictures/git/TPs-Student.png" alt="drawing" width="500"/>
 </p>
 
+If you learn better through videos, feel free to watch the following one that sums up this part of the wiki:
+
+[<img src="https://img.youtube.com/vi/tO-bMCc5bx0/maxresdefault.jpg" width="60%">](https://www.youtube.com/watch?v=tO-bMCc5bx0 "Fundamentals of git (command line)")
 
 # ⚠ Pre-requisit
 Make sure you have followed the procedure of [setting up git for the labs](https://github.com/EPFL-MICRO-315/TPs-Student/wiki/Git-Setting-up-git-for-TPs). You should now have a local git directory and added the remote `reference` to your local repository.
