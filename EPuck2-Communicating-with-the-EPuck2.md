@@ -96,3 +96,6 @@
 
 # 💡 Further readings
 - In the courtesy of [GCTronic](https://www.gctronic.com/doc/index.php/e-puck2)
+- Video in construction about USB Serial Ports
+
+    [<img src="https://img.youtube.com/vi/yiTh-G9YZ7Q/maxresdefault.jpg" width="60%">](https://www.youtube.com/watch?v=yiTh-G9YZ7Q "Video being edited about USB Serial Ports")
