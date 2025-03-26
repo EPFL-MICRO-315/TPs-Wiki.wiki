@@ -9,7 +9,7 @@ This page explains how to fetch the lab exercises and their corresponding soluti
   <img src="pictures/git/TPs-Student.png" alt="drawing" width="500"/>
 </p>
 
-If you learn better through videos, feel free to watch the following one that sums up this part of the wiki:
+If you learn better through videos, feel free to watch the following one that sums up how to fetch solutions (but it works the same for exercises) and then digs deeper on how to compare your code with this solution:
 
 [<img src="https://img.youtube.com/vi/tO-bMCc5bx0/maxresdefault.jpg" width="60%">](https://www.youtube.com/watch?v=tO-bMCc5bx0 "Fundamentals of git (command line)")
 
