@@ -15,16 +15,17 @@ For information purposes only:
 > More details about this decoding in the application note [Interfacing PDM digital microphones using STM32 MCUs and MPUs](datasheets/an5027-interfacing-pdm-digital-microphones-using-stm32-mcus-and-mpus-stmicroelectronics.pdf)
 
 ### PCB Coordinates of microphones:
-- X and Y in [mm]
-- Rot in [°]
+- X and Y in [mm] with the origin in center of PCB, X pointing to the left of the robot and Y pointing to the back of the robot
+- Position of the microphones relative to the centre of their case, with the microphone opening offset
+- Rot in [°], a value of 0 corresponding to have the case positioned as in Figure 7 of the datasheet if Y pointed against the top and X against the right of the page
 - X/Y/Z axes being the same as those of the accelerometers and gyroscopes indicated on the plexiglass cover
 
 > Position | Mic | X | Y | Rot | Side
 > ---|:--:|:-:|:-:|:---:|:---:
-> Left | 1 | -30.3 | -8.35 | 180 | Top
-> Rigth | 2 | 30.3 | -8.35 | 180 | Top
-> Front | 3 | 0 | 23.5 | 0 | Top
-> Back | 4 | 3.8 | -31.85 | 0 | Bottom
+> Rigth | 1 | -30.3 | -8.35 | 180 | Top
+> Left | 2 | 30.3 | -8.35 | 180 | Top
+> Back | 3 | 0 | 23.05 | 0 | Top
+> Front | 4 | 3.8 | -31.85 | 180 | Bottom
 
 Regardless of component assembly tolerances on the PCB the distance between left and right microphones is 6.06 [cm] (1)
 
