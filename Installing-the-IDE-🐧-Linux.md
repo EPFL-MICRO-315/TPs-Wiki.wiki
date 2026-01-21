@@ -11,8 +11,8 @@
 2. extract the **Create_VSCode_e-puck2-RefTag.zip** 
 3. launch a terminal under **Create_VSCode_e-puck2-RefTag**
 4. run the command `./linux.sh install`
-    - ⚠ it might take a while before the graphical installer is launched
     - ⚠ the terminal might prompt for the user password
+    - ⚠ it might take a while before the graphical installer is launched
 
     <p float="left">
         <img src="pictures/linux/lauching.png" alt="drawing" width="700"/>
