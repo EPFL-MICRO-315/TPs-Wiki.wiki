@@ -35,10 +35,11 @@ This wiki uses the git extension of VSCode to handle git commands more easily. M
       <img src="pictures/git/git_change_upstream/gitgraph.png" alt="drawing" width="900"/>
     </p>
   - You can see your new branch here, right-click on it and select `Push Branch...`
+    - 💡 Right clicking on the Git Graph interface opens different options depending on where you click! Right click on the local branch to get local branch options, right-click a remote branch to open remote branch options and finally, right-click the commit (anywhere else on the line, for instance on the commit description) to open commit options.
     <p float="left">
       <img src="pictures/git/git_change_upstream/push.png" alt="drawing" width="900"/>
     </p>
-  - Confirm that the remote on which the branch will be pushed is the one of your group, `origin`; if it was the `reference` then unselect it and select your remote. Confirm that the check box `Set Upstream` is well checked in order that this local branch will track `origin` instead of `reference`:
+  - Confirm that the remote on which the branch will be pushed is the one of your group, `origin`; if it is the `reference` origin, unselect it and select your remote. Confirm that the check box `Set Upstream` is well checked in order for this local branch to correctly track `origin` rather than `reference`:
     <p float="left">
       <img src="pictures/git/git_change_upstream/pushsetupstream.png" alt="drawing" width="900"/>
     </p>

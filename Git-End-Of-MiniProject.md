@@ -3,12 +3,14 @@
 Normally, you have your repository locally on your computer, but not necessarily updated if your partner has pushed changes since. In addition, you may not have synced up with the changes we might have made on the `reference` remote.
 
 >[!WARNING]
->At the end of the mini-project, you have to think about saving up your work because you will be removed from the EPFL-MICO-315 organization and your `origin` repository `https://github.com/EPFL-MICRO-315/tps-2024-group-name1-name2.git` **will be deleted anytime after July**. Indeed, this repository cleaning is undertaken yearly to avoid overloading the organization with old projects.
+>At the end of the mini-project, you have to think about saving up your work because you will be removed from the EPFL-MICO-315 organisation and your `origin` repository `https://github.com/EPFL-MICRO-315/tps-2024-group-name1-name2.git` **will be deleted anytime after July**. Indeed, this repository cleaning is undertaken yearly to avoid overloading the organisation with old projects.
 >
->Moreover, once removed from the EPFL-MICRO-315 organization, you will lose access to all private repositories, including:
+>Moreover, once removed from the EPFL-MICRO-315 organisation, you will lose access to all private repositories, including:
 >
 >- [EPFL-Micro-315/TPs-Student](https://github.com/EPFL-MICRO-315/TPs-Student): your `reference` remote.
 >- [EPFL-Micro-315/TPs-Student/Wiki](https://github.com/EPFL-MICRO-315/TPs-Student/wiki): the private part of the wiki for the course. You will then need to use the public wiki via https://github.com/EPFL-MICRO-315/TPs-Wiki/wiki.
+>
+>Note that if you forked any private repository from this organisation, the resulting fork will also be lost.
 
 >[!IMPORTANT]
 >If you want to sync up your work nicely or keep a trace of the labs for future reference, we encourage you to do a backup **before 30th June**. To do this, the following steps need to be taken:
