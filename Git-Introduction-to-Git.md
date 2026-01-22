@@ -81,7 +81,7 @@ For students participating in the labs of MICRO-315: Install [EPuck2 IDE](https:
   ```bash
   # Creates a file named README.md with hello world written in it
   echo "hello world" > README.md
-  # Creates a file named text1.c in a folder names src, and writes "//here is a text line" in the file
+  # Creates a file named text1.c in a folder named src, and writes "//here is a text line" in the file
   echo "//here is a text line" > src/text1.c
 
   ```
