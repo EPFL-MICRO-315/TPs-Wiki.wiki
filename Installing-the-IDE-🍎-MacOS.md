@@ -1,5 +1,5 @@
 # Information
-- The installer was tested on MacOS Sonoma 14.0;
+- The installer was tested on MacOS Sonoma 14.0, Sequoia 15.0 and Tahoe 26.0;
 - If you are using custom zsh configurations, it is advised to temporarily turn them off for the purpose of the installation. To do this, open the `.zshrc` file in a text editor (located in `/Users/username/`) and comment out the `export ZSH="$HOME/.custom_zsh_name"` line.
 
 # 👉 Launching the installer
